@@ -1,19 +1,19 @@
 window.BOARD = {
-  updated: "2026-11-30",
+  updated: "2026-12-01",
   timezone: "Africa/Lagos",
   profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus",
-  summary: "URGENT: SAE Aero Design registration closes TODAY 30 Nov 2026. EAA scholarships close 16 Dec (US/Canada preference). IIT Hyderabad MAEstro closes 10 Dec (final-year, top 20% — limited current fit for 300-level). INTERNATIONAL: AIAA Denise Ponchak open to non-US until 31 Jan 2027. KAUST VSRP year-round fully funded. IAESTE ongoing. Faculty outreach peak Oct–Jan (highest-probability path). RAeS Light Aircraft Design Competition open (deadline 31 Aug 2027). Caltech SURF campus track open (due 22 Feb 2027; mentor required). UCSD CEER self-funded REU open to internationals (due 15 Mar 2027). Forecasts: GE UK autumn (sponsorship possible but competitive), RAeS Futures May–June 2027, Dawn Aerospace NZ ~30 June (nationality barriers), EPFL E3 next cycle ~Oct 2027. Citizenship-restricted (NSF REU, NASA OSTEM, Mitacs, ESA, Australian local-enrolment) and women-only programmes excluded.",
-  stats: { urgent: 1, open: 9, forecast: 5, excluded: 5 },
+  summary: "No items closing in next 30-45 days that are strong matches. SAE Aero Design 2026 registration closed 30 Nov (moved to forecast). EAA scholarships close 16 Dec (US/Canada preference — limited direct fit). IIT Hyderabad MAEstro closes 10 Dec (final-year + top 20% — limited current fit for 300-level). INTERNATIONAL: AIAA Denise Ponchak open to non-US until 31 Jan 2027. KAUST VSRP year-round fully funded. IAESTE ongoing. Faculty outreach peak Oct–Jan (highest-probability path). RAeS Light Aircraft Design Competition open (deadline 31 Aug 2027). Caltech SURF campus track open (due 22 Feb 2027; mentor required). UCSD CEER self-funded REU open to internationals (due 15 Mar 2027). Forecasts: GE UK autumn (sponsorship possible but competitive), RAeS Futures May–June 2027, Dawn Aerospace NZ ~30 June (nationality barriers), EPFL E3 next cycle ~Oct 2027. Citizenship-restricted (NSF REU, NASA OSTEM, Mitacs, ESA, Australian local-enrolment) and women-only programmes excluded.",
+  stats: { urgent: 0, open: 8, forecast: 6, excluded: 5 },
   deadlines: [
-    { date: "2026-11-30", label: "SAE Aero Design registration closes", hint: "URGENT — Team competition", status: "urgent" },
-    { date: "2026-12-10", label: "IIT Hyderabad MAEstro closes", hint: "Final-year residential research", status: "open" },
-    { date: "2026-12-16", label: "EAA Post-Secondary scholarships close", hint: "US/Canada study support", status: "open" },
+    { date: "2026-12-10", label: "IIT Hyderabad MAEstro closes", hint: "Final-year residential research — limited fit", status: "open" },
+    { date: "2026-12-16", label: "EAA Post-Secondary scholarships close", hint: "US/Canada study support — limited fit", status: "open" },
     { date: "2027-01-31", label: "AIAA scholarships close", hint: "Denise Ponchak for non-US", status: "open" },
     { date: "2027-02-22", label: "Caltech SURF applications due", hint: "Campus track; mentor required", status: "open" },
     { date: "2027-03-15", label: "UCSD CEER Summer REU closes", hint: "Self-funded; open to internationals", status: "open" },
     { date: "2027-05-06", label: "RAeS Futures Scholarship opens (typical)", hint: "Forecast", status: "forecast" },
     { date: "2027-06-30", label: "Dawn Aerospace NZ internships typical close", hint: "Forecast; check nationality", status: "forecast" },
-    { date: "2027-08-31", label: "RAeS Light Aircraft Design Competition entry deadline", hint: "Conceptual design competition", status: "open" }
+    { date: "2027-08-31", label: "RAeS Light Aircraft Design Competition entry deadline", hint: "Conceptual design competition", status: "open" },
+    { date: "2027-09-01", label: "GE Aerospace UK placements typically open", hint: "Forecast; sponsorship notes", status: "forecast" }
   ],
   opportunities: [
     {
@@ -79,17 +79,17 @@ window.BOARD = {
     {
       id: "sae-aero",
       name: "SAE Aero Design Competition",
-      status: "urgent",
+      status: "forecast",
       type: "International team competition",
       destination: "US (East/West events)",
       level: "Undergraduate teams (university teams eligible)",
       covers: "Competition experience; registration fee applies (~$1,650–1,850).",
       eligibility: "University student teams. International teams participate. Strong Mech/Aero design, manufacturing, and testing exposure.",
-      deadline: "Registration closes 30 November 2026",
+      deadline: "2026 registration closed 30 November 2026. Monitor for 2027 lottery (typically Sep–Nov)",
       link: "https://www.saeaerodesign.com/",
       linkLabel: "SAE Aero Design",
       aerospace: "Hands-on aircraft design, build, and flight competition. Excellent portfolio builder.",
-      next: "Form or join a UNILAG team. Register before 30 November. Prepare design documentation."
+      next: "Form or join a UNILAG team early. Monitor for next registration lottery window."
     },
     {
       id: "caltech-surf",
@@ -149,7 +149,7 @@ window.BOARD = {
       link: "https://mae.iith.ac.in/maestro.html",
       linkLabel: "IIT Hyderabad MAEstro",
       aerospace: "Research exposure in CFD, drone technology, digital twins, metamaterials and related aerospace/mechanical topics.",
-      next: "Confirm final-year and top-20% eligibility. Prepare NoC and CV. Apply via official form before 10 Dec."
+      next: "Confirm final-year and top-20% eligibility. Prepare NoC and CV. Apply via official form before 10 Dec only if eligible."
     },
     {
       id: "eaa-scholarships",
@@ -194,7 +194,7 @@ window.BOARD = {
       link: "https://careers.geaerospace.com/global/en/uk-placements",
       linkLabel: "GE Aerospace UK Placements",
       aerospace: "Real jet-engine and systems work with multi-disciplinary teams.",
-      next: "Monitor for next autumn opening. Prepare strong CV highlighting mechanical/aerospace projects."
+      next: "Monitor for next autumn opening. Prepare strong CV highlighting mechanical/aerospace projects. Apply only if willing to discuss sponsorship."
     },
     {
       id: "raes-futures",
@@ -290,41 +290,41 @@ window.BOARD = {
     },
     {
       id: "mitacs-globalink",
-      name: "Mitacs Globalink",
+      name: "Mitacs Globalink Research Internship",
       status: "excluded",
       type: "Research internship",
       destination: "Canada",
       level: "Undergraduate",
-      covers: "Stipend + travel",
+      covers: "Fully funded",
       eligibility: "Nigeria is not a partner country.",
-      deadline: "Typically",
+      deadline: "Typically September",
       link: "https://www.mitacs.ca/en/programs/globalink/globalink-research-internship",
       linkLabel: "Mitacs Globalink",
-      aerospace: "Research experience.",
-      next: "Excluded — Nigeria not partner."
+      aerospace: "Research experience in Canada.",
+      next: "Excluded — no partner-country path for Nigeria."
     },
     {
-      id: "australian-local",
-      name: "Australian university vacation / CSIRO programmes",
+      id: "nasa-ostem",
+      name: "NASA OSTEM Internships",
       status: "excluded",
-      type: "Research internship",
-      destination: "Australia",
-      level: "Undergraduate",
-      covers: "Varies",
-      eligibility: "Require enrollment at an Australian institution + full work rights.",
-      deadline: "Varies",
-      link: "https://www.csiro.au/",
-      linkLabel: "CSIRO",
-      aerospace: "Space and engineering research when eligible.",
-      next: "Excluded — no realistic path for external Nigerian student."
+      type: "Internship",
+      destination: "US NASA centers",
+      level: "Undergraduate / graduate",
+      covers: "Paid",
+      eligibility: "US citizenship required. International Internship (I2) not currently offered.",
+      deadline: "Typically February for summer",
+      link: "https://www.nasa.gov/learning-resources/internship-programs/",
+      linkLabel: "NASA internship programs",
+      aerospace: "Direct NASA experience when eligible.",
+      next: "Excluded — citizenship restriction. Use faculty outreach and challenges instead."
     }
   ],
   nextSteps: [
-    "URGENT: Register SAE Aero Design before 30 Nov 2026 if not already done.",
-    "Continuous: Send 20–40 targeted faculty outreach emails (peak Oct–Jan).",
-    "Join AIAA student membership and prepare Denise Ponchak application (closes 31 Jan 2027).",
-    "Monitor IAESTE offers and KAUST project portal; apply to matching projects.",
-    "Begin RAeS Light Aircraft Design Competition conceptual work (deadline 31 Aug 2027).",
-    "Monitor local bridge funding (Carewave next cycle) for passport/visa costs."
+    "Immediately: Join AIAA student membership and begin faculty outreach emails for 2027 summer (peak window is now).",
+    "Browse KAUST VSRP projects and prepare application materials (transcripts, SoP, recommendation).",
+    "Contact IAESTE Nigeria (nigeria@iaeste.org) with CV.",
+    "Build portfolio: CAD, structures, propulsion, or design projects; consider RAeS design competition entry.",
+    "Monitor EAA (16 Dec), IITH MAEstro (10 Dec — only if eligible), and company cycles for autumn/spring.",
+    "Passport/visa readiness and bridge-funding monitoring for any international placement."
   ]
 };
