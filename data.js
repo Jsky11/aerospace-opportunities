@@ -1,8 +1,8 @@
 window.BOARD = {
-  updated: "2026-12-01",
+  updated: "2026-12-02",
   timezone: "Africa/Lagos",
   profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus",
-  summary: "No items closing in next 30-45 days that are strong matches. SAE Aero Design 2026 registration closed 30 Nov (moved to forecast). EAA scholarships close 16 Dec (US/Canada preference — limited direct fit). IIT Hyderabad MAEstro closes 10 Dec (final-year + top 20% — limited current fit for 300-level). INTERNATIONAL: AIAA Denise Ponchak open to non-US until 31 Jan 2027. KAUST VSRP year-round fully funded. IAESTE ongoing. Faculty outreach peak Oct–Jan (highest-probability path). RAeS Light Aircraft Design Competition open (deadline 31 Aug 2027). Caltech SURF campus track open (due 22 Feb 2027; mentor required). UCSD CEER self-funded REU open to internationals (due 15 Mar 2027). Forecasts: GE UK autumn (sponsorship possible but competitive), RAeS Futures May–June 2027, Dawn Aerospace NZ ~30 June (nationality barriers), EPFL E3 next cycle ~Oct 2027. Citizenship-restricted (NSF REU, NASA OSTEM, Mitacs, ESA, Australian local-enrolment) and women-only programmes excluded.",
+  summary: "No strong-match items closing in next 30-45 days. IIT Hyderabad MAEstro closes 10 Dec (final-year + top 20% — limited current fit for 300-level). EAA scholarships close 16 Dec (US/Canada preference — limited direct fit). INTERNATIONAL: AIAA Denise Ponchak open to non-US until 31 Jan 2027. KAUST VSRP year-round fully funded. IAESTE ongoing. Faculty outreach peak Oct–Jan (highest-probability path). RAeS Light Aircraft Design Competition open (deadline 31 Aug 2027). Caltech SURF campus track open (due 22 Feb 2027; mentor required). UCSD CEER self-funded REU open to internationals (due 15 Mar 2027). Forecasts: GE UK autumn (sponsorship possible but competitive), RAeS Futures May–June 2027, Dawn Aerospace NZ ~30 June (nationality barriers), EPFL E3 next cycle ~Oct 2027. Citizenship-restricted (NSF REU, NASA OSTEM, Mitacs, ESA, Australian local-enrolment) and women-only programmes excluded.",
   stats: { urgent: 0, open: 8, forecast: 6, excluded: 5 },
   deadlines: [
     { date: "2026-12-10", label: "IIT Hyderabad MAEstro closes", hint: "Final-year residential research — limited fit", status: "open" },
@@ -282,49 +282,50 @@ window.BOARD = {
       level: "Undergraduate / graduate",
       covers: "USD 1,000–10,000",
       eligibility: "Women in engineering only.",
-      deadline: "Typically mid-February",
+      deadline: "Typically February",
       link: "https://swe.org/scholarships/",
-      linkLabel: "SWE scholarships",
-      aerospace: "Engineering scholarships.",
+      linkLabel: "SWE Scholarships",
+      aerospace: "N/A for male applicants.",
       next: "Excluded — women-only."
     },
     {
-      id: "mitacs-globalink",
+      id: "mitacs",
       name: "Mitacs Globalink Research Internship",
       status: "excluded",
       type: "Research internship",
       destination: "Canada",
       level: "Undergraduate",
-      covers: "Fully funded",
+      covers: "Stipend + travel",
       eligibility: "Nigeria is not a partner country.",
       deadline: "Typically September",
       link: "https://www.mitacs.ca/en/programs/globalink/globalink-research-internship",
       linkLabel: "Mitacs Globalink",
-      aerospace: "Research experience in Canada.",
-      next: "Excluded — no partner-country path for Nigeria."
+      aerospace: "Strong research when eligible.",
+      next: "Excluded — no path for Nigerian students."
     },
     {
       id: "nasa-ostem",
       name: "NASA OSTEM Internships",
       status: "excluded",
       type: "Internship",
-      destination: "US NASA centers",
+      destination: "NASA centers",
       level: "Undergraduate / graduate",
-      covers: "Paid",
-      eligibility: "US citizenship required. International Internship (I2) not currently offered.",
-      deadline: "Typically February for summer",
-      link: "https://www.nasa.gov/learning-resources/internship-programs/",
-      linkLabel: "NASA internship programs",
+      covers: "Stipend",
+      eligibility: "US citizenship required for vast majority of positions.",
+      deadline: "Varies by session",
+      link: "https://intern.nasa.gov/",
+      linkLabel: "NASA Internships",
       aerospace: "Direct NASA experience when eligible.",
-      next: "Excluded — citizenship restriction. Use faculty outreach and challenges instead."
+      next: "Excluded — citizenship restriction. Use faculty outreach or commercial NewSpace."
     }
   ],
   nextSteps: [
-    "Immediately: Join AIAA student membership and begin faculty outreach emails for 2027 summer (peak window is now).",
-    "Browse KAUST VSRP projects and prepare application materials (transcripts, SoP, recommendation).",
-    "Contact IAESTE Nigeria (nigeria@iaeste.org) with CV.",
-    "Build portfolio: CAD, structures, propulsion, or design projects; consider RAeS design competition entry.",
-    "Monitor EAA (16 Dec), IITH MAEstro (10 Dec — only if eligible), and company cycles for autumn/spring.",
-    "Passport/visa readiness and bridge-funding monitoring for any international placement."
+    "Continue targeted faculty outreach for Summer 2027 (highest-probability path).",
+    "Apply to matching KAUST VSRP projects now (fully funded, rolling).",
+    "Join AIAA student membership and prepare Denise Ponchak application materials.",
+    "Monitor IAESTE Nigeria for Mechanical/Aerospace offers and submit profile.",
+    "Begin conceptual work for RAeS Light Aircraft Design Competition.",
+    "Secure faculty mentor for Caltech SURF if interested.",
+    "Prepare English transcripts, strong CV, and valid passport."
   ]
 };
