@@ -1,5 +1,5 @@
 window.BOARD = {
-  updated: "2026-12-03",
+  updated: "2026-12-04",
   timezone: "Africa/Lagos",
   profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus",
   summary: "No strong-match items closing in next 30-45 days. IIT Hyderabad MAEstro closes 10 Dec (final-year + top 20% — limited current fit for 300-level). EAA scholarships close 16 Dec (US/Canada preference — limited direct fit). INTERNATIONAL: AIAA Denise Ponchak open to non-US until 31 Jan 2027. KAUST VSRP year-round fully funded. IAESTE ongoing. Faculty outreach peak Oct–Jan (highest-probability path). RAeS Light Aircraft Design Competition open (deadline 31 Aug 2027). Caltech SURF campus track open (due 22 Feb 2027; mentor required). UCSD CEER self-funded REU open to internationals (due 15 Mar 2027). Forecasts: GE UK autumn (sponsorship possible but competitive), RAeS Futures May–June 2027, Dawn Aerospace NZ ~30 June (nationality barriers), EPFL E3 next cycle ~Oct 2027. Citizenship-restricted (NSF REU, NASA OSTEM, Mitacs, ESA, Australian local-enrolment) and women-only programmes excluded.",
@@ -285,7 +285,7 @@ window.BOARD = {
       deadline: "Typically February",
       link: "https://swe.org/scholarships/",
       linkLabel: "SWE Scholarships",
-      aerospace: "N/A for male applicants.",
+      aerospace: "Support for women in aerospace/engineering.",
       next: "Excluded — women-only."
     },
     {
@@ -297,35 +297,33 @@ window.BOARD = {
       level: "Undergraduate",
       covers: "Stipend + travel",
       eligibility: "Nigeria is not a partner country.",
-      deadline: "Typically September",
+      deadline: "Typically autumn",
       link: "https://www.mitacs.ca/en/programs/globalink/globalink-research-internship",
       linkLabel: "Mitacs Globalink",
-      aerospace: "Strong research when eligible.",
-      next: "Excluded — no path for Nigerian students."
+      aerospace: "Research experience in Canadian labs.",
+      next: "Excluded — partner country restriction."
     },
     {
-      id: "nasa-ostem",
-      name: "NASA OSTEM Internships",
+      id: "australian-vacation",
+      name: "Australian University Vacation Research Programs (e.g. CSIRO, Sydney Engineering)",
       status: "excluded",
-      type: "Internship",
-      destination: "NASA centers",
-      level: "Undergraduate / graduate",
-      covers: "Stipend",
-      eligibility: "US citizenship required for vast majority of positions.",
-      deadline: "Varies by session",
-      link: "https://intern.nasa.gov/",
-      linkLabel: "NASA Internships",
-      aerospace: "Direct NASA experience when eligible.",
-      next: "Excluded — citizenship restriction. Use faculty outreach or commercial NewSpace."
+      type: "Research internship",
+      destination: "Australia",
+      level: "Undergraduate",
+      covers: "Stipend often",
+      eligibility: "Typically require enrolment at an Australian institution + full work rights.",
+      deadline: "Varies",
+      link: "https://www.csiro.au/",
+      linkLabel: "CSIRO / Australian programs",
+      aerospace: "Research exposure when eligible.",
+      next: "Excluded — enrolment and work rights required for external Nigerian students."
     }
   ],
   nextSteps: [
-    "Continue targeted faculty outreach for Summer 2027 (highest-probability path).",
-    "Apply to matching KAUST VSRP projects now (fully funded, rolling).",
-    "Join AIAA student membership and prepare Denise Ponchak application materials.",
-    "Monitor IAESTE Nigeria for Mechanical/Aerospace offers and submit profile.",
-    "Begin conceptual work for RAeS Light Aircraft Design Competition.",
-    "Secure faculty mentor for Caltech SURF if interested.",
-    "Prepare English transcripts, strong CV, and valid passport."
+    "Join AIAA student membership immediately and prepare Denise Ponchak materials.",
+    "Browse KAUST VSRP projects and submit 1–2 applications.",
+    "Start faculty outreach for 2027 summer: identify and email 20–40 relevant labs.",
+    "Contact IAESTE Nigeria with CV.",
+    "Build portfolio with projects, CFD/CAD, and competitions (RAeS design, SAE Aero next cycle)."
   ]
 };
