@@ -1,12 +1,13 @@
 window.BOARD = {
-  updated: "2026-12-04",
+  updated: "2026-12-05",
   timezone: "Africa/Lagos",
   profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus",
-  summary: "No strong-match items closing in next 30-45 days. IIT Hyderabad MAEstro closes 10 Dec (final-year + top 20% — limited current fit for 300-level). EAA scholarships close 16 Dec (US/Canada preference — limited direct fit). INTERNATIONAL: AIAA Denise Ponchak open to non-US until 31 Jan 2027. KAUST VSRP year-round fully funded. IAESTE ongoing. Faculty outreach peak Oct–Jan (highest-probability path). RAeS Light Aircraft Design Competition open (deadline 31 Aug 2027). Caltech SURF campus track open (due 22 Feb 2027; mentor required). UCSD CEER self-funded REU open to internationals (due 15 Mar 2027). Forecasts: GE UK autumn (sponsorship possible but competitive), RAeS Futures May–June 2027, Dawn Aerospace NZ ~30 June (nationality barriers), EPFL E3 next cycle ~Oct 2027. Citizenship-restricted (NSF REU, NASA OSTEM, Mitacs, ESA, Australian local-enrolment) and women-only programmes excluded.",
-  stats: { urgent: 0, open: 8, forecast: 6, excluded: 5 },
+  summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year). IIT Hyderabad MAEstro closes 10 Dec (final-year + top 20% — limited current fit). EAA scholarships close 16 Dec (US/Canada preference — limited direct fit). INTERNATIONAL: AIAA Denise Ponchak open to non-US until 31 Jan 2027. KAUST VSRP year-round fully funded. IAESTE ongoing. Faculty outreach peak Oct–Jan (highest-probability path). RAeS Light Aircraft Design Competition open (deadline 31 Aug 2027). Caltech SURF campus track open (due 22 Feb 2027; mentor required). UCSD CEER self-funded REU open to internationals (due 15 Mar 2027). Forecasts: GE UK autumn (sponsorship possible but competitive), RAeS Futures May–June 2027, Dawn Aerospace NZ ~30 June (nationality barriers), EPFL E3 next cycle ~Oct 2027. Citizenship-restricted (NSF REU, NASA OSTEM, Mitacs, ESA, Australian local-enrolment) and women-only programmes excluded.",
+  stats: { urgent: 1, open: 9, forecast: 6, excluded: 5 },
   deadlines: [
     { date: "2026-12-10", label: "IIT Hyderabad MAEstro closes", hint: "Final-year residential research — limited fit", status: "open" },
     { date: "2026-12-16", label: "EAA Post-Secondary scholarships close", hint: "US/Canada study support — limited fit", status: "open" },
+    { date: "2026-12-25", label: "UTRIP University of Tokyo closes", hint: "URGENT – fully funded research", status: "urgent" },
     { date: "2027-01-31", label: "AIAA scholarships close", hint: "Denise Ponchak for non-US", status: "open" },
     { date: "2027-02-22", label: "Caltech SURF applications due", hint: "Campus track; mentor required", status: "open" },
     { date: "2027-03-15", label: "UCSD CEER Summer REU closes", hint: "Self-funded; open to internationals", status: "open" },
@@ -16,6 +17,21 @@ window.BOARD = {
     { date: "2027-09-01", label: "GE Aerospace UK placements typically open", hint: "Forecast; sponsorship notes", status: "forecast" }
   ],
   opportunities: [
+    {
+      id: "utrip-tokyo",
+      name: "University of Tokyo UTRIP 2027",
+      status: "urgent",
+      type: "International summer research internship",
+      destination: "Tokyo, Japan",
+      level: "Undergraduate (priority 3rd-year)",
+      covers: "Free housing + one-time allowance (¥140,000–170,000) for airfare and living. 6 weeks.",
+      eligibility: "All nationalities. Completed at least one year of Bachelor’s. Natural sciences focus; Mech Eng eligible if matching labs. Recommendation required.",
+      deadline: "25 December 2026, 17:00 JST",
+      link: "https://www.s.u-tokyo.ac.jp/en/utrip/",
+      linkLabel: "Official UTRIP page",
+      aerospace: "Research experience in relevant labs (physics, materials, fluid dynamics, etc.) provides strong aerospace skills bridge.",
+      next: "Identify matching labs immediately. Prepare application and secure recommendation before deadline. Highest near-term funded research path."
+    },
     {
       id: "kaust-vsrp",
       name: "KAUST Visiting Student Research Program (VSRP)",
@@ -285,45 +301,44 @@ window.BOARD = {
       deadline: "Typically February",
       link: "https://swe.org/scholarships/",
       linkLabel: "SWE Scholarships",
-      aerospace: "Support for women in aerospace/engineering.",
+      aerospace: "Engineering support.",
       next: "Excluded — women-only."
     },
     {
       id: "mitacs",
-      name: "Mitacs Globalink Research Internship",
+      name: "Mitacs Globalink",
       status: "excluded",
       type: "Research internship",
       destination: "Canada",
       level: "Undergraduate",
-      covers: "Stipend + travel",
+      covers: "Stipend + support",
       eligibility: "Nigeria is not a partner country.",
-      deadline: "Typically autumn",
+      deadline: "Typically Sep–Nov",
       link: "https://www.mitacs.ca/en/programs/globalink/globalink-research-internship",
       linkLabel: "Mitacs Globalink",
-      aerospace: "Research experience in Canadian labs.",
-      next: "Excluded — partner country restriction."
+      aerospace: "Research experience.",
+      next: "Excluded — no partner country path."
     },
     {
-      id: "australian-vacation",
-      name: "Australian University Vacation Research Programs (e.g. CSIRO, Sydney Engineering)",
+      id: "nasa-ostem",
+      name: "NASA OSTEM Internships",
       status: "excluded",
-      type: "Research internship",
-      destination: "Australia",
-      level: "Undergraduate",
-      covers: "Stipend often",
-      eligibility: "Typically require enrolment at an Australian institution + full work rights.",
-      deadline: "Varies",
-      link: "https://www.csiro.au/",
-      linkLabel: "CSIRO / Australian programs",
-      aerospace: "Research exposure when eligible.",
-      next: "Excluded — enrolment and work rights required for external Nigerian students."
+      type: "Internship",
+      destination: "NASA centres, US",
+      level: "Undergraduate / graduate",
+      covers: "Paid stipend",
+      eligibility: "US citizens only. International Internship program not currently offered.",
+      deadline: "Rolling by session",
+      link: "https://www.nasa.gov/learning-resources/internship-programs/",
+      linkLabel: "NASA Internship Programs",
+      aerospace: "Direct NASA experience.",
+      next: "Excluded — citizenship restriction. Monitor for any future international pathways."
     }
   ],
   nextSteps: [
-    "Join AIAA student membership immediately and prepare Denise Ponchak materials.",
-    "Browse KAUST VSRP projects and submit 1–2 applications.",
-    "Start faculty outreach for 2027 summer: identify and email 20–40 relevant labs.",
-    "Contact IAESTE Nigeria with CV.",
-    "Build portfolio with projects, CFD/CAD, and competitions (RAeS design, SAE Aero next cycle)."
+    "URGENT: Apply to UTRIP (closes 25 Dec) if a matching lab is found. Secure recommendation now.",
+    "Join AIAA as student member and prepare for Denise Ponchak scholarship (closes 31 Jan 2027).",
+    "Email IAESTE Nigeria with CV. Continue targeted faculty outreach emails for summer 2027 research slots.",
+    "Monitor Carewave for next local bridge-funding cycle. Build portfolio via RAeS design competition and personal projects."
   ]
 };
