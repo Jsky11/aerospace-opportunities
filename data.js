@@ -1,9 +1,9 @@
 window.BOARD = {
   updated: "2026-12-06",
   timezone: "Africa/Lagos",
-  profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus",
-  summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year). IIT Hyderabad MAEstro closes 10 Dec (final-year + top 20% — limited current fit). EAA scholarships close 16 Dec (US/Canada preference — limited direct fit). INTERNATIONAL: AIAA Denise Ponchak open to non-US until 31 Jan 2027. KAUST VSRP year-round fully funded. IAESTE ongoing. Faculty outreach peak Oct–Jan (highest-probability path). RAeS Light Aircraft Design Competition open (deadline 31 Aug 2027). Caltech SURF campus track open (due 22 Feb 2027; mentor required). UCSD CEER self-funded REU open to internationals (due 15 Mar 2027). Forecasts: GE UK autumn (sponsorship possible but competitive), RAeS Futures May–June 2027, Dawn Aerospace NZ ~30 June (nationality barriers), EPFL E3 next cycle ~Oct 2027. Citizenship-restricted (NSF REU, NASA OSTEM, Mitacs, ESA, Australian local-enrolment) and women-only programmes excluded.",
-  stats: { urgent: 1, open: 9, forecast: 6, excluded: 5 },
+  profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis, CFD/conjugate heat transfer (joshuajoseph.page.gd)",
+  summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year; high portfolio fit). KAUST VSRP year-round fully funded (excellent thermal/CFD/systems match). AIAA Denise Ponchak open to non-US until 31 Jan 2027. Faculty outreach peak Oct–Jan (highest-probability path). Commercial NewSpace: Dawn Aerospace (propulsion/thruster – strong micro-turboprop fit, nationality checks), Isar Aerospace working-student (systems/structures, Germany), GE UK placements forecast (sponsorship barrier). IAESTE ongoing. RAeS Light Aircraft Design open (31 Aug 2027). Citizenship-restricted (most NSF REU, NASA OSTEM, Rocket Lab US ITAR, Mitacs) and women-only programmes excluded.",
+  stats: { urgent: 1, open: 9, forecast: 7, excluded: 6 },
   deadlines: [
     { date: "2026-12-10", label: "IIT Hyderabad MAEstro closes", hint: "Final-year residential research — limited fit", status: "open" },
     { date: "2026-12-16", label: "EAA Post-Secondary scholarships close", hint: "US/Canada study support — limited fit", status: "open" },
@@ -29,7 +29,7 @@ window.BOARD = {
       deadline: "25 December 2026, 17:00 JST",
       link: "https://www.s.u-tokyo.ac.jp/en/utrip/",
       linkLabel: "Official UTRIP page",
-      aerospace: "Research experience in relevant labs (physics, materials, fluid dynamics, etc.) provides strong aerospace skills bridge.",
+      aerospace: "Research experience in relevant labs provides strong aerospace skills bridge. Portfolio fit: high – extends computational mechanics / systems narrative.",
       next: "Identify matching labs immediately. Prepare application and secure recommendation before deadline. Highest near-term funded research path."
     },
     {
@@ -44,7 +44,7 @@ window.BOARD = {
       deadline: "Open all year (apply anytime)",
       link: "https://admissions.kaust.edu.sa/study/internships",
       linkLabel: "Official KAUST internships page",
-      aerospace: "Mechanical engineering and related research projects available; strong research experience bridge into aerospace skills.",
+      aerospace: "Mechanical engineering and related research projects available. Portfolio fit: very high – thermal, CFD, systems, propulsion-adjacent match micro-turboprop FEA and CubeSat work.",
       next: "Browse available projects, prepare transcripts, CV, statement of purpose, recommendation and passport. Apply early."
     },
     {
@@ -59,7 +59,7 @@ window.BOARD = {
       deadline: "Opens 15 October 2026; closes 31 January 2027 (yearly)",
       link: "https://aiaa.org/get-involved/university-students/undergraduate-scholarships-graduate-awards/",
       linkLabel: "AIAA scholarships page",
-      aerospace: "Direct aerospace society support; Denise Ponchak targets digital avionics.",
+      aerospace: "Direct aerospace society support; Denise Ponchak targets digital avionics. Portfolio fit: good – systems / avionics complements satellite work.",
       next: "Join AIAA as student member now. Prepare essay and recommendation for the open window. Prioritize Denise Ponchak."
     },
     {
@@ -74,7 +74,7 @@ window.BOARD = {
       deadline: "Offer-driven / rolling via national committee",
       link: "https://iaeste.ng/",
       linkLabel: "IAESTE Nigeria",
-      aerospace: "Filter for aerospace, aeronautical, automotive, or manufacturing offers that build relevant skills.",
+      aerospace: "Filter for aerospace, aeronautical, automotive, or manufacturing offers that build relevant skills. Portfolio fit: variable by offer.",
       next: "Email nigeria@iaeste.org with English CV, subject list, and contact details. Monitor global portal for offers."
     },
     {
@@ -89,23 +89,38 @@ window.BOARD = {
       deadline: "Ongoing; peak outreach window October–January for northern-hemisphere summer",
       link: "https://www.pathwaystoscience.org/",
       linkLabel: "PathwaysToScience + individual university AE/ME pages",
-      aerospace: "Highest-probability realistic path for international mechanical/aerospace undergrads. Labs in propulsion, structures, manufacturing, space systems often open to motivated visitors.",
-      next: "Identify 20–40 faculty whose research matches your interests. Send tailored CV + transcript + short research interest email. Start immediately for 2027 summer."
+      aerospace: "Highest-probability realistic path. Labs in propulsion, structures, manufacturing, space systems often open to motivated visitors. Portfolio fit: high – leverage micro-turboprop, CubeSat, CFD projects in outreach emails.",
+      next: "Identify 20–40 faculty whose research matches your interests. Send tailored CV + transcript + short research interest email + portfolio link. Start immediately for 2027 summer."
     },
     {
-      id: "sae-aero",
-      name: "SAE Aero Design Competition",
+      id: "dawn-aerospace",
+      name: "Dawn Aerospace (NZ / Delft) Internships & Working Student",
       status: "forecast",
-      type: "International team competition",
-      destination: "US (East/West events)",
-      level: "Undergraduate teams (university teams eligible)",
-      covers: "Competition experience; registration fee applies (~$1,650–1,850).",
-      eligibility: "University student teams. International teams participate. Strong Mech/Aero design, manufacturing, and testing exposure.",
-      deadline: "2026 registration closed 30 November 2026. Monitor for 2027 lottery (typically Sep–Nov)",
-      link: "https://www.saeaerodesign.com/",
-      linkLabel: "SAE Aero Design",
-      aerospace: "Hands-on aircraft design, build, and flight competition. Excellent portfolio builder.",
-      next: "Form or join a UNILAG team early. Monitor for next registration lottery window."
+      type: "International commercial NewSpace internship",
+      destination: "Christchurch NZ / Delft Netherlands",
+      level: "Undergraduate (at least 2 years) / working student",
+      covers: "Hands-on projects in in-space propulsion, thruster development, systems design, spaceplane programmes.",
+      eligibility: "Mechanical/Aerospace eligible in principle. NZ roles often prefer certain nationalities; Delft more open but onsite. Verify current postings and work-authorisation carefully.",
+      deadline: "NZ summer typically ~30 June; Delft roles more continuous",
+      link: "https://dawnaerospace.com/",
+      linkLabel: "Dawn Aerospace careers",
+      aerospace: "Direct work on propulsion and spaceplane systems. Portfolio fit: very high – extends micro-turboprop / FEA / systems threads into real industrial propulsion.",
+      next: "Monitor careers page and Greenhouse boards. Apply only after confirming eligibility and strong project match."
+    },
+    {
+      id: "isar-aerospace",
+      name: "Isar Aerospace Working Student Roles (Germany)",
+      status: "forecast",
+      type: "International commercial NewSpace working-student",
+      destination: "Parsdorf / Ottobrunn, Germany",
+      level: "Enrolled BSc/MSc Aerospace, Mechanical, Systems",
+      covers: "Systems engineering, launch-vehicle structures, flight safety, ground systems, fluids. Onsite.",
+      eligibility: "Currently enrolled; German university enrolment often preferred for working-student contracts. English required; German a plus.",
+      deadline: "Rolling / posting-dependent",
+      link: "https://www.isaraerospace.com/",
+      linkLabel: "Isar Aerospace careers",
+      aerospace: "Real launch-vehicle systems and structures work. Portfolio fit: high – systems, structures, data analysis align with existing projects.",
+      next: "Watch careers page for new working-student postings. Confirm study/work status before applying."
     },
     {
       id: "caltech-surf",
@@ -119,7 +134,7 @@ window.BOARD = {
       deadline: "Opened 1 November 2026; applications due 22 February 2027",
       link: "https://sfp.caltech.edu/programs/surf",
       linkLabel: "Caltech SURF",
-      aerospace: "High-quality research experience in a top US engineering environment.",
+      aerospace: "High-quality research experience. Portfolio fit: good if mentor match found in propulsion/structures/thermal.",
       next: "Secure faculty mentor via outreach. Prepare proposal and materials. Confirm details on official site."
     },
     {
@@ -134,7 +149,7 @@ window.BOARD = {
       deadline: "Entry deadline 31 August 2027 23:59 BST",
       link: "https://www.aerosociety.com/get-involved/specialist-groups/business-general-aviation/general-aviation/light-aircraft-design-competition-2026-27/",
       linkLabel: "RAeS Light Aircraft Design Competition",
-      aerospace: "Hands-on conceptual aircraft design experience. Strong portfolio evidence for Mech/Aero skills.",
+      aerospace: "Hands-on conceptual aircraft design. Portfolio fit: high – aircraft/UAV design experience complements micro-turboprop and systems work.",
       next: "Register interest on official page. Begin conceptual design work. Suitable as individual or UNILAG team project."
     },
     {
@@ -149,53 +164,8 @@ window.BOARD = {
       deadline: "15 March 2027 (rolling admissions)",
       link: "https://armor.ucsd.edu/apply/ceer-summer-reu",
       linkLabel: "UCSD CEER Summer REU",
-      aerospace: "Structures, extreme events, and multidisciplinary research bridge for mechanical/aerospace skills.",
+      aerospace: "Structures and multidisciplinary research. Portfolio fit: moderate – structures/FEA bridge.",
       next: "Review projects. Prepare transcript, CV, and application. Arrange funding for fee and housing if selected."
-    },
-    {
-      id: "iith-maestro",
-      name: "IIT Hyderabad MAEstro (Mechanical & Aerospace Engineering Student Research Opportunity)",
-      status: "open",
-      type: "International research internship",
-      destination: "Hyderabad, India (IIT Hyderabad campus)",
-      level: "Final-year BE/B.Tech (non-IITH) in Mechanical, Aerospace, Production, Robotics, Mechatronics",
-      covers: "₹7,000 monthly fellowship + hostel accommodation (mess charges borne by intern). Semester-long from 18 Jan 2027.",
-      eligibility: "Final-year students outside IITH. Top 20% of program (certified by Head of Institution). Full-time residential.",
-      deadline: "10 December 2026",
-      link: "https://mae.iith.ac.in/maestro.html",
-      linkLabel: "IIT Hyderabad MAEstro",
-      aerospace: "Research exposure in CFD, drone technology, digital twins, metamaterials and related aerospace/mechanical topics.",
-      next: "Confirm final-year and top-20% eligibility. Prepare NoC and CV. Apply via official form before 10 Dec only if eligible."
-    },
-    {
-      id: "eaa-scholarships",
-      name: "EAA Aviation Foundation Post-Secondary Scholarships",
-      status: "open",
-      type: "International scholarship (study support)",
-      destination: "US/Canada study or flight training",
-      level: "Students aged 16+ pursuing post-secondary aviation-related fields",
-      covers: "Variable awards for tuition or flight training.",
-      eligibility: "Citizens/residents of US/Canada or eligible to study/work there (visa). Preference for EAA members. Minimum 2.5 GPA. Limited direct fit for Nigeria-based student unless planning US/Canada study.",
-      deadline: "16 December 2026",
-      link: "https://www.eaa.org/eaa/learn-to-fly/scholarships/post-secondary-scholarships",
-      linkLabel: "EAA Post-Secondary Scholarships",
-      aerospace: "Support for aerospace engineering or aviation studies. Secondary priority given residency preference.",
-      next: "Review if planning future US/Canada study. Join EAA if applying."
-    },
-    {
-      id: "carewave",
-      name: "Carewave ASPIRE Scholarship Programme (CASP) 2026",
-      status: "forecast",
-      type: "Local undergraduate scholarship",
-      destination: "Nigeria (cash award)",
-      level: "Nigerian undergrads at eligible Federal Universities",
-      covers: "₦500,000 per year; tuition and living support components reported.",
-      eligibility: "Nigerian citizen. Mechanical Engineering explicitly listed. High CGPA and financial need.",
-      deadline: "Closed 9 November 2026. Monitor for 2027 cycle",
-      link: "https://carewavefoundation.org/scholarships/SCH-2026-946543",
-      linkLabel: "Carewave official page",
-      aerospace: "Local bridge funding for travel document or internship costs.",
-      next: "Monitor for next cycle opening. Useful as bridge funding when available."
     },
     {
       id: "ge-aerospace-uk",
@@ -205,11 +175,11 @@ window.BOARD = {
       destination: "UK (Cheltenham, Gloucester, other sites)",
       level: "Undergraduate engineering students returning to studies",
       covers: "Paid placement (competitive salary); pathway to graduate roles.",
-      eligibility: "Aerospace, Mechanical, related engineering. Applications from those requiring sponsorship considered, but preference for candidates with existing UK right to work. Competitive. Some FAQs note sponsorship not available for Early Careers.",
+      eligibility: "Aerospace, Mechanical, related engineering. Applications from those requiring sponsorship considered, but preference for candidates with existing UK right to work. Competitive.",
       deadline: "Autumn open; typically close end of October. Next cycle expected autumn 2027",
       link: "https://careers.geaerospace.com/global/en/uk-placements",
       linkLabel: "GE Aerospace UK Placements",
-      aerospace: "Real jet-engine and systems work with multi-disciplinary teams.",
+      aerospace: "Real jet-engine and systems work. Portfolio fit: good – industrial propulsion/systems exposure.",
       next: "Monitor for next autumn opening. Prepare strong CV highlighting mechanical/aerospace projects. Apply only if willing to discuss sponsorship."
     },
     {
@@ -224,38 +194,8 @@ window.BOARD = {
       deadline: "Opens ~6 May, closes ~5 June annually. Next expected May–June 2027",
       link: "https://www.aerosociety.com/careers-education/scholarships-bursaries/",
       linkLabel: "RAeS Scholarships & Bursaries",
-      aerospace: "Direct support for aerospace employability activities (internships, training, projects).",
+      aerospace: "Direct support for aerospace employability activities.",
       next: "Join RAeS student membership. Monitor for 2027 opening in May."
-    },
-    {
-      id: "dawn-aerospace",
-      name: "Dawn Aerospace New Zealand Summer Internships",
-      status: "forecast",
-      type: "International company internship",
-      destination: "Christchurch, New Zealand",
-      level: "Undergraduate (at least 2 years completed)",
-      covers: "Hands-on projects in in-space propulsion and spaceplane programmes.",
-      eligibility: "Mechanical/Aerospace eligible in principle. Check nationality/ITAR-style restrictions (preference often Australia, Japan, NZ, Switzerland, EU, NATO). High barrier for Nigerian nationals; monitor carefully.",
-      deadline: "Typical ~30 June for Nov–Feb internships",
-      link: "https://dawnaerospace.com/",
-      linkLabel: "Dawn Aerospace careers",
-      aerospace: "Direct work on propulsion and spaceplane systems.",
-      next: "Monitor careers page. Apply only if eligibility confirmed and strong portfolio."
-    },
-    {
-      id: "epfl-e3",
-      name: "EPFL E3 Excellence in Engineering",
-      status: "forecast",
-      type: "International summer research",
-      destination: "EPFL, Switzerland",
-      level: "Bachelor (after 2nd year) and Master’s in engineering/science",
-      covers: "Travel costs refunded on request + monthly living allowance. 8–12 weeks.",
-      eligibility: "All nationalities. Open to international students. Completed at least second year of Bachelor.",
-      deadline: "2027 cycle closed 1 November 2026. Next expected ~October 2027 for summer 2028",
-      link: "https://eee.epfl.ch/",
-      linkLabel: "EPFL E3",
-      aerospace: "Research in mechanical and aerospace-adjacent labs possible. Strong research experience.",
-      next: "Monitor official site for next cycle opening. Strong academic record required."
     }
   ],
   excluded: [
@@ -271,23 +211,38 @@ window.BOARD = {
       deadline: "Typically Feb",
       link: "https://www.nsf.gov/crssprgm/reu/",
       linkLabel: "NSF REU",
-      aerospace: "High-quality research but citizenship barrier.",
-      next: "Exclude unless specific site explicitly open to internationals (rare)."
+      aerospace: "Citizenship barrier – no realistic path.",
+      next: "Do not apply."
     },
     {
       id: "nasa-ostem",
       name: "NASA OSTEM Internships",
       status: "excluded",
       type: "Internship",
-      destination: "NASA centers",
+      destination: "NASA centres",
       level: "Undergraduate",
-      covers: "Paid",
-      eligibility: "US citizenship required.",
+      covers: "Stipend",
+      eligibility: "US citizenship required for vast majority.",
       deadline: "Varies",
       link: "https://intern.nasa.gov/",
       linkLabel: "NASA Internships",
-      aerospace: "Direct NASA exposure but citizenship restricted.",
-      next: "Exclude for Nigerian nationals."
+      aerospace: "Citizenship barrier.",
+      next: "Do not apply."
+    },
+    {
+      id: "rocket-lab-us",
+      name: "Rocket Lab US Internships (ITAR)",
+      status: "excluded",
+      type: "Company internship",
+      destination: "US sites",
+      level: "Undergraduate",
+      covers: "Paid",
+      eligibility: "US Person under ITAR required for most engineering roles.",
+      deadline: "Rolling",
+      link: "https://rocketlabcorp.com/careers/internships/",
+      linkLabel: "Rocket Lab Internships",
+      aerospace: "ITAR / citizenship barrier for Nigerian nationals.",
+      next: "Do not apply to US engineering roles."
     },
     {
       id: "mitacs",
@@ -296,52 +251,51 @@ window.BOARD = {
       type: "Research internship",
       destination: "Canada",
       level: "Undergraduate",
-      covers: "Funded",
-      eligibility: "Nigeria not a partner country.",
-      deadline: "Typically Sep",
-      link: "https://www.mitacs.ca/en/programs/globalink/globalink-research-internship",
-      linkLabel: "Mitacs Globalink",
-      aerospace: "Strong research but partner-country restriction.",
-      next: "Exclude."
+      covers: "Stipend",
+      eligibility: "Partner-country restricted; Nigeria not typically eligible.",
+      deadline: "Varies",
+      link: "https://www.mitacs.ca/",
+      linkLabel: "Mitacs",
+      aerospace: "Country restriction.",
+      next: "Do not apply."
     },
     {
-      id: "esa-intern",
-      name: "ESA Student Internships",
+      id: "women-only",
+      name: "Women-only / female-only programmes",
       status: "excluded",
-      type: "Internship",
-      destination: "ESA centers (Europe)",
-      level: "Student",
-      covers: "Paid",
-      eligibility: "Citizenship of ESA Member State, Associate, or Canada required.",
-      deadline: "Nov for following year",
-      link: "https://www.esa.int/About_Us/Careers_at_ESA/Students_and_Graduates",
-      linkLabel: "ESA Students",
-      aerospace: "Direct ESA but citizenship barrier.",
-      next: "Exclude for Nigerian nationals."
-    },
-    {
-      id: "australian-vacation",
-      name: "Australian University Vacation / Research Programs",
-      status: "excluded",
-      type: "Research internship",
-      destination: "Australia",
+      type: "Various",
+      destination: "Various",
       level: "Undergraduate",
       covers: "Varies",
-      eligibility: "Typically require enrolment at Australian institution + full work rights.",
-      deadline: "Varies",
-      link: "https://www.csiro.au/",
-      linkLabel: "Example CSIRO",
-      aerospace: "Local enrolment barrier for external Nigerian students.",
-      next: "Exclude for external applicants."
+      eligibility: "Gender-restricted – do not apply.",
+      deadline: "N/A",
+      link: "",
+      linkLabel: "",
+      aerospace: "Excluded by filter.",
+      next: "Skip."
+    },
+    {
+      id: "ee-only",
+      name: "IEEE AESS and pure EE-only programmes",
+      status: "excluded",
+      type: "Various",
+      destination: "Various",
+      level: "Undergraduate",
+      covers: "Varies",
+      eligibility: "EE-focused – outside Mech/Aerospace primary scope.",
+      deadline: "N/A",
+      link: "",
+      linkLabel: "",
+      aerospace: "Excluded by filter.",
+      next: "Skip."
     }
   ],
   nextSteps: [
-    "Apply to UTRIP immediately (identify labs, secure recommendation by 25 Dec).",
-    "Browse and apply to KAUST VSRP projects year-round.",
-    "Join AIAA student membership and prepare Denise Ponchak application (closes 31 Jan 2027).",
-    "Begin/continue faculty outreach (20–40 targeted emails) for summer 2027 research slots.",
-    "Contact IAESTE Nigeria with CV for potential aerospace/manufacturing offers.",
-    "Prepare passport and English proficiency documentation.",
-    "Build portfolio with CAD/CFD/structures projects; consider RAeS design competition."
+    "Submit UTRIP application and recommendation by 25 Dec 2026 17:00 JST",
+    "Browse KAUST VSRP projects and submit one targeted application",
+    "Join AIAA student membership; prepare Denise Ponchak materials",
+    "Continue faculty outreach emails using portfolio projects as evidence",
+    "Monitor Dawn Aerospace and Isar Aerospace postings; verify eligibility",
+    "Register / stay active with IAESTE Nigeria"
   ]
 };
