@@ -1,11 +1,11 @@
 window.BOARD = {
-  updated: "2026-12-06",
+  updated: "2026-12-07",
   timezone: "Africa/Lagos",
   profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis, CFD/conjugate heat transfer (joshuajoseph.page.gd)",
-  summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year; high portfolio fit). KAUST VSRP year-round fully funded (excellent thermal/CFD/systems match). AIAA Denise Ponchak open to non-US until 31 Jan 2027. Faculty outreach peak Oct–Jan (highest-probability path). Commercial NewSpace: Dawn Aerospace (propulsion/thruster – strong micro-turboprop fit, nationality checks), Isar Aerospace working-student (systems/structures, Germany), GE UK placements forecast (sponsorship barrier). IAESTE ongoing. RAeS Light Aircraft Design open (31 Aug 2027). Citizenship-restricted (most NSF REU, NASA OSTEM, Rocket Lab US ITAR, Mitacs) and women-only programmes excluded.",
-  stats: { urgent: 1, open: 9, forecast: 7, excluded: 6 },
+  summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year; high portfolio fit). KAUST VSRP year-round fully funded (excellent thermal/CFD/systems match). AIAA Denise Ponchak open to non-US until 31 Jan 2027. Faculty outreach peak Oct–Jan (highest-probability path). Commercial NewSpace: Dawn Aerospace (propulsion/thruster – strong micro-turboprop fit, nationality checks), Isar Aerospace working-student (systems/structures, Germany), Orbex (UK launch vehicle – monitor next cycle), GE UK placements forecast (sponsorship barrier). IAESTE ongoing. RAeS Light Aircraft Design open (31 Aug 2027). Citizenship-restricted (most NSF REU, NASA OSTEM, Rocket Lab US ITAR, Mitacs) and women-only programmes excluded.",
+  stats: { urgent: 1, open: 9, forecast: 8, excluded: 6 },
   deadlines: [
-    { date: "2026-12-10", label: "IIT Hyderabad MAEstro closes", hint: "Final-year residential research — limited fit", status: "open" },
+    { date: "2026-12-10", label: "IIT Hyderabad MAEstro closes", hint: "Final-year residential research — limited fit for 300-level", status: "open" },
     { date: "2026-12-16", label: "EAA Post-Secondary scholarships close", hint: "US/Canada study support — limited fit", status: "open" },
     { date: "2026-12-25", label: "UTRIP University of Tokyo closes", hint: "URGENT – fully funded research", status: "urgent" },
     { date: "2027-01-31", label: "AIAA scholarships close", hint: "Denise Ponchak for non-US", status: "open" },
@@ -100,7 +100,7 @@ window.BOARD = {
       destination: "Christchurch NZ / Delft Netherlands",
       level: "Undergraduate (at least 2 years) / working student",
       covers: "Hands-on projects in in-space propulsion, thruster development, systems design, spaceplane programmes.",
-      eligibility: "Mechanical/Aerospace eligible in principle. NZ roles often prefer certain nationalities; Delft more open but onsite. Verify current postings and work-authorisation carefully.",
+      eligibility: "Mechanical/Aerospace eligible in principle. NZ roles often prefer certain nationalities (AU/JP/NZ/CH/EU/NATO); Delft more open but onsite. Verify current postings and work-authorisation carefully.",
       deadline: "NZ summer typically ~30 June; Delft roles more continuous",
       link: "https://dawnaerospace.com/",
       linkLabel: "Dawn Aerospace careers",
@@ -121,6 +121,21 @@ window.BOARD = {
       linkLabel: "Isar Aerospace careers",
       aerospace: "Real launch-vehicle systems and structures work. Portfolio fit: high – systems, structures, data analysis align with existing projects.",
       next: "Watch careers page for new working-student postings. Confirm study/work status before applying."
+    },
+    {
+      id: "orbex",
+      name: "Orbex Internship Programme (Scotland)",
+      status: "forecast",
+      type: "International commercial NewSpace internship",
+      destination: "Forres, Scotland, UK",
+      level: "Undergraduate / postgraduate in Mech, Aerospace, related",
+      covers: "Hands-on roles in AIT, structures, avionics, ground systems for orbital launch vehicle. Paid.",
+      eligibility: "Open to undergrads/postgrads in relevant fields. Current 2025/26 intake closed; monitor next cycle. No strict citizenship barrier apparent.",
+      deadline: "Typically early year for next cycle; register for notifications",
+      link: "https://orbex.space/work-with-us/internships",
+      linkLabel: "Orbex internships",
+      aerospace: "Launch vehicle structures, AIT, systems. Portfolio fit: high – mechanical design, structures, systems complement existing work.",
+      next: "Register interest on official page for next opening notification. Prepare strong CV highlighting CAD/FEA/structures projects."
     },
     {
       id: "caltech-surf",
@@ -295,7 +310,7 @@ window.BOARD = {
     "Browse KAUST VSRP projects and submit one targeted application",
     "Join AIAA student membership; prepare Denise Ponchak materials",
     "Continue faculty outreach emails using portfolio projects as evidence",
-    "Monitor Dawn Aerospace and Isar Aerospace postings; verify eligibility",
+    "Monitor Dawn Aerospace, Isar Aerospace and Orbex postings; verify eligibility",
     "Register / stay active with IAESTE Nigeria"
   ]
 };
