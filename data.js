@@ -1,9 +1,9 @@
 window.BOARD = {
-  updated: "2026-12-07",
+  updated: "2026-12-08",
   timezone: "Africa/Lagos",
   profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis, CFD/conjugate heat transfer (joshuajoseph.page.gd)",
-  summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year; high portfolio fit). KAUST VSRP year-round fully funded (excellent thermal/CFD/systems match). AIAA Denise Ponchak open to non-US until 31 Jan 2027. Faculty outreach peak Oct–Jan (highest-probability path). Commercial NewSpace: Dawn Aerospace (propulsion/thruster – strong micro-turboprop fit, nationality checks), Isar Aerospace working-student (systems/structures, Germany), Orbex (UK launch vehicle – monitor next cycle), GE UK placements forecast (sponsorship barrier). IAESTE ongoing. RAeS Light Aircraft Design open (31 Aug 2027). Citizenship-restricted (most NSF REU, NASA OSTEM, Rocket Lab US ITAR, Mitacs) and women-only programmes excluded.",
-  stats: { urgent: 1, open: 9, forecast: 8, excluded: 6 },
+  summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year; high portfolio fit). KAUST VSRP year-round fully funded (excellent thermal/CFD/systems match). AIAA Denise Ponchak open to non-US until 31 Jan 2027. Faculty outreach peak Oct–Jan (highest-probability path). Commercial NewSpace: Dawn Aerospace (propulsion/thruster – strong micro-turboprop fit, nationality checks), Isar Aerospace working-student (systems/structures, Germany), Orbex (UK launch vehicle – monitor next cycle), ICEYE Intern Lab (satellite/HAPS – visa pathway possible), GE UK placements forecast (sponsorship barrier). IAESTE ongoing. RAeS Light Aircraft Design open (31 Aug 2027). Citizenship-restricted (most NSF REU, NASA OSTEM, Rocket Lab US ITAR, Mitacs) and women-only programmes excluded.",
+  stats: { urgent: 1, open: 10, forecast: 8, excluded: 6 },
   deadlines: [
     { date: "2026-12-10", label: "IIT Hyderabad MAEstro closes", hint: "Final-year residential research — limited fit for 300-level", status: "open" },
     { date: "2026-12-16", label: "EAA Post-Secondary scholarships close", hint: "US/Canada study support — limited fit", status: "open" },
@@ -136,6 +136,21 @@ window.BOARD = {
       linkLabel: "Orbex internships",
       aerospace: "Launch vehicle structures, AIT, systems. Portfolio fit: high – mechanical design, structures, systems complement existing work.",
       next: "Register interest on official page for next opening notification. Prepare strong CV highlighting CAD/FEA/structures projects."
+    },
+    {
+      id: "iceye-intern",
+      name: "ICEYE Intern Lab (Finland / Spain)",
+      status: "open",
+      type: "International commercial NewSpace internship",
+      destination: "Espoo Finland / Valencia Spain",
+      level: "Bachelor’s (3rd year+) or Master’s in Mech/Aero/related",
+      covers: "Fully paid onsite internship (3–6 months). Relocation / visa support possible.",
+      eligibility: "Currently enrolled. Eligible to work in Finland or Spain (EU/EEA or able to secure visa with company support). Security screening where required. English required.",
+      deadline: "Rolling / posting-dependent (some cycles close mid-December)",
+      link: "https://www.iceye.com/careers",
+      linkLabel: "ICEYE Careers",
+      aerospace: "Satellite missions, structures, HAPS/UAV systems. Portfolio fit: high – extends CubeSat feasibility, structures/FEA and agricultural drone threads into industrial satellite operations.",
+      next: "Check current Intern Lab openings. Confirm visa pathway early. Apply only to roles matching mechanical/systems strengths."
     },
     {
       id: "caltech-surf",
@@ -310,7 +325,7 @@ window.BOARD = {
     "Browse KAUST VSRP projects and submit one targeted application",
     "Join AIAA student membership; prepare Denise Ponchak materials",
     "Continue faculty outreach emails using portfolio projects as evidence",
-    "Monitor Dawn Aerospace, Isar Aerospace and Orbex postings; verify eligibility",
-    "Register / stay active with IAESTE Nigeria"
+    "Monitor Dawn Aerospace, Isar, Orbex and ICEYE postings; verify eligibility and visa pathways",
+    "Register / stay active with IAESTE Nigeria and local RAeS / YAPI networks"
   ]
 };
