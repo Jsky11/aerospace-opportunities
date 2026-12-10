@@ -1,5 +1,5 @@
 window.BOARD = {
-  updated: "2026-12-09",
+  updated: "2026-12-10",
   timezone: "Africa/Lagos",
   profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis, CFD/conjugate heat transfer (joshuajoseph.page.gd)",
   summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year; high portfolio fit). ICEYE Intern Lab some cycles closing ~20 Dec (visa pathway possible; check immediately). KAUST VSRP year-round fully funded (excellent thermal/CFD/systems match). AIAA Denise Ponchak open to non-US until 31 Jan 2027. Faculty outreach peak Oct–Jan (highest-probability path). Commercial NewSpace: Dawn Aerospace (propulsion/thruster – strong micro-turboprop fit, nationality checks), Isar Aerospace working-student (systems/structures, Germany), Orbex (UK launch vehicle – monitor next cycle), GE UK placements forecast (sponsorship barrier). IAESTE ongoing. RAeS Light Aircraft Design open (31 Aug 2027). Citizenship-restricted (most NSF REU, NASA OSTEM, Rocket Lab US ITAR, Mitacs) and women-only programmes excluded.",
@@ -268,12 +268,12 @@ window.BOARD = {
       destination: "US sites",
       level: "Undergraduate",
       covers: "Paid",
-      eligibility: "US Person under ITAR required for most engineering roles.",
+      eligibility: "US Person under ITAR required.",
       deadline: "Rolling",
       link: "https://rocketlabcorp.com/careers/internships/",
       linkLabel: "Rocket Lab Internships",
-      aerospace: "ITAR / citizenship barrier for Nigerian nationals.",
-      next: "Do not apply to US engineering roles."
+      aerospace: "ITAR citizenship barrier.",
+      next: "Do not apply to US roles."
     },
     {
       id: "mitacs",
@@ -282,12 +282,27 @@ window.BOARD = {
       type: "Research internship",
       destination: "Canada",
       level: "Undergraduate",
-      covers: "Stipend",
-      eligibility: "Partner-country restricted; Nigeria not typically eligible.",
+      covers: "Stipend + travel",
+      eligibility: "Nigeria is not a partner country.",
+      deadline: "Typically",
+      link: "https://www.mitacs.ca/en/programs/globalink/globalink-research-internship",
+      linkLabel: "Mitacs Globalink",
+      aerospace: "No realistic path for Nigerian applicants.",
+      next: "Do not apply."
+    },
+    {
+      id: "australian-local",
+      name: "Australian programs requiring local enrollment + work rights",
+      status: "excluded",
+      type: "Internship / research",
+      destination: "Australia",
+      level: "Undergraduate",
+      covers: "Varies",
+      eligibility: "Most require current Australian university enrollment and work rights.",
       deadline: "Varies",
-      link: "https://www.mitacs.ca/",
-      linkLabel: "Mitacs",
-      aerospace: "Country restriction.",
+      link: "",
+      linkLabel: "N/A",
+      aerospace: "No realistic path without local enrollment.",
       next: "Do not apply."
     },
     {
@@ -298,36 +313,21 @@ window.BOARD = {
       destination: "Various",
       level: "Undergraduate",
       covers: "Varies",
-      eligibility: "Gender-restricted – do not apply.",
-      deadline: "N/A",
+      eligibility: "Restricted to women; do not apply.",
+      deadline: "Varies",
       link: "",
-      linkLabel: "",
-      aerospace: "Excluded by filter.",
-      next: "Skip."
-    },
-    {
-      id: "ee-only",
-      name: "IEEE AESS and pure EE-only programmes",
-      status: "excluded",
-      type: "Various",
-      destination: "Various",
-      level: "Undergraduate",
-      covers: "Varies",
-      eligibility: "EE-focused – outside Mech/Aerospace primary scope.",
-      deadline: "N/A",
-      link: "",
-      linkLabel: "",
-      aerospace: "Excluded by filter.",
-      next: "Skip."
+      linkLabel: "N/A",
+      aerospace: "Eligibility mismatch.",
+      next: "Do not apply."
     }
   ],
   nextSteps: [
-    "Submit UTRIP application and recommendation by 25 Dec 2026 17:00 JST",
-    "Check ICEYE Intern Lab postings before mid-December deadlines; confirm visa pathway",
-    "Browse KAUST VSRP projects and submit one targeted application",
-    "Join AIAA student membership; prepare Denise Ponchak materials",
-    "Continue faculty outreach emails using portfolio projects as evidence",
-    "Monitor Dawn Aerospace, Isar, Orbex postings; verify eligibility and visa pathways",
-    "Register / stay active with IAESTE Nigeria and local RAeS / YAPI networks"
+    "Immediate: Prepare and submit UTRIP application + recommendation (deadline 25 Dec).",
+    "Ongoing: Browse KAUST VSRP projects and apply to matching thermal/CFD/systems labs.",
+    "Join AIAA student membership and prepare Denise Ponchak materials.",
+    "Launch faculty outreach emails this month (peak window). Leverage portfolio projects.",
+    "Monitor ICEYE careers for matching mechanical/structures roles; confirm visa path.",
+    "Register interest in RAeS Light Aircraft Design Competition.",
+    "Check Dawn Aerospace / Isar / Orbex career pages periodically for openings that clear eligibility."
   ]
 };
