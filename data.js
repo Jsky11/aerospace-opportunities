@@ -2,8 +2,8 @@ window.BOARD = {
   updated: "2026-12-10",
   timezone: "Africa/Lagos",
   profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis, CFD/conjugate heat transfer (joshuajoseph.page.gd)",
-  summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year; high portfolio fit). ICEYE Intern Lab some cycles closing ~20 Dec (visa pathway possible; check immediately). KAUST VSRP year-round fully funded (excellent thermal/CFD/systems match). AIAA Denise Ponchak open to non-US until 31 Jan 2027. Faculty outreach peak Oct–Jan (highest-probability path). Commercial NewSpace: Dawn Aerospace (propulsion/thruster – strong micro-turboprop fit, nationality checks), Isar Aerospace working-student (systems/structures, Germany), Orbex (UK launch vehicle – monitor next cycle), GE UK placements forecast (sponsorship barrier). IAESTE ongoing. RAeS Light Aircraft Design open (31 Aug 2027). AUSMP (Augustine Udefa) year-round mentorship for fully-funded graduate scholarships abroad (Africa-eligible, permanent forecast). Citizenship-restricted (most NSF REU, NASA OSTEM, Rocket Lab US ITAR, Mitacs) and women-only programmes excluded.",
-  stats: { urgent: 1, open: 10, forecast: 9, excluded: 6 },
+  summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year; high portfolio fit). ICEYE Intern Lab some cycles closing ~20 Dec (visa pathway possible; check immediately). KAUST VSRP year-round fully funded (excellent thermal/CFD/systems match). AIAA Denise Ponchak open to non-US until 31 Jan 2027. Faculty outreach peak Oct–Jan (highest-probability path). Commercial NewSpace: Dawn Aerospace (propulsion/thruster – strong micro-turboprop fit, nationality checks), Isar Aerospace working-student (systems/structures, Germany), Orbex (UK launch vehicle – monitor next cycle), GE UK placements forecast (sponsorship barrier). IAESTE ongoing. RAeS Light Aircraft Design open (31 Aug 2027). Citizenship-restricted (most NSF REU, NASA OSTEM, Rocket Lab US ITAR, Mitacs) and women-only programmes excluded.",
+  stats: { urgent: 1, open: 10, forecast: 8, excluded: 6 },
   deadlines: [
     { date: "2026-12-10", label: "IIT Hyderabad MAEstro closes", hint: "Final-year residential research — limited fit for 300-level", status: "open" },
     { date: "2026-12-16", label: "EAA Post-Secondary scholarships close", hint: "US/Canada study support — limited fit", status: "open" },
@@ -227,21 +227,6 @@ window.BOARD = {
       linkLabel: "RAeS Scholarships & Bursaries",
       aerospace: "Direct support for aerospace employability activities.",
       next: "Join RAeS student membership. Monitor for 2027 opening in May."
-    },
-    {
-      id: "ausmp-udefa",
-      name: "Augustine Udefa Scholarship Mentorship Program (AUSMP)",
-      status: "forecast",
-      type: "Mentorship + graduate scholarship preparation",
-      destination: "Fully funded graduate study in USA, Asia, Europe or Australia (via mentorship)",
-      level: "African undergraduates / recent graduates preparing for Master’s or PhD",
-      covers: "One-on-one mentorship and preparation until mentee secures a fully funded graduate scholarship abroad. Not a direct tuition award; focuses on applications, tests, funding strategy and visa readiness.",
-      eligibility: "African descent. Minimum CGPA 4.00/5.00 or 3.00/4.00 at bachelor’s (and master’s if applicable). Must demonstrate lack of funding for graduate study abroad. Applicants should already know target institutions/programs and their requirements.",
-      deadline: "Applications accepted all year round (rolling). Mentorship continues until funded place secured.",
-      link: "https://www.augustineudefafoundation.com/mentor.html",
-      linkLabel: "Official AUSMP application page",
-      aerospace: "Strong fit for high-achieving Mech Eng students targeting aerospace/space graduate programs abroad. Portfolio (micro-turboprop, CubeSat, CFD) strengthens applications once in mentorship. Permanent monitoring item because it is year-round.",
-      next: "Prepare personal statement, unofficial transcripts, cover letter, CV, and three academic recommendation letters. List up to 5 target institutions/programs. Submit both forms on the official site. Use same Google email for both steps."
     }
   ],
   excluded: [
@@ -343,7 +328,6 @@ window.BOARD = {
     "Launch faculty outreach emails this month (peak window). Leverage portfolio projects.",
     "Monitor ICEYE careers for matching mechanical/structures roles; confirm visa path.",
     "Register interest in RAeS Light Aircraft Design Competition.",
-    "Check Dawn Aerospace / Isar / Orbex career pages periodically for openings that clear eligibility.",
-    "AUSMP (year-round): Assemble personal statement, transcripts, CV, cover letter and 3 academic refs; submit both forms on augustineudefafoundation.com/mentor.html when ready."
+    "Check Dawn Aerospace / Isar / Orbex career pages periodically for openings that clear eligibility."
   ]
 };
