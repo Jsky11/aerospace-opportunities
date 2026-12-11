@@ -28,7 +28,19 @@
   filters.forEach((btn) => btn.classList.toggle("active", btn.dataset.filter === activeFilter));
 
   updatedEl.textContent = "Updated " + board.updated + " · " + board.timezone;
-  summaryEl.textContent = board.summary;
+  // summary may be a string (legacy) or array of bullet strings
+  (function () {
+    function esc(str) {
+      return String(str).replace(/&/g, "&").replace(/</g, "<").replace(/>/g, ">").replace(/"/g, """);
+    }
+    if (Array.isArray(board.summary)) {
+      summaryEl.innerHTML = "<ul class=\"summary-bullets\">" +
+        board.summary.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") +
+        "</ul>";
+    } else {
+      summaryEl.textContent = board.summary || "";
+    }
+  })();
 
   statsEl.innerHTML = [
     ["Urgent", board.stats.urgent, "urgent"],
@@ -279,7 +291,7 @@
   }
 
   function escapeHtml(str) {
-    return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    return String(str).replace(/&/g, "&").replace(/</g, "<").replace(/>/g, ">").replace(/"/g, """);
   }
   function escapeAttr(str) { return escapeHtml(str).replace(/'/g, "&#39;"); }
 
