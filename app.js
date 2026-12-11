@@ -32,10 +32,10 @@
   (function () {
     function esc(str) {
       return String(str)
-        .replace(/&/g, "&")
-        .replace(/</g, "<")
-        .replace(/>/g, ">")
-        .replace(/"/g, """);
+        .replace(/&/g, "&" + "amp;")
+        .replace(/</g, "&" + "lt;")
+        .replace(/>/g, "&" + "gt;")
+        .replace(/"/g, "&" + "quot;");
     }
     if (Array.isArray(board.summary)) {
       summaryEl.innerHTML = "<ul class=\"summary-bullets\">" +
@@ -296,12 +296,12 @@
 
   function escapeHtml(str) {
     return String(str)
-      .replace(/&/g, "&")
-      .replace(/</g, "<")
-      .replace(/>/g, ">")
-      .replace(/"/g, """);
+      .replace(/&/g, "&" + "amp;")
+      .replace(/</g, "&" + "lt;")
+      .replace(/>/g, "&" + "gt;")
+      .replace(/"/g, "&" + "quot;");
   }
-  function escapeAttr(str) { return escapeHtml(str).replace(/'/g, "&#39;"); }
+  function escapeAttr(str) { return escapeHtml(str).replace(/'/g, "&#" + "39;"); }
 
   /* ---------- Theme (unchanged behaviour) ---------- */
   const themeToggle = document.getElementById("theme-toggle");
