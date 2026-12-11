@@ -1,11 +1,12 @@
 window.BOARD = {
-  updated: "2026-12-10",
+  updated: "2026-12-11",
   timezone: "Africa/Lagos",
-  profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis, CFD/conjugate heat transfer (joshuajoseph.page.gd)",
-  summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year; high portfolio fit). ICEYE Intern Lab some cycles closing ~20 Dec (visa pathway possible; check immediately). KAUST VSRP year-round fully funded (excellent thermal/CFD/systems match). AIAA Denise Ponchak open to non-US until 31 Jan 2027. Faculty outreach peak Oct–Jan (highest-probability path). Commercial NewSpace: Dawn Aerospace (propulsion/thruster – strong micro-turboprop fit, nationality checks), Isar Aerospace working-student (systems/structures, Germany), Orbex (UK launch vehicle – monitor next cycle), GE UK placements forecast (sponsorship barrier). IAESTE ongoing. RAeS Light Aircraft Design open (31 Aug 2027). Citizenship-restricted (most NSF REU, NASA OSTEM, Rocket Lab US ITAR, Mitacs) and women-only programmes excluded.",
-  stats: { urgent: 1, open: 10, forecast: 8, excluded: 6 },
+  profile: "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization (joshuajoseph.page.gd)",
+  summary: "URGENT: UTRIP University of Tokyo closes 25 Dec 2026 (strong funded research path; priority 3rd-year; high portfolio fit). LPI Summer Intern 2027 closes 14 Dec (fully funded, open to non-designated foreign nationals). ICEYE Intern Lab some cycles closing ~20 Dec (visa pathway possible). KAUST VSRP year-round fully funded (excellent thermal/CFD/systems match). AIAA Denise Ponchak open to non-US until 31 Jan 2027. Faculty outreach peak Oct–Jan (highest-probability path). Commercial NewSpace: Dawn Aerospace (propulsion/thruster – strong micro-turboprop fit, nationality checks), Isar Aerospace working-student (systems/structures, Germany), Orbex (UK launch vehicle – monitor next cycle), GE UK placements forecast (sponsorship barrier). IAESTE ongoing. RAeS Light Aircraft Design open (31 Aug 2027). Citizenship-restricted (most NSF REU, NASA OSTEM, Rocket Lab US ITAR, Mitacs) and women-only programmes excluded.",
+  stats: { urgent: 2, open: 11, forecast: 8, excluded: 6 },
   deadlines: [
     { date: "2026-12-10", label: "IIT Hyderabad MAEstro closes", hint: "Final-year residential research — limited fit for 300-level", status: "open" },
+    { date: "2026-12-14", label: "LPI Summer Intern Program closes", hint: "URGENT – fully funded planetary research, open to most internationals", status: "urgent" },
     { date: "2026-12-16", label: "EAA Post-Secondary scholarships close", hint: "US/Canada study support — limited fit", status: "open" },
     { date: "2026-12-20", label: "ICEYE Intern Lab some cycles close", hint: "Check careers page; visa support possible", status: "open" },
     { date: "2026-12-25", label: "UTRIP University of Tokyo closes", hint: "URGENT – fully funded research", status: "urgent" },
@@ -32,6 +33,21 @@ window.BOARD = {
       linkLabel: "Official UTRIP page",
       aerospace: "Research experience in relevant labs provides strong aerospace skills bridge. Portfolio fit: high – extends computational mechanics / systems narrative.",
       next: "Identify matching labs immediately. Prepare application and secure recommendation before deadline. Highest near-term funded research path."
+    },
+    {
+      id: "lpi-summer",
+      name: "LPI Summer Intern Program in Planetary Science 2027",
+      status: "urgent",
+      type: "International summer research internship",
+      destination: "Houston, Texas (LPI / NASA JSC)",
+      level: "Undergraduate (at least 50 semester hours)",
+      covers: "Fully funded: stipend, housing, airfare support (up to ~$13,600 package). 10 weeks.",
+      eligibility: "Open to U.S. citizens and foreign nationals except citizens of U.S. Designated Countries. Preferred majors include engineering. English proficiency required for non-native speakers.",
+      deadline: "14 December 2026, 11:59 p.m. U.S. Central Time",
+      link: "https://www.lpi.usra.edu/lpiintern/",
+      linkLabel: "LPI Summer Intern Program",
+      aerospace: "Planetary science research with satellite/orbital/thermal relevance. Portfolio fit: good – extends CubeSat / orbital analysis and thermal/CFD threads.",
+      next: "Confirm designated-country eligibility, prepare application materials and recommendations immediately."
     },
     {
       id: "kaust-vsrp",
@@ -322,7 +338,7 @@ window.BOARD = {
     }
   ],
   nextSteps: [
-    "Immediate: Prepare and submit UTRIP application + recommendation (deadline 25 Dec).",
+    "Immediate: Prepare and submit UTRIP application + recommendation (deadline 25 Dec) and LPI materials (14 Dec).",
     "Ongoing: Browse KAUST VSRP projects and apply to matching thermal/CFD/systems labs.",
     "Join AIAA student membership and prepare Denise Ponchak materials.",
     "Launch faculty outreach emails this month (peak window). Leverage portfolio projects.",
