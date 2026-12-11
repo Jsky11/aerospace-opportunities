@@ -31,7 +31,11 @@
   // summary may be a string (legacy) or array of bullet strings
   (function () {
     function esc(str) {
-      return String(str).replace(/&/g, "&").replace(/</g, "<").replace(/>/g, ">").replace(/"/g, """);
+      return String(str)
+        .replace(/&/g, "&")
+        .replace(/</g, "<")
+        .replace(/>/g, ">")
+        .replace(/"/g, """);
     }
     if (Array.isArray(board.summary)) {
       summaryEl.innerHTML = "<ul class=\"summary-bullets\">" +
@@ -81,7 +85,7 @@
     timelineRight.addEventListener("click", () => timelineEl.scrollBy({ left: 320, behavior: reducedMotion ? "auto" : "smooth" }));
   }
 
-  function allItems() { return board.opportunities.concat(board.excluded); }
+  function allItems() { return board.opportunities.concat(board.excluded || []); }
 
   function matches(item) {
     const statusOk = activeFilter === "all" ? item.status !== "excluded" : item.status === activeFilter;
@@ -291,7 +295,11 @@
   }
 
   function escapeHtml(str) {
-    return String(str).replace(/&/g, "&").replace(/</g, "<").replace(/>/g, ">").replace(/"/g, """);
+    return String(str)
+      .replace(/&/g, "&")
+      .replace(/</g, "<")
+      .replace(/>/g, ">")
+      .replace(/"/g, """);
   }
   function escapeAttr(str) { return escapeHtml(str).replace(/'/g, "&#39;"); }
 
