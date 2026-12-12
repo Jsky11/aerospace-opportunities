@@ -1,27 +1,39 @@
 window.BOARD = {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "timezone": "Africa/Lagos",
   "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization (joshuajoseph.page.gd)",
   "summary": [
-    "Priorities after audit against Joshua's constraints (fully funded, travel covered, ~2 months within Sep–Nov 2027, no Saudi Arabia).",
+    "Deep search 12 Dec 2026: UTRIP (Tokyo) open until 25 Dec (timing mismatch with Sep-Nov window but strong research path). CERN Summer Student open until 21 Jan (summer timing).",
     "RS Formula Student GBP 1,000 closes 20 Jan 2027 — submit prepared draft after team decisions.",
     "EPFL E3 application submitted; result expected mid-March 2027 — negotiate September start and written travel refund if selected.",
     "AIAA Denise Ponchak USD 3,000 closes 31 Jan 2027 (recommendations due 13 Feb).",
-    "Summer programmes (UTRIP, LPI, CERN, Aalto, ICEYE May cohort) remain forecast only due to timing mismatch with Sep–Nov 2027 window.",
-    "KAUST excluded by Joshua's Saudi Arabia exclusion."
+    "Faculty outreach remains highest-probability path. Commercial NewSpace roles mostly require local work rights — apply only if confirmed.",
+    "KAUST excluded by Saudi Arabia constraint."
   ],
   "stats": {
     "urgent": 1,
-    "open": 4,
-    "forecast": 0,
-    "excluded": 0
+    "open": 5,
+    "forecast": 4,
+    "excluded": 1
   },
   "deadlines": [
+    {
+      "date": "2026-12-25",
+      "label": "UTRIP University of Tokyo closes",
+      "hint": "Fully funded 6-week research; June-Aug timing mismatch with preferred window",
+      "status": "open"
+    },
     {
       "date": "2027-01-20",
       "label": "RS Formula Student funding closes",
       "hint": "GBP 1,000 products; submit prepared draft after team decisions",
       "status": "urgent"
+    },
+    {
+      "date": "2027-01-21",
+      "label": "CERN Summer Student Programme closes",
+      "hint": "All nationalities; summer timing",
+      "status": "open"
     },
     {
       "date": "2027-01-31",
@@ -47,7 +59,7 @@ window.BOARD = {
       "id": "rs-formula-student",
       "name": "RS Engineers of Tomorrow: Formula Student 2027",
       "status": "urgent",
-      "type": "Team product funding",
+      "type": "International team competition / funding",
       "destination": "Global (UNILAG team, Nigeria)",
       "level": "Registered Formula Student team, all members 18+",
       "covers": "GBP 1,000 inc. VAT worth of RS products (or local equivalent) for selected teams. Export controls may delay or cancel donations outside the UK.",
@@ -55,14 +67,14 @@ window.BOARD = {
       "deadline": "20 January 2027 (winners announced 5 February 2027)",
       "link": "https://www.rs-online.com/designspark/engineers-of-tomorrow-rs-student-innovation-uki",
       "linkLabel": "RS Formula Student funding",
-      "aerospace": "Vehicle dynamics, instrumentation and data acquisition for the new UNILAG Formula Student car.",
+      "aerospace": "Vehicle dynamics, instrumentation and data acquisition for the new UNILAG Formula Student car. Portfolio fit: good – systems/instrumentation.",
       "next": "Finalise team name, member count, powertrain and target event, confirm DesignSpark registration, then submit the prepared draft before 20 January 2027. Do not submit without Joshua's explicit approval."
     },
     {
       "id": "epfl-e3",
       "name": "EPFL Excellence in Engineering (E3) 2027 - application submitted",
       "status": "open",
-      "type": "Research internship (awaiting result)",
+      "type": "International research internship",
       "destination": "Lausanne / Sion / Fribourg, Switzerland (host-lab dependent)",
       "level": "Bachelor/Master students from other universities, at least 2 Bachelor years completed",
       "covers": "CHF 1,800/month living allowance in Lausanne, Sion or Fribourg (CHF 2,500 Geneva/Neuchatel), pro rata. Travel refunded only on request with host-lab approval; visa embassy fees are the student's.",
@@ -70,7 +82,7 @@ window.BOARD = {
       "deadline": "Applied (deadline was 1 November 2026); result expected mid-March 2027",
       "link": "https://eee.epfl.ch/faq/",
       "linkLabel": "EPFL E3 FAQ",
-      "aerospace": "Target labs: unsteady flow diagnostics, computational solid mechanics, advanced fabrication for propellant production.",
+      "aerospace": "Target labs: unsteady flow diagnostics, computational solid mechanics, advanced fabrication for propellant production. Portfolio fit: high – computational mechanics / thermal / structures.",
       "next": "Prepare for host-lab interviews and lab ranking. If selected, negotiate a September 2027 start for 2 months (fits Sep-Nov 2027 window) and get written host-lab approval for travel refund before accepting."
     },
     {
@@ -117,10 +129,45 @@ window.BOARD = {
       "linkLabel": "RAeS Light Aircraft Design Competition",
       "aerospace": "Hands-on conceptual aircraft design. Portfolio fit: high – aircraft/UAV design experience complements micro-turboprop and systems work.",
       "next": "Register interest, read the 2026-27 rules (three-seat cooperative-cockpit trainer, MTOM up to 2,000 kg), and plan the design work around coursework. Remote entry, so no travel or timing conflict."
+    },
+    {
+      "id": "utrip",
+      "name": "University of Tokyo Research Internship Program (UTRIP) 2027",
+      "status": "open",
+      "type": "International research internship",
+      "destination": "Tokyo, Japan (University of Tokyo School of Science)",
+      "level": "Undergraduate outside Japan, at least 1 full year completed; priority for 3rd-year",
+      "covers": "Free accommodation + one-time allowance (¥140,000–170,000 depending on region, covers airfare + daily expenses). 6 weeks full-time research.",
+      "eligibility": "All nationalities. Natural science or related field. Must return to home university after. English proficiency.",
+      "deadline": "25 December 2026 17:00 JST (application + recommendation)",
+      "link": "https://www.s.u-tokyo.ac.jp/en/utrip/",
+      "linkLabel": "UTRIP official",
+      "aerospace": "Research under GSS faculty (physics, astronomy, earth & planetary, etc.). Portfolio fit: high if computational mechanics / systems labs available; strengthens research narrative.",
+      "next": "Review host labs for match with CFD/thermal/orbital interests. Apply by 25 Dec if strong alignment; note June-Aug 2027 timing does not fit preferred Sep-Nov window but builds excellent experience for later applications."
     }
   ],
-  "excluded": [],
+  "excluded": [
+    {
+      "id": "kaust-vsrp",
+      "name": "KAUST Visiting Student Research Program (VSRP)",
+      "status": "excluded",
+      "type": "International research internship",
+      "destination": "Saudi Arabia (KAUST)",
+      "level": "3rd-year+ BSc or Master’s in STEM",
+      "covers": "USD 1,000 monthly + housing + flights. 2–6 months, year-round.",
+      "eligibility": "All nationalities, GPA ≥3.5/4.0. Explicitly excluded by Joshua's Saudi Arabia constraint.",
+      "deadline": "Year-round",
+      "link": "https://admissions.kaust.edu.sa/study/internships",
+      "linkLabel": "KAUST VSRP",
+      "aerospace": "STEM research including engineering. Portfolio fit: good but excluded.",
+      "next": "Do not apply. Monitor only if constraint changes."
+    }
+  ],
   "nextSteps": [
+    {
+      "when": "By 25 Dec 2026",
+      "what": "Decide on UTRIP application if labs match research interests (timing mismatch noted)."
+    },
     {
       "when": "Now – 20 Jan 2027",
       "what": "Finalise Formula Student team details and submit RS funding application only after Joshua's explicit approval."
@@ -135,15 +182,11 @@ window.BOARD = {
     },
     {
       "when": "Ongoing",
-      "what": "IAESTE Nigeria: confirm fees first; pursue only Sep-Nov 2027 offers of about 2 months with travel covered."
+      "what": "Faculty outreach: email 20–40 matching labs. IAESTE: confirm fees first; pursue only Sep-Nov 2027 offers of about 2 months with travel covered."
     },
     {
       "when": "2027",
-      "what": "Register for RAeS Light Aircraft Design Competition and plan design work; monitor RAeS Futures Scholarship 2027 opening."
-    },
-    {
-      "when": "Weekly",
-      "what": "Monday opportunity scan checks new finds against constraints and dedupes against this board; Grok discoveries get verified before being marked open."
+      "what": "Register for RAeS Light Aircraft Design Competition; monitor RAeS Futures opening (May)."
     }
   ]
 };
