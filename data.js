@@ -1,18 +1,18 @@
 window.BOARD = {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "timezone": "Africa/Lagos",
   "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization (joshuajoseph.page.gd)",
   "summary": [
-    "Deep search 12 Dec 2026: UTRIP (Tokyo) open until 25 Dec (timing mismatch with Sep-Nov window but strong research path). CERN Summer Student open until 21 Jan (summer timing).",
-    "RS Formula Student GBP 1,000 closes 20 Jan 2027 — submit prepared draft after team decisions.",
+    "Deep search 13 Dec 2026: UTRIP (Tokyo) open until 25 Dec (timing mismatch with Sep-Nov window but strong research path). CERN Summer Student open until 21 Jan (all nationalities, engineering eligible, summer timing).",
+    "RS Formula Student GBP 1,000 closes 20 Jan 2027 — submit prepared draft after team decisions and explicit approval.",
     "EPFL E3 application submitted; result expected mid-March 2027 — negotiate September start and written travel refund if selected.",
-    "AIAA Denise Ponchak USD 3,000 closes 31 Jan 2027 (recommendations due 13 Feb).",
-    "Faculty outreach remains highest-probability path. Commercial NewSpace roles mostly require local work rights — apply only if confirmed.",
-    "KAUST excluded by Saudi Arabia constraint."
+    "AIAA Denise Ponchak USD 3,000 closes 31 Jan 2027 (recommendations due 13 Feb). Requires AIAA membership.",
+    "Faculty outreach remains highest-probability path. Commercial NewSpace (Dawn Aerospace, ICEYE, Isar) mostly require local work rights or preferred nationalities — apply only if confirmed eligible.",
+    "KAUST excluded by Saudi Arabia constraint. Most US ITAR and ESA citizenship-restricted programs excluded."
   ],
   "stats": {
     "urgent": 1,
-    "open": 5,
+    "open": 6,
     "forecast": 4,
     "excluded": 1
   },
@@ -32,7 +32,7 @@ window.BOARD = {
     {
       "date": "2027-01-21",
       "label": "CERN Summer Student Programme closes",
-      "hint": "All nationalities; summer timing",
+      "hint": "All nationalities; engineering eligible; summer timing",
       "status": "open"
     },
     {
@@ -99,6 +99,21 @@ window.BOARD = {
       "linkLabel": "AIAA scholarships page",
       "aerospace": "Direct aerospace society support; Denise Ponchak targets digital avionics. Portfolio fit: good – systems / avionics complements satellite work.",
       "next": "Join AIAA as a student member if not already a member, prepare essay and recommendation, and submit by 31 January 2027 (11:59 p.m. ET); recommendations due 13 February 2027. Prioritise Denise Ponchak, the award open to non-US students at non-US universities."
+    },
+    {
+      "id": "cern-summer",
+      "name": "CERN Summer Student Programme 2027",
+      "status": "open",
+      "type": "International research internship",
+      "destination": "Geneva, Switzerland",
+      "level": "Bachelor or Master students (not PhD), at least 6 semesters completed by summer 2027, engineering/physics/CS/math",
+      "covers": "CHF 94/day subsistence + health insurance + travel support (circumstances-dependent). 8-13 weeks onsite.",
+      "eligibility": "All nationalities (Member and Non-Member States). Must remain enrolled. Good English. Not previously summer student or >3 months prior work at CERN.",
+      "deadline": "21 January 2027 23:59 Geneva time",
+      "link": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
+      "linkLabel": "CERN SUMM-2027",
+      "aerospace": "General engineering / computational / systems projects possible. Portfolio fit: moderate – strengthens research narrative; summer timing mismatch.",
+      "next": "Confirm completed semesters eligibility, prepare CV, transcripts, reference letter, apply by 21 Jan 2027."
     },
     {
       "id": "iaeste",
@@ -173,6 +188,10 @@ window.BOARD = {
       "what": "Finalise Formula Student team details and submit RS funding application only after Joshua's explicit approval."
     },
     {
+      "when": "By 21 Jan 2027",
+      "what": "Apply to CERN Summer Student if eligibility (completed semesters) confirmed; prepare reference."
+    },
+    {
       "when": "By 31 Jan 2027",
       "what": "Join AIAA if needed and submit Denise Ponchak application; arrange recommendation for 13 February."
     },
@@ -182,7 +201,7 @@ window.BOARD = {
     },
     {
       "when": "Ongoing",
-      "what": "Faculty outreach: email 20–40 matching labs. IAESTE: confirm fees first; pursue only Sep-Nov 2027 offers of about 2 months with travel covered."
+      "what": "Faculty outreach: email 20–40 matching labs (propulsion, CubeSat, CFD, FEA). IAESTE: confirm fees first; pursue only Sep-Nov 2027 offers of about 2 months with travel covered. Monitor commercial NewSpace cycles."
     },
     {
       "when": "2027",
