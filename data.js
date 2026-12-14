@@ -3,54 +3,66 @@ window.BOARD = {
   "timezone": "Africa/Lagos",
   "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization (joshuajoseph.page.gd)",
   "summary": [
-    "Deep search 14 Dec 2026: LPI Summer Intern (Houston) closes TODAY 14 Dec – foreign nationals eligible except Designated Countries. UTRIP open until 25 Dec.",
-    "ICEYE Intern Lab open (some cycles ~20 Dec); visa support possible – high portfolio fit for CubeSat/structures.",
-    "Isar Aerospace working student roles (propulsion/structures) open – extends micro-turboprop / FEA thread; confirm visa/security.",
-    "RS Formula Student closes 20 Jan; CERN 21 Jan; AIAA 31 Jan.",
-    "Faculty outreach remains highest-probability path. Commercial NewSpace (Dawn, ICEYE, Isar) apply only if eligibility confirmed.",
-    "KAUST excluded. Most US ITAR programs excluded."
+    "Weekly Muse scan 14 Dec 2026, compared with Grok board: corrected summer programmes back to forecast (Sep-Nov 2027 window), Isar/Dawn/RS back to excluded, stats fixed.",
+    "New strong Muse-only find: Vertical Flight Foundation USD 4,000-6,000, open worldwide, deadline 1 Feb 2027 - prepare before exams.",
+    "ASME Global scholarships added: universal application, deadline 15 Feb 2027, target submit by 22 Jan 2027.",
+    "AIAA Denise Ponchak USD 3,000 closes 31 Jan 2027; EPFL E3 result expected mid-March 2027.",
+    "LPI closes 14 Dec but is forecast only: June-Aug 2027 clashes with UNILAG exams. Purdue SURF international deadline 15 Dec is likewise a summer timing mismatch.",
+    "KAUST/Saudi Arabia and Aviator Scholars (no PPL training) remain excluded."
   ],
   "stats": {
-    "urgent": 2,
-    "open": 8,
-    "forecast": 3,
-    "excluded": 1
+    "urgent": 0,
+    "open": 6,
+    "forecast": 5,
+    "excluded": 5
   },
   "deadlines": [
     {
       "date": "2026-12-14",
-      "label": "LPI Summer Intern Program closes",
-      "hint": "Fully funded 10-week research Houston; foreign nationals eligible except Designated Countries",
-      "status": "urgent"
+      "label": "LPI closes (forecast - summer clash)",
+      "hint": "June-Aug 2027, outside Sep-Nov window and clashes with exams",
+      "status": "forecast"
     },
     {
-      "date": "2026-12-20",
-      "label": "ICEYE Intern Lab some cycles close",
-      "hint": "Paid onsite Finland/Spain; visa support possible; Mech/Aero eligible",
-      "status": "open"
+      "date": "2026-12-15",
+      "label": "Purdue SURF international deadline (forecast)",
+      "hint": "Summer 2027 timing mismatch; travel subsidy not guaranteed",
+      "status": "forecast"
     },
     {
       "date": "2026-12-25",
-      "label": "UTRIP University of Tokyo closes",
-      "hint": "Fully funded 6-week research; June-Aug timing mismatch with preferred window",
-      "status": "open"
-    },
-    {
-      "date": "2027-01-20",
-      "label": "RS Formula Student funding closes",
-      "hint": "GBP 1,000 products; submit prepared draft after team decisions",
-      "status": "urgent"
+      "label": "UTRIP closes (forecast - summer)",
+      "hint": "Outside Sep-Nov 2027 window",
+      "status": "forecast"
     },
     {
       "date": "2027-01-21",
-      "label": "CERN Summer Student Programme closes",
-      "hint": "All nationalities; engineering eligible; summer timing",
-      "status": "open"
+      "label": "CERN Summer closes (forecast, deadline secondary)",
+      "hint": "June start timing mismatch",
+      "status": "forecast"
     },
     {
       "date": "2027-01-31",
-      "label": "AIAA scholarships close (Denise Ponchak)",
-      "hint": "Non-US students at non-US universities; recommendations due 13 Feb",
+      "label": "AIAA Denise Ponchak closes",
+      "hint": "USD 3,000, non-US students; recommendations 13 Feb",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-01",
+      "label": "Vertical Flight Foundation closes",
+      "hint": "USD 4,000-6,000, worldwide; transcript + recommendation received by then",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-15",
+      "label": "ASME scholarships close",
+      "hint": "Global awards; recommendations 19 Feb; target submit 22 Jan",
+      "status": "open"
+    },
+    {
+      "date": "2027-08-31",
+      "label": "RAeS Light Aircraft Design deadline",
+      "hint": "Remote entry",
       "status": "open"
     }
   ],
@@ -58,37 +70,22 @@ window.BOARD = {
     {
       "id": "lpi-summer",
       "name": "LPI Summer Intern Program in Planetary Science 2027",
-      "status": "urgent",
+      "status": "forecast",
       "type": "International research internship",
       "destination": "Houston, Texas (LPI / NASA JSC area)",
       "level": "Undergraduate with ≥50 semester hours",
-      "covers": "Fully funded (stipend ~$13k+, housing, travel). 10 weeks June 7–Aug 13 2027.",
+      "covers": "10 weeks, 7 June-13 Aug 2027. Funding/stipend amount not verified on official page in this audit.",
       "eligibility": "Foreign nationals eligible except Designated Countries (Nigeria not restricted). Engineering/STEM preferred. English proficiency.",
       "deadline": "14 December 2026 23:59 US Central Time",
       "link": "https://www.lpi.usra.edu/lpiintern/",
       "linkLabel": "LPI official",
       "aerospace": "Planetary science research, data analysis, modeling. Portfolio fit: good – satellite/orbital/thermal analysis complements CubeSat and SCA work.",
-      "next": "Apply immediately if not already submitted. Confirm Designated Country status and prepare transcripts/recommendations."
-    },
-    {
-      "id": "rs-formula-student",
-      "name": "RS Engineers of Tomorrow: Formula Student 2027",
-      "status": "urgent",
-      "type": "International team competition / funding",
-      "destination": "Global (UNILAG team, Nigeria)",
-      "level": "Registered Formula Student team, all members 18+",
-      "covers": "GBP 1,000 inc. VAT worth of RS products (or local equivalent) for selected teams. Export controls may delay or cancel donations outside the UK.",
-      "eligibility": "Registered Formula Student team and registered DesignSpark member. Joshua's UNILAG team is registered; team name, size, powertrain and target event still to confirm.",
-      "deadline": "20 January 2027 (winners announced 5 February 2027)",
-      "link": "https://www.rs-online.com/designspark/engineers-of-tomorrow-rs-student-innovation-uki",
-      "linkLabel": "RS Formula Student funding",
-      "aerospace": "Vehicle dynamics, instrumentation and data acquisition for the new UNILAG Formula Student car. Portfolio fit: good – systems/instrumentation.",
-      "next": "Finalise team name, member count, powertrain and target event, confirm DesignSpark registration, then submit the prepared draft before 20 January 2027. Do not submit without Joshua's explicit approval."
+      "next": "Forecast only: 7 June-13 Aug 2027 clashes with UNILAG second-semester exams (14 June-3 July 2027) and is outside the Sep-Nov 2027 window. Stipend amount not verified on official page. Do not treat as urgent."
     },
     {
       "id": "utrip",
       "name": "University of Tokyo Research Internship Program (UTRIP) 2027",
-      "status": "open",
+      "status": "forecast",
       "type": "International research internship",
       "destination": "Tokyo, Japan (University of Tokyo School of Science)",
       "level": "Undergraduate outside Japan, at least 1 full year completed; priority for 3rd-year",
@@ -98,37 +95,22 @@ window.BOARD = {
       "link": "https://www.s.u-tokyo.ac.jp/en/utrip/",
       "linkLabel": "UTRIP official",
       "aerospace": "Research under GSS faculty (physics, astronomy, earth & planetary, etc.). Portfolio fit: high if computational mechanics / systems labs available; strengthens research narrative.",
-      "next": "Review host labs for match with CFD/thermal/orbital interests. Apply by 25 Dec if strong alignment; note June-Aug 2027 timing does not fit preferred Sep-Nov window but builds excellent experience for later applications."
+      "next": "Forecast only: summer 2027 timing is outside the Sep-Nov 2027 two-month window."
     },
     {
       "id": "iceye-intern",
       "name": "ICEYE Intern Lab (Engineering / Missions)",
-      "status": "open",
+      "status": "forecast",
       "type": "International paid internship",
       "destination": "Espoo Finland / Valencia Spain / Warsaw Poland",
       "level": "Bachelor 3rd year+ or Master’s in Mech/Aero/related",
       "covers": "Fully paid (salary + housing + flights + visa support where possible). 3–6 months.",
       "eligibility": "Eligible to work onsite (EU/EEA or visa with support). Security clearance may apply. English fluent.",
-      "deadline": "Some cycles close ~20 December 2026; rolling",
+      "deadline": "Next cohort TBC (2027 cycle deadline conflicted across postings)",
       "link": "https://www.iceye.com/careers",
       "linkLabel": "ICEYE careers",
       "aerospace": "Satellite missions, structures, manufacturing, SAR systems. Portfolio fit: high – extends CubeSat feasibility / structures / systems thread.",
-      "next": "Check open roles immediately and apply only if work eligibility confirmed. Prioritize missions/structures tracks."
-    },
-    {
-      "id": "isar-aerospace",
-      "name": "Isar Aerospace working student / internship (propulsion, structures)",
-      "status": "open",
-      "type": "International commercial internship",
-      "destination": "Parsdorf / Ottobrunn Germany / Kiruna Sweden",
-      "level": "Enrolled Bachelor/Master in Aero/Mech",
-      "covers": "Paid working student / internship. On-site.",
-      "eligibility": "Fluent English. Enrolled in engineering. Security clearance requirements may affect some nationalities. Work permit needed.",
-      "deadline": "Rolling / specific postings open",
-      "link": "https://www.isaraerospace.com/careers",
-      "linkLabel": "Isar Aerospace careers",
-      "aerospace": "Propulsion systems, launch vehicle structures, FEA. Portfolio fit: high – extends micro-turboprop CAD+FEA and propulsion interest. Adds industrial NewSpace exposure.",
-      "next": "Monitor and apply to open propulsion/structures roles. Confirm visa path and security eligibility before investing time."
+      "next": "Forecast only: May 2027 cohort, 3-6 months, outside Sep-Nov 2027 window; exact deadline conflicts across postings (30 Nov vs 20/21 Dec 2026). Next cohort only."
     },
     {
       "id": "epfl-e3",
@@ -163,7 +145,7 @@ window.BOARD = {
     {
       "id": "cern-summer",
       "name": "CERN Summer Student Programme 2027",
-      "status": "open",
+      "status": "forecast",
       "type": "International research internship",
       "destination": "Geneva, Switzerland",
       "level": "Bachelor or Master students (not PhD), at least 6 semesters completed by summer 2027, engineering/physics/CS/math",
@@ -173,7 +155,7 @@ window.BOARD = {
       "link": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
       "linkLabel": "CERN SUMM-2027",
       "aerospace": "General engineering / computational / systems projects possible. Portfolio fit: moderate – strengthens research narrative; summer timing mismatch.",
-      "next": "Confirm completed semesters eligibility, prepare CV, transcripts, reference letter, apply by 21 Jan 2027."
+      "next": "Forecast only: June 2027 start is outside the Sep-Nov 2027 window; 21 Jan 2027 deadline is from secondary listings, not yet verified on the official job page."
     },
     {
       "id": "iaeste",
@@ -206,19 +188,49 @@ window.BOARD = {
       "next": "Register interest, read the 2026-27 rules (three-seat cooperative-cockpit trainer, MTOM up to 2,000 kg), and plan the design work around coursework. Remote entry, so no travel or timing conflict."
     },
     {
-      "id": "dawn-aerospace",
-      "name": "Dawn Aerospace summer internships (NZ / Netherlands)",
+      "id": "vff-scholarships",
+      "name": "Vertical Flight Foundation Scholarships 2027",
+      "status": "open",
+      "type": "International scholarship",
+      "destination": "Cash award (worldwide)",
+      "level": "Full-time undergraduate engineering student, any nationality, any university",
+      "covers": "USD 4,000-6,000 merit scholarship (top award USD 6,000 Bell; Jing Yen Cost Awareness also USD 6,000). No travel/programme period.",
+      "eligibility": "Full-time student in vertical-flight-related or closely related engineering (complex aeronautics/aviation systems); at least one academic term remaining after May 2027 award; not graduating May 2027. No society membership required.",
+      "deadline": "1 February 2027 (transcript and professor recommendation must be received by then)",
+      "link": "https://vtol.org/benefits-and-resources/education-and-student-activities/vff-scholarships/how-to-apply-for-a-vff-scholarship",
+      "linkLabel": "VFF official how to apply",
+      "aerospace": "Rotorcraft/eVTOL/drone flight engineering. Portfolio fit: good if narrative ties CFD/FEA/structures to vertical flight and affordability.",
+      "next": "Prepare before exams: narrative, resume, official transcript sent directly by UNILAG registrar, and professor recommendation sent directly by professor, all received by 1 Feb 2027."
+    },
+    {
+      "id": "asme-scholarships",
+      "name": "ASME Scholarships 2027-28 (Global awards)",
+      "status": "open",
+      "type": "International scholarship",
+      "destination": "Cash award paid to university (non-US wire transfer)",
+      "level": "Full-time mechanical engineering undergraduate, ASME student member",
+      "covers": "One universal application for all eligible awards; Global shortlist includes Melvin R. Green USD 8,000, Garland Duncan USD 5,000 x2, Willis F. Thompson USD 5,000 x3 and others. No travel/programme period.",
+      "eligibility": "ASME student membership, mechanical/related programme with regional/national accreditation, minimum GPA 2.5. Global awards have no citizenship/geographic restriction.",
+      "deadline": "15 February 2027 (recommendations 19 February 2027)",
+      "link": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/4-year-baccalaureate-graduate-students",
+      "linkLabel": "ASME scholarships official",
+      "aerospace": "Mechanical engineering scholarship supporting aerospace pathway. Joshua confirmed 11 Dec 2026 he wants to prepare; target submission by 22 Jan 2027 before exams.",
+      "next": "Confirm ASME membership/CGPA and recommender; submit universal application by 22 Jan 2027 target, ahead of 15 Feb deadline."
+    },
+    {
+      "id": "purdue-surf",
+      "name": "Purdue SURF 2027",
       "status": "forecast",
-      "type": "International commercial internship",
-      "destination": "Christchurch NZ / Delft NL",
-      "level": "Undergraduate with ≥2 years completed, Aero/Mech/related",
-      "covers": "Hands-on summer placements in propulsion/spaceplane.",
-      "eligibility": "NZ office has nationality restrictions (preferred AU/NZ/EU/NATO). Netherlands more open. Must have work rights.",
-      "deadline": "Typical ~30 June for Nov–Feb NZ summer",
-      "link": "https://dawnaerospace.com/",
-      "linkLabel": "Dawn Aerospace",
-      "aerospace": "In-space propulsion, spaceplane systems. Portfolio fit: high – extends micro-turboprop / propulsion interest. Adds NewSpace industrial exposure.",
-      "next": "Monitor careers page. Apply only if eligibility (work rights / nationality) confirmed for the specific role."
+      "type": "International research internship",
+      "destination": "West Lafayette, Indiana, USA",
+      "level": "Full-time undergraduate, including international institutions",
+      "covers": "USD 6,500 stipend + USD 2,500 housing allowance for non-Purdue students; travel subsidy competitive, not guaranteed. In-person 7 June-30 July 2027.",
+      "eligibility": "International students outside US needing J-1 must apply by 15 Dec 2026. Summer dates clash with UNILAG exams (14 June-3 July 2027) and are outside Sep-Nov 2027 window.",
+      "deadline": "15 December 2026 international deadline",
+      "link": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF/prospectiveSURFApplicants",
+      "linkLabel": "Purdue SURF official",
+      "aerospace": "Engineering research incl. mechanical/aerospace projects. Forecast only due to timing clash and non-guaranteed travel.",
+      "next": "Do not treat as a straightforward fit for 2027; revisit only if exam timing/travel funding changes."
     }
   ],
   "excluded": [
@@ -236,36 +248,84 @@ window.BOARD = {
       "linkLabel": "KAUST VSRP",
       "aerospace": "STEM research including engineering. Portfolio fit: good but excluded.",
       "next": "Do not apply. Monitor only if constraint changes."
+    },
+    {
+      "id": "isar-aerospace",
+      "name": "Isar Aerospace working student / internship (propulsion, structures)",
+      "status": "excluded",
+      "type": "International commercial internship",
+      "destination": "Parsdorf / Ottobrunn Germany / Kiruna Sweden",
+      "level": "Enrolled Bachelor/Master in Aero/Mech",
+      "covers": "Paid working student / internship. On-site.",
+      "eligibility": "Fluent English. Enrolled in engineering. Security clearance requirements may affect some nationalities. Work permit needed.",
+      "deadline": "Rolling / specific postings open",
+      "link": "https://www.isaraerospace.com/careers",
+      "linkLabel": "Isar Aerospace careers",
+      "aerospace": "Propulsion systems, launch vehicle structures, FEA. Portfolio fit: high – extends micro-turboprop CAD+FEA and propulsion interest. Adds industrial NewSpace exposure.",
+      "next": "Excluded: part-time working-student roles based in Germany; does not fit a 2-month placement from Nigeria (2026-12-11 audit). Do not re-report unless a funded internship open to Nigerian undergrads is verified."
+    },
+    {
+      "id": "dawn-aerospace",
+      "name": "Dawn Aerospace summer internships (NZ / Netherlands)",
+      "status": "excluded",
+      "type": "International commercial internship",
+      "destination": "Christchurch NZ / Delft NL",
+      "level": "Undergraduate with ≥2 years completed, Aero/Mech/related",
+      "covers": "Hands-on summer placements in propulsion/spaceplane.",
+      "eligibility": "NZ office has nationality restrictions (preferred AU/NZ/EU/NATO). Netherlands more open. Must have work rights.",
+      "deadline": "Typical ~30 June for Nov–Feb NZ summer",
+      "link": "https://dawnaerospace.com/",
+      "linkLabel": "Dawn Aerospace",
+      "aerospace": "In-space propulsion, spaceplane systems. Portfolio fit: high – extends micro-turboprop / propulsion interest. Adds NewSpace industrial exposure.",
+      "next": "Excluded: NZ roles restrict nationality (AU/JP/NZ/CH/EU/NATO); Delft internships 4-6 months with unverified travel support (2026-12-11 audit)."
+    },
+    {
+      "id": "rs-formula-student",
+      "name": "RS Engineers of Tomorrow: Formula Student 2027",
+      "status": "excluded",
+      "type": "International team competition / funding",
+      "destination": "Global (UNILAG team, Nigeria)",
+      "level": "Registered Formula Student team, all members 18+",
+      "covers": "GBP 1,000 inc. VAT worth of RS products (or local equivalent) for selected teams. Export controls may delay or cancel donations outside the UK.",
+      "eligibility": "Registered Formula Student team and registered DesignSpark member. Joshua's UNILAG team is registered; team name, size, powertrain and target event still to confirm.",
+      "deadline": "20 January 2027 (winners announced 5 February 2027)",
+      "link": "https://www.rs-online.com/designspark/engineers-of-tomorrow-rs-student-innovation-uki",
+      "linkLabel": "RS Formula Student funding",
+      "aerospace": "Vehicle dynamics, instrumentation and data acquisition for the new UNILAG Formula Student car. Portfolio fit: good – systems/instrumentation.",
+      "next": "Closed by team decision 13 Dec 2026: UNILAG Formula Student lead decided not to apply this cycle while the new team builds skills. Do not submit unless Joshua reopens it."
+    },
+    {
+      "id": "aviator-scholars-ppl",
+      "name": "Aviator Scholars (PPL)",
+      "status": "excluded",
+      "type": "PPL scholarship check",
+      "destination": "Nigeria (ground courses)",
+      "level": "Aspiring aviation professionals in Nigeria/Africa",
+      "covers": "Scholarships for ground courses only (Flight Dispatch, Cabin Crew, Aviation Management); no pilot/PPL flight training.",
+      "eligibility": "Joshua verified 13 Dec 2026 it does not cover PPL training.",
+      "deadline": "Not applicable for PPL",
+      "link": "https://aviatorscholars.com/contact/",
+      "linkLabel": "Aviator Scholars",
+      "aerospace": "Excluded for PPL side interest; do not re-recommend for pilot training.",
+      "next": "Do not apply for PPL. Keep searching for funded, holiday-compatible PPL routes open to Nigerians."
     }
   ],
   "nextSteps": [
     {
-      "when": "Today 14 Dec 2026",
-      "what": "Apply to LPI Summer Intern if eligible (closes today)."
+      "when": "Before exams (Dec-Jan)",
+      "what": "Prepare AIAA Denise Ponchak (31 Jan), VFF (1 Feb) and ASME (target 22 Jan) applications; arrange transcripts/recommendations to be sent directly where required."
     },
     {
-      "when": "By 20 Dec 2026",
-      "what": "Check and apply to open ICEYE Intern Lab roles if work eligibility confirmed."
-    },
-    {
-      "when": "By 25 Dec 2026",
-      "what": "Decide on UTRIP application if labs match research interests (timing mismatch noted)."
-    },
-    {
-      "when": "Now – 20 Jan 2027",
-      "what": "Finalise Formula Student team details and submit RS funding application only after Joshua's explicit approval."
-    },
-    {
-      "when": "By 21 Jan 2027",
-      "what": "Apply to CERN Summer Student if eligibility (completed semesters) confirmed; prepare reference."
-    },
-    {
-      "when": "By 31 Jan 2027",
-      "what": "Join AIAA if needed and submit Denise Ponchak application; arrange recommendation for 13 February."
+      "when": "Mid-March 2027",
+      "what": "EPFL E3 result; if selected, negotiate September 2027 start and written travel-refund approval."
     },
     {
       "when": "Ongoing",
-      "what": "Faculty outreach: email matching labs (propulsion, CubeSat, CFD, FEA). Monitor Isar / Dawn / other NewSpace. IAESTE: confirm fees first."
+      "what": "IAESTE: only Sep-Nov 2027 ~2-month offers with travel covered. Faculty outreach only for funded, travel-covered placements."
+    },
+    {
+      "when": "Do not pursue",
+      "what": "RS Formula Student this cycle (team decision 13 Dec), KAUST/Saudi Arabia, Aviator Scholars for PPL, Isar/Dawn as currently restricted."
     }
   ]
 };
