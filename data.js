@@ -1,28 +1,22 @@
 window.BOARD = {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "timezone": "Africa/Lagos",
   "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization (joshuajoseph.page.gd)",
   "summary": [
-    "Deep search 14 Dec 2026: LPI Summer Intern (Houston) closes TODAY 14 Dec – foreign nationals eligible except Designated Countries. UTRIP open until 25 Dec.",
+    "Deep search 15 Dec 2026: LPI deadline passed (14 Dec); Nigeria not on Designated Countries List but window closed. UTRIP remains open until 25 Dec.",
     "ICEYE Intern Lab open (some cycles ~20 Dec); visa support possible – high portfolio fit for CubeSat/structures.",
     "Isar Aerospace working student roles (propulsion/structures) open – extends micro-turboprop / FEA thread; confirm visa/security.",
     "RS Formula Student closes 20 Jan; CERN 21 Jan; AIAA 31 Jan.",
-    "Faculty outreach remains highest-probability path. Commercial NewSpace (Dawn, ICEYE, Isar) apply only if eligibility confirmed.",
-    "KAUST excluded. Most US ITAR programs excluded."
+    "Faculty outreach remains highest-probability path. Commercial NewSpace (Dawn, ICEYE, Isar, Orbex) apply only if eligibility confirmed.",
+    "KAUST excluded. Most US ITAR programs excluded. LPI 2027 closed."
   ],
   "stats": {
-    "urgent": 2,
+    "urgent": 1,
     "open": 8,
     "forecast": 3,
-    "excluded": 1
+    "excluded": 2
   },
   "deadlines": [
-    {
-      "date": "2026-12-14",
-      "label": "LPI Summer Intern Program closes",
-      "hint": "Fully funded 10-week research Houston; foreign nationals eligible except Designated Countries",
-      "status": "urgent"
-    },
     {
       "date": "2026-12-20",
       "label": "ICEYE Intern Lab some cycles close",
@@ -55,21 +49,6 @@ window.BOARD = {
     }
   ],
   "opportunities": [
-    {
-      "id": "lpi-summer",
-      "name": "LPI Summer Intern Program in Planetary Science 2027",
-      "status": "urgent",
-      "type": "International research internship",
-      "destination": "Houston, Texas (LPI / NASA JSC area)",
-      "level": "Undergraduate with ≥50 semester hours",
-      "covers": "Fully funded (stipend ~$13k+, housing, travel). 10 weeks June 7–Aug 13 2027.",
-      "eligibility": "Foreign nationals eligible except Designated Countries (Nigeria not restricted). Engineering/STEM preferred. English proficiency.",
-      "deadline": "14 December 2026 23:59 US Central Time",
-      "link": "https://www.lpi.usra.edu/lpiintern/",
-      "linkLabel": "LPI official",
-      "aerospace": "Planetary science research, data analysis, modeling. Portfolio fit: good – satellite/orbital/thermal analysis complements CubeSat and SCA work.",
-      "next": "Apply immediately if not already submitted. Confirm Designated Country status and prepare transcripts/recommendations."
-    },
     {
       "id": "rs-formula-student",
       "name": "RS Engineers of Tomorrow: Formula Student 2027",
@@ -219,9 +198,54 @@ window.BOARD = {
       "linkLabel": "Dawn Aerospace",
       "aerospace": "In-space propulsion, spaceplane systems. Portfolio fit: high – extends micro-turboprop / propulsion interest. Adds NewSpace industrial exposure.",
       "next": "Monitor careers page. Apply only if eligibility (work rights / nationality) confirmed for the specific role."
+    },
+    {
+      "id": "ge-uk",
+      "name": "GE Aerospace UK 12-month placements",
+      "status": "forecast",
+      "type": "International industrial placement",
+      "destination": "UK sites (Cheltenham, Bristol, Cardiff etc.)",
+      "level": "Undergraduate Mech/Aerospace (placement year)",
+      "covers": "Paid 12-month industrial placement.",
+      "eligibility": "Applications typically open autumn, close end October. Sponsorship not available for early careers; preference for existing right-to-work. Highly competitive.",
+      "deadline": "Typical autumn open / end October close",
+      "link": "https://careers.geaerospace.com/global/en/uk-placements",
+      "linkLabel": "GE Aerospace UK placements",
+      "aerospace": "Jet engine design, R&D, structures. Portfolio fit: good – adds industrial propulsion/structures exposure.",
+      "next": "Monitor autumn 2027 cycle. Apply only if right-to-work path is realistic."
+    },
+    {
+      "id": "orbex-skyrora",
+      "name": "Orbex / Skyrora internships (UK)",
+      "status": "forecast",
+      "type": "International commercial internship",
+      "destination": "Scotland, UK",
+      "level": "Undergraduate Mech/Aero/related",
+      "covers": "Paid internships (structures, AIT, manufacturing).",
+      "eligibility": "Annual cycles typically Feb–Apr. Confirm work rights / visa path for non-UK students.",
+      "deadline": "Typical Feb–Apr application windows",
+      "link": "https://orbex.space/work-with-us/internships",
+      "linkLabel": "Orbex internships",
+      "aerospace": "Rocket structures, AIT, manufacturing. Portfolio fit: high – extends propulsion/structures/manufacturing thread.",
+      "next": "Watch for 2027 cycle announcements. Apply only if eligibility confirmed."
     }
   ],
   "excluded": [
+    {
+      "id": "lpi-summer",
+      "name": "LPI Summer Intern Program in Planetary Science 2027",
+      "status": "excluded",
+      "type": "International research internship",
+      "destination": "Houston, Texas (LPI / NASA JSC area)",
+      "level": "Undergraduate with ≥50 semester hours",
+      "covers": "Fully funded (stipend ~$13k+, housing, travel). 10 weeks June 7–Aug 13 2027.",
+      "eligibility": "Foreign nationals eligible except Designated Countries (Nigeria not restricted). Engineering/STEM preferred. English proficiency. Deadline passed 14 Dec 2026.",
+      "deadline": "14 December 2026 (closed)",
+      "link": "https://www.lpi.usra.edu/lpiintern/",
+      "linkLabel": "LPI official",
+      "aerospace": "Planetary science research, data analysis, modeling. Portfolio fit: good – satellite/orbital/thermal analysis complements CubeSat and SCA work.",
+      "next": "Window closed. Monitor for 2028 cycle."
+    },
     {
       "id": "kaust-vsrp",
       "name": "KAUST Visiting Student Research Program (VSRP)",
@@ -239,10 +263,6 @@ window.BOARD = {
     }
   ],
   "nextSteps": [
-    {
-      "when": "Today 14 Dec 2026",
-      "what": "Apply to LPI Summer Intern if eligible (closes today)."
-    },
     {
       "when": "By 20 Dec 2026",
       "what": "Check and apply to open ICEYE Intern Lab roles if work eligibility confirmed."
@@ -265,7 +285,7 @@ window.BOARD = {
     },
     {
       "when": "Ongoing",
-      "what": "Faculty outreach: email matching labs (propulsion, CubeSat, CFD, FEA). Monitor Isar / Dawn / other NewSpace. IAESTE: confirm fees first."
+      "what": "Faculty outreach: email matching labs (propulsion, CubeSat, CFD, FEA). Monitor Isar / Dawn / Orbex / other NewSpace. IAESTE: confirm fees first."
     }
   ]
 };
