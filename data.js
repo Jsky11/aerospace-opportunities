@@ -1,9 +1,9 @@
 window.BOARD = {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "timezone": "Africa/Lagos",
   "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization (joshuajoseph.page.gd)",
   "summary": [
-    "Deep search 15 Dec 2026: LPI deadline passed (14 Dec); Nigeria not on Designated Countries List but window closed. UTRIP remains open until 25 Dec.",
+    "Deep search 16 Dec 2026: LPI deadline passed (14 Dec); Nigeria not on Designated Countries List but window closed. UTRIP remains open until 25 Dec.",
     "ICEYE Intern Lab open (some cycles ~20 Dec); visa support possible – high portfolio fit for CubeSat/structures.",
     "Isar Aerospace working student roles (propulsion/structures) open – extends micro-turboprop / FEA thread; confirm visa/security.",
     "RS Formula Student closes 20 Jan; CERN 21 Jan; AIAA 31 Jan.",
