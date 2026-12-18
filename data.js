@@ -1,17 +1,17 @@
 window.BOARD = {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "timezone": "Africa/Lagos",
   "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization (joshuajoseph.page.gd)",
   "summary": [
-    "Deep search 17 Dec 2026: UTRIP open until 25 Dec (high priority if labs match). ICEYE cycles ~20 Dec still relevant.",
+    "Deep search 18 Dec 2026: UTRIP elevated to urgent (closes 25 Dec). ICEYE cycles ~20 Dec still relevant.",
     "Isar Aerospace propulsion/structures working student roles open \u2013 strong extension of micro-turboprop/FEA thread; confirm visa/security.",
     "Commercial NewSpace (Dawn, Orbex/Skyrora, ICEYE, Isar) monitored; apply only after eligibility (work rights/nationality) confirmed.",
     "Faculty outreach remains highest-probability path. RS Formula Student 20 Jan, CERN 21 Jan, AIAA 31 Jan upcoming.",
-    "KAUST excluded. Most US ITAR programs excluded. LPI 2027 closed."
+    "KAUST excluded (Saudi constraint). Most US ITAR programs excluded. LPI 2027 closed."
   ],
   "stats": {
-    "urgent": 1,
-    "open": 8,
+    "urgent": 2,
+    "open": 7,
     "forecast": 3,
     "excluded": 2
   },
@@ -26,7 +26,7 @@ window.BOARD = {
       "date": "2026-12-25",
       "label": "UTRIP University of Tokyo closes",
       "hint": "Fully funded 6-week research; June-Aug timing mismatch with preferred window",
-      "status": "open"
+      "status": "urgent"
     },
     {
       "date": "2027-01-20",
@@ -49,6 +49,21 @@ window.BOARD = {
   ],
   "opportunities": [
     {
+      "id": "utrip",
+      "name": "University of Tokyo Research Internship Program (UTRIP) 2027",
+      "status": "urgent",
+      "type": "International research internship",
+      "destination": "Tokyo, Japan (University of Tokyo School of Science)",
+      "level": "Undergraduate outside Japan, at least 1 full year completed; priority for 3rd-year",
+      "covers": "Free accommodation + one-time allowance (\u00a5140,000\u2013170,000 depending on region, covers airfare + daily expenses). 6 weeks full-time research.",
+      "eligibility": "All nationalities. Natural science or related field. Must return to home university after. English proficiency.",
+      "deadline": "25 December 2026 17:00 JST (application + recommendation)",
+      "link": "https://www.s.u-tokyo.ac.jp/en/utrip/",
+      "linkLabel": "UTRIP official",
+      "aerospace": "Research under GSS faculty (physics, astronomy, earth & planetary, etc.). Portfolio fit: high if computational mechanics / systems labs available; strengthens research narrative.",
+      "next": "Review host labs for match with CFD/thermal/orbital interests. Apply by 25 Dec if strong alignment; note June-Aug 2027 timing does not fit preferred Sep-Nov window but builds excellent experience for later applications."
+    },
+    {
       "id": "rs-formula-student",
       "name": "RS Engineers of Tomorrow: Formula Student 2027",
       "status": "urgent",
@@ -62,21 +77,6 @@ window.BOARD = {
       "linkLabel": "RS Formula Student funding",
       "aerospace": "Vehicle dynamics, instrumentation and data acquisition for the new UNILAG Formula Student car. Portfolio fit: good \u2013 systems/instrumentation.",
       "next": "Finalise team name, member count, powertrain and target event, confirm DesignSpark registration, then submit the prepared draft before 20 January 2027. Do not submit without Joshua's explicit approval."
-    },
-    {
-      "id": "utrip",
-      "name": "University of Tokyo Research Internship Program (UTRIP) 2027",
-      "status": "open",
-      "type": "International research internship",
-      "destination": "Tokyo, Japan (University of Tokyo School of Science)",
-      "level": "Undergraduate outside Japan, at least 1 full year completed; priority for 3rd-year",
-      "covers": "Free accommodation + one-time allowance (\u00a5140,000\u2013170,000 depending on region, covers airfare + daily expenses). 6 weeks full-time research.",
-      "eligibility": "All nationalities. Natural science or related field. Must return to home university after. English proficiency.",
-      "deadline": "25 December 2026 17:00 JST (application + recommendation)",
-      "link": "https://www.s.u-tokyo.ac.jp/en/utrip/",
-      "linkLabel": "UTRIP official",
-      "aerospace": "Research under GSS faculty (physics, astronomy, earth & planetary, etc.). Portfolio fit: high if computational mechanics / systems labs available; strengthens research narrative.",
-      "next": "Review host labs for match with CFD/thermal/orbital interests. Apply by 25 Dec if strong alignment; note June-Aug 2027 timing does not fit preferred Sep-Nov window but builds excellent experience for later applications."
     },
     {
       "id": "iceye-intern",
@@ -268,7 +268,7 @@ window.BOARD = {
     },
     {
       "when": "By 25 Dec 2026",
-      "what": "Decide on UTRIP application if labs match research interests (timing mismatch noted)."
+      "what": "Decide on UTRIP application if labs match research interests (timing mismatch noted). Elevated to urgent."
     },
     {
       "when": "Now \u2013 20 Jan 2027",
@@ -280,11 +280,11 @@ window.BOARD = {
     },
     {
       "when": "By 31 Jan 2027",
-      "what": "Join AIAA if needed and submit Denise Ponchak scholarship application."
+      "what": "Submit AIAA Denise Ponchak scholarship application."
     },
     {
       "when": "Ongoing",
-      "what": "Continue faculty outreach to labs matching propulsion, CFD, structures, CubeSat systems. Monitor commercial NewSpace careers pages."
+      "what": "Faculty outreach for research visitor positions (highest probability). Monitor commercial NewSpace cycles."
     }
   ]
 };
