@@ -1,18 +1,18 @@
 window.BOARD = {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "timezone": "Africa/Lagos",
   "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization (joshuajoseph.page.gd)",
   "summary": [
-    "Deep search 18 Dec 2026: UTRIP elevated to urgent (closes 25 Dec). ICEYE cycles ~20 Dec still relevant.",
+    "Deep search 19 Dec 2026: UTRIP remains urgent (closes 25 Dec). ICEYE cycles ~20 Dec still relevant.",
     "Isar Aerospace propulsion/structures working student roles open \u2013 strong extension of micro-turboprop/FEA thread; confirm visa/security.",
-    "Commercial NewSpace (Dawn, Orbex/Skyrora, ICEYE, Isar) monitored; apply only after eligibility (work rights/nationality) confirmed.",
-    "Faculty outreach remains highest-probability path. RS Formula Student 20 Jan, CERN 21 Jan, AIAA 31 Jan upcoming.",
-    "KAUST excluded (Saudi constraint). Most US ITAR programs excluded. LPI 2027 closed."
+    "Commercial NewSpace (Dawn NL more open, Orbex/Skyrora, ICEYE, Isar) monitored; apply only after eligibility (work rights/nationality) confirmed.",
+    "Faculty outreach remains highest-probability path. RS Formula Student 20 Jan, CERN 21 Jan, AIAA 31 Jan upcoming. RAeS Futures forecast May 2026.",
+    "KAUST excluded (Saudi constraint). Most US ITAR programs excluded. LPI 2027 closed (Nigeria not restricted)."
   ],
   "stats": {
     "urgent": 2,
     "open": 7,
-    "forecast": 3,
+    "forecast": 4,
     "excluded": 2
   },
   "deadlines": [
@@ -184,6 +184,21 @@ window.BOARD = {
       "next": "Register interest, read the 2026-27 rules (three-seat cooperative-cockpit trainer, MTOM up to 2,000 kg), and plan the design work around coursework. Remote entry, so no travel or timing conflict."
     },
     {
+      "id": "raes-futures",
+      "name": "RAeS Futures Scholarship",
+      "status": "forecast",
+      "type": "International scholarship / bridge-funding",
+      "destination": "Cash award (UK-based society, open internationally)",
+      "level": "Individuals and teams; RAeS membership preferred for individuals",
+      "covers": "Up to \u00a310,000 (typical \u00a33k\u20136k) for internships, training, work experience or aerospace activities demonstrating financial need.",
+      "eligibility": "Open to all nationalities. Must demonstrate financial need and commitment to aerospace. Application typically May\u2013Jun.",
+      "deadline": "Opens ~6 May 2026; closes ~5 June 2026",
+      "link": "https://www.aerosociety.com/careers-education/scholarships-bursaries/futures-scholarship/",
+      "linkLabel": "RAeS Futures Scholarship",
+      "aerospace": "Supports aerospace employability activities. Portfolio fit: excellent \u2013 bridge funding for international experience or projects extending micro-turboprop / CubeSat threads.",
+      "next": "Monitor for 2026 cycle open. Prepare financial-need evidence and aerospace commitment case."
+    },
+    {
       "id": "dawn-aerospace",
       "name": "Dawn Aerospace summer internships (NZ / Netherlands)",
       "status": "forecast",
@@ -280,11 +295,11 @@ window.BOARD = {
     },
     {
       "when": "By 31 Jan 2027",
-      "what": "Submit AIAA Denise Ponchak scholarship application."
+      "what": "Submit AIAA scholarships (prioritise Denise Ponchak); join as student member if needed."
     },
     {
       "when": "Ongoing",
-      "what": "Faculty outreach for research visitor positions (highest probability). Monitor commercial NewSpace cycles."
+      "what": "Faculty outreach peak continues. Monitor Dawn NL talent pools, Isar, Orbex. Engage YAPI locally."
     }
   ]
 };
