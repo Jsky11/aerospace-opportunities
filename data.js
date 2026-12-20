@@ -1,19 +1,19 @@
 window.BOARD = {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "timezone": "Africa/Lagos",
   "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization (joshuajoseph.page.gd)",
   "summary": [
-    "Deep search 19 Dec 2026: UTRIP remains urgent (closes 25 Dec). ICEYE cycles ~20 Dec still relevant.",
+    "Deep search 20 Dec 2026: UTRIP remains urgent (closes 25 Dec). ICEYE cycles ~20 Dec still relevant.",
     "Isar Aerospace propulsion/structures working student roles open \u2013 strong extension of micro-turboprop/FEA thread; confirm visa/security.",
-    "Commercial NewSpace (Dawn NL more open, Orbex/Skyrora, ICEYE, Isar) monitored; apply only after eligibility (work rights/nationality) confirmed.",
-    "Faculty outreach remains highest-probability path. RS Formula Student 20 Jan, CERN 21 Jan, AIAA 31 Jan upcoming. RAeS Futures forecast May 2026.",
-    "KAUST excluded (Saudi constraint). Most US ITAR programs excluded. LPI 2027 closed (Nigeria not restricted)."
+    "Commercial NewSpace (Dawn NL more open, ICEYE, Isar) monitored; Orbex in administration \u2013 exclude. Apply only after eligibility confirmed.",
+    "Faculty outreach remains highest-probability path. RS Formula Student 20 Jan, CERN 21 Jan, AIAA 31 Jan upcoming.",
+    "KAUST excluded (Saudi constraint). Most US ITAR programs excluded. LPI 2027 closed."
   ],
   "stats": {
     "urgent": 2,
     "open": 7,
-    "forecast": 4,
-    "excluded": 2
+    "forecast": 3,
+    "excluded": 3
   },
   "deadlines": [
     {
@@ -227,21 +227,6 @@ window.BOARD = {
       "linkLabel": "GE Aerospace UK placements",
       "aerospace": "Jet engine design, R&D, structures. Portfolio fit: good \u2013 adds industrial propulsion/structures exposure.",
       "next": "Monitor autumn 2027 cycle. Apply only if right-to-work path is realistic."
-    },
-    {
-      "id": "orbex-skyrora",
-      "name": "Orbex / Skyrora internships (UK)",
-      "status": "forecast",
-      "type": "International commercial internship",
-      "destination": "Scotland, UK",
-      "level": "Undergraduate Mech/Aero/related",
-      "covers": "Paid internships (structures, AIT, manufacturing).",
-      "eligibility": "Annual cycles typically Feb\u2013Apr. Confirm work rights / visa path for non-UK students.",
-      "deadline": "Typical Feb\u2013Apr application windows",
-      "link": "https://orbex.space/work-with-us/internships",
-      "linkLabel": "Orbex internships",
-      "aerospace": "Rocket structures, AIT, manufacturing. Portfolio fit: high \u2013 extends propulsion/structures/manufacturing thread.",
-      "next": "Watch for 2027 cycle announcements. Apply only if eligibility confirmed."
     }
   ],
   "excluded": [
@@ -274,6 +259,21 @@ window.BOARD = {
       "linkLabel": "KAUST VSRP",
       "aerospace": "STEM research including engineering. Portfolio fit: good but excluded.",
       "next": "Do not apply. Monitor only if constraint changes."
+    },
+    {
+      "id": "orbex",
+      "name": "Orbex internships (UK)",
+      "status": "excluded",
+      "type": "International commercial internship",
+      "destination": "Scotland, UK",
+      "level": "Undergraduate Mech/Aero/related",
+      "covers": "Previously paid internships (structures, AIT).",
+      "eligibility": "Company entered administration February 2026. No active internship programme.",
+      "deadline": "N/A (company status)",
+      "link": "https://orbex.space/",
+      "linkLabel": "Orbex",
+      "aerospace": "Previously rocket structures/AIT. Portfolio fit: high but excluded due to company status.",
+      "next": "Do not apply. Monitor if company recovers under new ownership."
     }
   ],
   "nextSteps": [
@@ -299,7 +299,7 @@ window.BOARD = {
     },
     {
       "when": "Ongoing",
-      "what": "Faculty outreach peak continues. Monitor Dawn NL talent pools, Isar, Orbex. Engage YAPI locally."
+      "what": "Faculty outreach peak continues. Monitor Dawn NL talent pools, Isar. Engage YAPI locally."
     }
   ]
 };
