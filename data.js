@@ -3,74 +3,86 @@ window.BOARD = {
   "timezone": "Africa/Lagos",
   "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, University of Lagos, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS/agricultural EO), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization, MATLAB/SolidWorks/ANSYS (joshuajoseph.page.gd); affiliations: ULES Academic Research Board, RAeS, SGAC",
   "summary": [
-    "Deep search 21 Dec 2026: UTRIP remains urgent (closes 25 Dec). ICEYE rolling cycles monitored.",
-    "Isar Aerospace propulsion/structures working student roles open \u2013 strong extension of micro-turboprop/FEA thread; confirm visa/security eligibility.",
-    "Commercial NewSpace (Dawn NL more accessible, ICEYE, Isar) prioritized over ITAR-restricted US programs. Orbex excluded (administration).",
-    "Faculty outreach remains the highest-probability path for experience and publications. RS Formula Student 20 Jan, CERN 21 Jan, AIAA 31 Jan upcoming.",
-    "KAUST excluded (Saudi constraint). Most US ITAR/NASA OSTEM excluded. Airbus internships open internationally but language requirements apply."
+    "Focus now: Asclepios VIII astronaut application (closes 10 Jan 2027) and AIAA Rising Stars at ASCEND (closes 31 Jan 2027). Other applications are parked but watched.",
+    "North star: a direct PhD in Aerospace Engineering at UIUC. Every opportunity is judged by research experience, publications, recommenders and computational/aerospace depth.",
+    "Revised UNILAG calendar: exams 1-19 Mar 2027; second-semester exams 26 Jul-14 Aug 2027; free window roughly 21 Aug-4 Oct 2027, so in-person stays must finish by resumption.",
+    "ICEYE Intern Lab and Globaltize applications submitted 19 Dec 2026; CERN September-start enquiry sent, reply awaited. EPFL E3 result still pending.",
+    "Excluded by constraint: Saudi Arabia (including KAUST), betting-funded awards, final-year-only programmes, and anything leaving travel costs on Joshua."
   ],
   "stats": {
-    "urgent": 2,
-    "open": 7,
+    "urgent": 1,
+    "open": 8,
     "forecast": 3,
-    "excluded": 3
+    "excluded": 5
   },
   "deadlines": [
     {
-      "date": "2026-12-25",
-      "label": "UTRIP University of Tokyo closes",
-      "hint": "Fully funded 6-week research; June-Aug timing mismatch with preferred window",
+      "date": "2027-01-08",
+      "label": "Femi Bewaji Foundation scholarship closes",
+      "hint": "Up to NGN 350,000/year paid to the institution; target submission 5 Jan",
       "status": "urgent"
     },
     {
-      "date": "2027-01-20",
-      "label": "RS Formula Student funding closes",
-      "hint": "GBP 1,000 products; submit prepared draft after team decisions",
+      "date": "2027-01-10",
+      "label": "Asclepios VIII astronaut applications close",
+      "hint": "23:59 CET; CV + motivation letter, proof of student status",
       "status": "urgent"
     },
     {
       "date": "2027-01-21",
       "label": "CERN Summer Student Programme closes",
-      "hint": "All nationalities; engineering eligible; summer timing",
+      "hint": "September-start enquiry sent; reply awaited",
       "status": "open"
     },
     {
       "date": "2027-01-31",
-      "label": "AIAA scholarships close (Denise Ponchak)",
-      "hint": "Non-US students at non-US universities; recommendations due 13 Feb",
+      "label": "AIAA Rising Stars and Denise Ponchak close",
+      "hint": "Rising Stars target submission 22 Jan; Ponchak needs membership + recommendation",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-01",
+      "label": "Vertical Flight Foundation scholarships close",
+      "hint": "Transcript and professor letter must arrive directly; recommender still to name",
+      "status": "open"
+    },
+    {
+      "date": "2027-02-15",
+      "label": "ASME 2027-28 scholarships close",
+      "hint": "Recommendations due 19 Feb; target submission 22 Jan",
       "status": "open"
     }
   ],
   "opportunities": [
     {
-      "id": "utrip",
-      "name": "University of Tokyo Research Internship Program (UTRIP) 2027",
+      "id": "asclepios-viii",
+      "name": "Asclepios VIII Analog Astronaut Mission",
       "status": "urgent",
-      "type": "International research internship",
-      "destination": "Tokyo, Japan (University of Tokyo School of Science)",
-      "level": "Undergraduate outside Japan, at least 1 full year completed; priority for 3rd-year",
-      "covers": "Free accommodation + one-time allowance (\u00a5140,000\u2013170,000 depending on region, covers airfare + daily expenses). 6 weeks full-time research.",
-      "eligibility": "All nationalities. Natural science or related field. Must return to home university after. English proficiency.",
-      "deadline": "25 December 2026 17:00 JST (application + recommendation)",
-      "link": "https://www.s.u-tokyo.ac.jp/en/utrip/",
-      "linkLabel": "UTRIP official",
-      "aerospace": "Research under GSS faculty (physics, astronomy, earth & planetary, etc.). Portfolio fit: high if computational mechanics / systems labs available; strengthens research narrative.",
-      "next": "Review host labs for match with CFD/thermal/orbital interests. Apply by 25 Dec if strong alignment; note June-Aug 2027 timing does not fit preferred Sep-Nov window but builds excellent experience for later applications."
+      "type": "Analog astronaut mission / research",
+      "destination": "Switzerland (simulated lunar base)",
+      "level": "Student when applying, any STEAM degree, age 18-30",
+      "covers": "Application and training free; selected crew training costs covered. Final-phase travel, accommodation and meals are not covered; university funding support documentation available, not guaranteed.",
+      "eligibility": "Undergraduate student, C1 English, good health, blank criminal record, available summer 2028. No nationality restriction stated.",
+      "deadline": "10 January 2027, 23:59 CET",
+      "link": "https://asclepios.ch",
+      "linkLabel": "Asclepios official",
+      "aerospace": "Two-week simulated lunar mission with year-long online and in-person training; strong research and human-spaceflight experience toward a UIUC aerospace PhD.",
+      "next": "In preparation: combined CV + motivation letter PDF drafted. Still needed: date of birth, proof of student status, summer 2028 availability confirmation. Enquiry sent on training dates and travel support."
     },
     {
-      "id": "rs-formula-student",
-      "name": "RS Engineers of Tomorrow: Formula Student 2027",
-      "status": "urgent",
-      "type": "International team competition / funding",
-      "destination": "Global (UNILAG team, Nigeria)",
-      "level": "Registered Formula Student team, all members 18+",
-      "covers": "GBP 1,000 inc. VAT worth of RS products (or local equivalent) for selected teams. Export controls may delay or cancel donations outside the UK.",
-      "eligibility": "Registered Formula Student team and registered DesignSpark member. Joshua's UNILAG team is registered; team name, size, powertrain and target event still to confirm.",
-      "deadline": "20 January 2027 (winners announced 5 February 2027)",
-      "link": "https://www.rs-online.com/designspark/engineers-of-tomorrow-rs-student-innovation-uki",
-      "linkLabel": "RS Formula Student funding",
-      "aerospace": "Vehicle dynamics, instrumentation and data acquisition for the new UNILAG Formula Student car. Portfolio fit: good \u2013 systems/instrumentation.",
-      "next": "Finalise team name, member count, powertrain and target event, confirm DesignSpark registration, then submit the prepared draft before 20 January 2027. Do not submit without Joshua's explicit approval."
+      "id": "aiaa-rising-stars",
+      "name": "AIAA Rising Stars in Aerospace (ASCEND 2027)",
+      "status": "open",
+      "type": "Conference scholarship / networking",
+      "destination": "Washington, DC, USA (ASCEND, 18-20 May 2027)",
+      "level": "Undergraduate at an accredited university, 18+, no previous AIAA forum",
+      "covers": "Round-trip economy airfare up to a designated cost limit (amount unstated), conference registration, hotel for the conference, customised schedule and small-group meetings with industry leaders.",
+      "eligibility": "Verified on the live form 19 Dec 2026: no US-institution, citizenship or residency requirement. Four short essays, 30-second video, unofficial transcript; no recommendation letter.",
+      "deadline": "31 January 2027, 11:59pm US Eastern",
+      "link": "https://aiaa.org/get-involved/university-students/rising-stars-program/",
+      "linkLabel": "Rising Stars official",
+      "aerospace": "First AIAA forum access and industry/academic network in the US; directly supports the UIUC direct-PhD path.",
+      "next": "Essays drafted and edited. Record the 30-second video, prepare unofficial transcript, target submission 22 Jan 2027. Airfare-limit enquiry resent to custserv@aiaa.org after risingstars@aiaa.org rejected mail."
     },
     {
       "id": "iceye-intern",
@@ -78,14 +90,14 @@ window.BOARD = {
       "status": "open",
       "type": "International paid internship",
       "destination": "Espoo Finland / Valencia Spain / Warsaw Poland",
-      "level": "Bachelor 3rd year+ or Master\u2019s in Mech/Aero/related",
-      "covers": "Fully paid (salary + housing + flights + visa support where possible). 3\u20136 months.",
+      "level": "Bachelor 3rd year+ or Master’s in Mech/Aero/related",
+      "covers": "Fully paid (salary + housing + flights + visa support where possible). 3–6 months.",
       "eligibility": "Eligible to work onsite (EU/EEA or visa with support). Security clearance may apply. English fluent.",
-      "deadline": "Rolling; some cycles ~20 December 2026",
+      "deadline": "Submitted 19 Dec 2026; awaiting reply",
       "link": "https://www.iceye.com/careers",
       "linkLabel": "ICEYE careers",
-      "aerospace": "Satellite missions, structures, manufacturing, SAR systems. Portfolio fit: high \u2013 extends CubeSat feasibility / structures / systems thread.",
-      "next": "Check open roles and apply only if work eligibility confirmed. Prioritize missions/structures tracks."
+      "aerospace": "Satellite missions, structures, manufacturing, SAR systems. Portfolio fit: high – extends CubeSat feasibility / structures / systems thread.",
+      "next": "Application submitted stating September 2027 availability and asking about a September start or later cohort. If they reply positively, renegotiate duration to finish by about 4 Oct 2027 resumption."
     },
     {
       "id": "isar-aerospace",
@@ -99,7 +111,7 @@ window.BOARD = {
       "deadline": "Rolling / specific postings open",
       "link": "https://www.isaraerospace.com/careers",
       "linkLabel": "Isar Aerospace careers",
-      "aerospace": "Propulsion systems, launch vehicle structures, FEA. Portfolio fit: high \u2013 extends micro-turboprop CAD+FEA and propulsion interest. Adds industrial NewSpace exposure.",
+      "aerospace": "Propulsion systems, launch vehicle structures, FEA. Portfolio fit: high – extends micro-turboprop CAD+FEA and propulsion interest. Adds industrial NewSpace exposure.",
       "next": "Monitor and apply to open propulsion/structures roles. Confirm visa path and security eligibility before investing time."
     },
     {
@@ -114,8 +126,8 @@ window.BOARD = {
       "deadline": "Applied (deadline was 1 November 2026); result expected mid-March 2027",
       "link": "https://eee.epfl.ch/faq/",
       "linkLabel": "EPFL E3 FAQ",
-      "aerospace": "Target labs: unsteady flow diagnostics, computational solid mechanics, advanced fabrication for propellant production. Portfolio fit: high \u2013 computational mechanics / thermal / structures.",
-      "next": "Prepare for host-lab interviews and lab ranking. If selected, negotiate a September 2027 start for 2 months (fits Sep-Nov 2027 window) and get written host-lab approval for travel refund before accepting."
+      "aerospace": "Target labs: unsteady flow diagnostics, computational solid mechanics, advanced fabrication for propellant production. Portfolio fit: high – computational mechanics / thermal / structures.",
+      "next": "Prepare for host-lab interviews and lab ranking. If selected, aim for a September 2027 start finishing by early October (resumption 4 Oct 2027) and get written host-lab approval for travel refund before accepting. Passport must be renewed before any visa application."
     },
     {
       "id": "aiaa-scholarships",
@@ -129,7 +141,7 @@ window.BOARD = {
       "deadline": "Opens 15 October 2026; closes 31 January 2027 (yearly)",
       "link": "https://aiaa.org/get-involved/university-students/undergraduate-scholarships-graduate-awards/",
       "linkLabel": "AIAA scholarships page",
-      "aerospace": "Direct aerospace society support; Denise Ponchak targets digital avionics. Portfolio fit: good \u2013 systems / avionics complements satellite work.",
+      "aerospace": "Direct aerospace society support; Denise Ponchak targets digital avionics. Portfolio fit: good – systems / avionics complements satellite work.",
       "next": "Join AIAA as a student member if not already a member, prepare essay and recommendation, and submit by 31 January 2027 (11:59 p.m. ET); recommendations due 13 February 2027. Prioritise Denise Ponchak, the award open to non-US students at non-US universities."
     },
     {
@@ -144,8 +156,8 @@ window.BOARD = {
       "deadline": "21 January 2027 23:59 Geneva time",
       "link": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
       "linkLabel": "CERN SUMM-2027",
-      "aerospace": "General engineering / computational / systems projects possible. Portfolio fit: moderate \u2013 strengthens research narrative; summer timing mismatch.",
-      "next": "Confirm completed semesters eligibility, prepare CV, transcripts, reference letter, apply by 21 Jan 2027."
+      "aerospace": "General engineering / computational / systems projects possible. Portfolio fit: moderate – strengthens research narrative; summer timing mismatch.",
+      "next": "Enquiry sent 19 Dec 2026 asking whether a September 2027 start is possible (ticket RQF4091839), reply awaited. If no reply by early January, decide whether to apply anyway before 21 Jan stating late-August to early-October availability."
     },
     {
       "id": "iaeste",
@@ -160,7 +172,7 @@ window.BOARD = {
       "link": "https://iaeste.org/member-countries/nigeria-futo",
       "linkLabel": "IAESTE Nigeria (official)",
       "aerospace": "Filter for aerospace, aeronautical, automotive, or manufacturing offers that build relevant skills. Portfolio fit: variable by offer.",
-      "next": "Register on the Exchange Platform only after confirming total fees. Pursue only offers that run about 2 months within Sep-Nov 2027 and cover travel, or where travel funding is secured; do not pay nomination fees for offers that leave travel costs on Joshua."
+      "next": "Register on the Exchange Platform only after confirming total fees. Pursue only offers that fit roughly 21 Aug-4 Oct 2027 and cover travel, or where travel funding is secured; do not pay nomination fees for offers that leave travel costs on Joshua."
     },
     {
       "id": "raes-design",
@@ -174,7 +186,7 @@ window.BOARD = {
       "deadline": "Entry deadline 31 August 2027 23:59 BST",
       "link": "https://www.aerosociety.com/get-involved/specialist-groups/business-general-aviation/general-aviation/light-aircraft-design-competition-2026-27/",
       "linkLabel": "RAeS Light Aircraft Design Competition",
-      "aerospace": "Hands-on conceptual aircraft design. Portfolio fit: high \u2013 aircraft/UAV design experience complements micro-turboprop and systems work.",
+      "aerospace": "Hands-on conceptual aircraft design. Portfolio fit: high – aircraft/UAV design experience complements micro-turboprop and systems work.",
       "next": "Register interest, read the 2026-27 rules (three-seat cooperative-cockpit trainer, MTOM up to 2,000 kg), and plan the design work around coursework. Remote entry, so no travel or timing conflict."
     },
     {
@@ -184,12 +196,12 @@ window.BOARD = {
       "type": "International scholarship / bridge-funding",
       "destination": "Cash award (UK-based society, open internationally)",
       "level": "Individuals and teams; RAeS membership preferred for individuals",
-      "covers": "Up to \u00a310,000 (typical \u00a33k\u20136k) for internships, training, work experience or aerospace activities demonstrating financial need.",
-      "eligibility": "Open to all nationalities. Must demonstrate financial need and commitment to aerospace. Application typically May\u2013Jun.",
+      "covers": "Up to £10,000 (typical £3k–6k) for internships, training, work experience or aerospace activities demonstrating financial need.",
+      "eligibility": "Open to all nationalities. Must demonstrate financial need and commitment to aerospace. Application typically May–Jun.",
       "deadline": "Opens ~6 May 2027; closes ~5 June 2027",
       "link": "https://www.aerosociety.com/careers-education/scholarships-bursaries/futures-scholarship/",
       "linkLabel": "RAeS Futures Scholarship",
-      "aerospace": "Supports aerospace employability activities. Portfolio fit: excellent \u2013 bridge funding for international experience or projects extending micro-turboprop / CubeSat threads.",
+      "aerospace": "Supports aerospace employability activities. Portfolio fit: excellent – bridge funding for international experience or projects extending micro-turboprop / CubeSat threads.",
       "next": "Monitor for 2027 cycle open. Prepare financial-need evidence and aerospace commitment case. RAeS membership recommended."
     },
     {
@@ -198,13 +210,13 @@ window.BOARD = {
       "status": "forecast",
       "type": "International commercial internship",
       "destination": "Christchurch NZ / Delft NL",
-      "level": "Undergraduate with \u22652 years completed, Aero/Mech/related",
+      "level": "Undergraduate with ≥2 years completed, Aero/Mech/related",
       "covers": "Hands-on summer placements in propulsion/spaceplane.",
       "eligibility": "NZ office has nationality restrictions (preferred AU/NZ/EU/NATO). Netherlands more open. Must have work rights.",
-      "deadline": "Typical ~30 June for Nov\u2013Feb NZ summer",
+      "deadline": "Typical ~30 June for Nov–Feb NZ summer",
       "link": "https://dawnaerospace.com/careers",
       "linkLabel": "Dawn Aerospace careers",
-      "aerospace": "In-space propulsion, spaceplane systems. Portfolio fit: high \u2013 extends micro-turboprop / propulsion interest. Adds NewSpace industrial exposure.",
+      "aerospace": "In-space propulsion, spaceplane systems. Portfolio fit: high – extends micro-turboprop / propulsion interest. Adds NewSpace industrial exposure.",
       "next": "Monitor careers page. Apply only if eligibility (work rights / nationality) confirmed for the specific role. NL roles more realistic."
     },
     {
@@ -219,24 +231,54 @@ window.BOARD = {
       "deadline": "Typical autumn open / end October close",
       "link": "https://careers.geaerospace.com/global/en/uk-placements",
       "linkLabel": "GE Aerospace UK placements",
-      "aerospace": "Jet engine design, R&D, structures. Portfolio fit: good \u2013 adds industrial propulsion/structures exposure.",
+      "aerospace": "Jet engine design, R&D, structures. Portfolio fit: good – adds industrial propulsion/structures exposure.",
       "next": "Monitor autumn 2027 cycle. Apply only if right-to-work path is realistic."
     }
   ],
   "excluded": [
+    {
+      "id": "utrip",
+      "name": "University of Tokyo Research Internship Program (UTRIP) 2027",
+      "status": "excluded",
+      "type": "International research internship",
+      "destination": "Tokyo, Japan (University of Tokyo School of Science)",
+      "level": "Undergraduate outside Japan, at least 1 full year completed; priority for 3rd-year",
+      "covers": "Free accommodation + one-time allowance (¥140,000–170,000 depending on region, covers airfare + daily expenses). 6 weeks full-time research.",
+      "eligibility": "All nationalities. Natural science or related field. Must return to home university after. English proficiency.",
+      "deadline": "25 December 2026 17:00 JST (application + recommendation)",
+      "link": "https://www.s.u-tokyo.ac.jp/en/utrip/",
+      "linkLabel": "UTRIP official",
+      "aerospace": "Research under GSS faculty (physics, astronomy, earth & planetary, etc.). Portfolio fit: high if computational mechanics / systems labs available; strengthens research narrative.",
+      "next": "Excluded: UTRIP's June-August 2027 timing overlaps second-semester lectures and exams under the revised UNILAG calendar. Do not apply this cycle."
+    },
+    {
+      "id": "rs-formula-student",
+      "name": "RS Engineers of Tomorrow: Formula Student 2027",
+      "status": "excluded",
+      "type": "International team competition / funding",
+      "destination": "Global (UNILAG team, Nigeria)",
+      "level": "Registered Formula Student team, all members 18+",
+      "covers": "GBP 1,000 inc. VAT worth of RS products (or local equivalent) for selected teams. Export controls may delay or cancel donations outside the UK.",
+      "eligibility": "Registered Formula Student team and registered DesignSpark member. Joshua's UNILAG team is registered; team name, size, powertrain and target event still to confirm.",
+      "deadline": "20 January 2027 (winners announced 5 February 2027)",
+      "link": "https://www.rs-online.com/designspark/engineers-of-tomorrow-rs-student-innovation-uki",
+      "linkLabel": "RS Formula Student funding",
+      "aerospace": "Vehicle dynamics, instrumentation and data acquisition for the new UNILAG Formula Student car. Portfolio fit: good – systems/instrumentation.",
+      "next": "Excluded this cycle: the UNILAG Formula Student team lead decided on 13 Dec 2026 not to apply for RS funding while the new team builds skills. Do not pursue unless Joshua reopens it."
+    },
     {
       "id": "lpi-summer",
       "name": "LPI Summer Intern Program in Planetary Science 2027",
       "status": "excluded",
       "type": "International research internship",
       "destination": "Houston, Texas (LPI / NASA JSC area)",
-      "level": "Undergraduate with \u226550 semester hours",
-      "covers": "Fully funded (stipend ~$13k+, housing, travel). 10 weeks June 7\u2013Aug 13 2027.",
+      "level": "Undergraduate with ≥50 semester hours",
+      "covers": "Fully funded (stipend ~$13k+, housing, travel). 10 weeks June 7–Aug 13 2027.",
       "eligibility": "Foreign nationals eligible except Designated Countries (Nigeria not restricted). Engineering/STEM preferred. English proficiency. Deadline passed 14 Dec 2026.",
       "deadline": "14 December 2026 (closed)",
       "link": "https://www.lpi.usra.edu/lpiintern/",
       "linkLabel": "LPI official",
-      "aerospace": "Planetary science research, data analysis, modeling. Portfolio fit: good \u2013 satellite/orbital/thermal analysis complements CubeSat and SCA work.",
+      "aerospace": "Planetary science research, data analysis, modeling. Portfolio fit: good – satellite/orbital/thermal analysis complements CubeSat and SCA work.",
       "next": "Window closed. Monitor for 2028 cycle."
     },
     {
@@ -245,9 +287,9 @@ window.BOARD = {
       "status": "excluded",
       "type": "International research internship",
       "destination": "Saudi Arabia (KAUST)",
-      "level": "3rd-year+ BSc or Master\u2019s in STEM",
-      "covers": "USD 1,000 monthly + housing + flights. 2\u20136 months, year-round.",
-      "eligibility": "All nationalities, GPA \u22653.5/4.0. Explicitly excluded by Joshua's Saudi Arabia constraint.",
+      "level": "3rd-year+ BSc or Master’s in STEM",
+      "covers": "USD 1,000 monthly + housing + flights. 2–6 months, year-round.",
+      "eligibility": "All nationalities, GPA ≥3.5/4.0. Explicitly excluded by Joshua's Saudi Arabia constraint.",
       "deadline": "Year-round",
       "link": "https://admissions.kaust.edu.sa/study/internships",
       "linkLabel": "KAUST VSRP",
@@ -272,24 +314,24 @@ window.BOARD = {
   ],
   "nextSteps": [
     {
-      "when": "By 25 Dec 2026",
-      "what": "Decide on UTRIP application if labs match research interests (timing mismatch noted). Elevated to urgent."
+      "when": "Now",
+      "what": "Asclepios VIII: supply date of birth and proof of student status, confirm summer 2028 availability, then submit before 10 Jan 2027."
     },
     {
-      "when": "Now \u2013 20 Jan 2027",
-      "what": "Finalise Formula Student team details and submit RS funding application only after Joshua's explicit approval."
+      "when": "This month",
+      "what": "AIAA Rising Stars: record the 30-second video and prepare the unofficial transcript; target submission 22 Jan 2027."
     },
     {
-      "when": "By 21 Jan 2027",
-      "what": "Apply to CERN Summer Student if eligibility (completed semesters) confirmed; prepare reference."
+      "when": "By 5 Jan 2027",
+      "what": "Femi Bewaji Foundation: submit with Bursar hardship letter or backup income document before the 8 Jan deadline."
     },
     {
-      "when": "By 31 Jan 2027",
-      "what": "Submit AIAA scholarships (prioritise Denise Ponchak); join as student member if needed."
+      "when": "January 2027",
+      "what": "Decide on CERN application once the September-start reply arrives; keep ASME and VFF moving only if they do not crowd out Asclepios and Rising Stars."
     },
     {
       "when": "Ongoing",
-      "what": "Faculty outreach peak continues. Monitor Dawn NL talent pools, Isar propulsion/structures, ICEYE. Engage local NASS / YAPI. Bridge funding via RAeS Futures when open."
+      "what": "Watch for EPFL E3, ICEYE and Globaltize replies. Judge every new opportunity against the UIUC direct-PhD north star and the 21 Aug-4 Oct 2027 free window."
     }
   ]
 };
