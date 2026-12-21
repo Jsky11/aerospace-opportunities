@@ -1,13 +1,13 @@
 window.BOARD = {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "timezone": "Africa/Lagos",
-  "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization (joshuajoseph.page.gd)",
+  "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, University of Lagos, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS/agricultural EO), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization, MATLAB/SolidWorks/ANSYS (joshuajoseph.page.gd); affiliations: ULES Academic Research Board, RAeS, SGAC",
   "summary": [
-    "Deep search 20 Dec 2026: UTRIP remains urgent (closes 25 Dec). ICEYE cycles ~20 Dec still relevant.",
-    "Isar Aerospace propulsion/structures working student roles open \u2013 strong extension of micro-turboprop/FEA thread; confirm visa/security.",
-    "Commercial NewSpace (Dawn NL more open, ICEYE, Isar) monitored; Orbex in administration \u2013 exclude. Apply only after eligibility confirmed.",
-    "Faculty outreach remains highest-probability path. RS Formula Student 20 Jan, CERN 21 Jan, AIAA 31 Jan upcoming.",
-    "KAUST excluded (Saudi constraint). Most US ITAR programs excluded. LPI 2027 closed."
+    "Deep search 21 Dec 2026: UTRIP remains urgent (closes 25 Dec). ICEYE rolling cycles monitored.",
+    "Isar Aerospace propulsion/structures working student roles open \u2013 strong extension of micro-turboprop/FEA thread; confirm visa/security eligibility.",
+    "Commercial NewSpace (Dawn NL more accessible, ICEYE, Isar) prioritized over ITAR-restricted US programs. Orbex excluded (administration).",
+    "Faculty outreach remains the highest-probability path for experience and publications. RS Formula Student 20 Jan, CERN 21 Jan, AIAA 31 Jan upcoming.",
+    "KAUST excluded (Saudi constraint). Most US ITAR/NASA OSTEM excluded. Airbus internships open internationally but language requirements apply."
   ],
   "stats": {
     "urgent": 2,
@@ -16,12 +16,6 @@ window.BOARD = {
     "excluded": 3
   },
   "deadlines": [
-    {
-      "date": "2026-12-20",
-      "label": "ICEYE Intern Lab some cycles close",
-      "hint": "Paid onsite Finland/Spain; visa support possible; Mech/Aero eligible",
-      "status": "open"
-    },
     {
       "date": "2026-12-25",
       "label": "UTRIP University of Tokyo closes",
@@ -87,11 +81,11 @@ window.BOARD = {
       "level": "Bachelor 3rd year+ or Master\u2019s in Mech/Aero/related",
       "covers": "Fully paid (salary + housing + flights + visa support where possible). 3\u20136 months.",
       "eligibility": "Eligible to work onsite (EU/EEA or visa with support). Security clearance may apply. English fluent.",
-      "deadline": "Some cycles close ~20 December 2026; rolling",
+      "deadline": "Rolling; some cycles ~20 December 2026",
       "link": "https://www.iceye.com/careers",
       "linkLabel": "ICEYE careers",
       "aerospace": "Satellite missions, structures, manufacturing, SAR systems. Portfolio fit: high \u2013 extends CubeSat feasibility / structures / systems thread.",
-      "next": "Check open roles immediately and apply only if work eligibility confirmed. Prioritize missions/structures tracks."
+      "next": "Check open roles and apply only if work eligibility confirmed. Prioritize missions/structures tracks."
     },
     {
       "id": "isar-aerospace",
@@ -192,11 +186,11 @@ window.BOARD = {
       "level": "Individuals and teams; RAeS membership preferred for individuals",
       "covers": "Up to \u00a310,000 (typical \u00a33k\u20136k) for internships, training, work experience or aerospace activities demonstrating financial need.",
       "eligibility": "Open to all nationalities. Must demonstrate financial need and commitment to aerospace. Application typically May\u2013Jun.",
-      "deadline": "Opens ~6 May 2026; closes ~5 June 2026",
+      "deadline": "Opens ~6 May 2027; closes ~5 June 2027",
       "link": "https://www.aerosociety.com/careers-education/scholarships-bursaries/futures-scholarship/",
       "linkLabel": "RAeS Futures Scholarship",
       "aerospace": "Supports aerospace employability activities. Portfolio fit: excellent \u2013 bridge funding for international experience or projects extending micro-turboprop / CubeSat threads.",
-      "next": "Monitor for 2026 cycle open. Prepare financial-need evidence and aerospace commitment case."
+      "next": "Monitor for 2027 cycle open. Prepare financial-need evidence and aerospace commitment case. RAeS membership recommended."
     },
     {
       "id": "dawn-aerospace",
@@ -208,10 +202,10 @@ window.BOARD = {
       "covers": "Hands-on summer placements in propulsion/spaceplane.",
       "eligibility": "NZ office has nationality restrictions (preferred AU/NZ/EU/NATO). Netherlands more open. Must have work rights.",
       "deadline": "Typical ~30 June for Nov\u2013Feb NZ summer",
-      "link": "https://dawnaerospace.com/",
-      "linkLabel": "Dawn Aerospace",
+      "link": "https://dawnaerospace.com/careers",
+      "linkLabel": "Dawn Aerospace careers",
       "aerospace": "In-space propulsion, spaceplane systems. Portfolio fit: high \u2013 extends micro-turboprop / propulsion interest. Adds NewSpace industrial exposure.",
-      "next": "Monitor careers page. Apply only if eligibility (work rights / nationality) confirmed for the specific role."
+      "next": "Monitor careers page. Apply only if eligibility (work rights / nationality) confirmed for the specific role. NL roles more realistic."
     },
     {
       "id": "ge-uk",
@@ -278,10 +272,6 @@ window.BOARD = {
   ],
   "nextSteps": [
     {
-      "when": "By 20 Dec 2026",
-      "what": "Check and apply to open ICEYE Intern Lab roles if work eligibility confirmed."
-    },
-    {
       "when": "By 25 Dec 2026",
       "what": "Decide on UTRIP application if labs match research interests (timing mismatch noted). Elevated to urgent."
     },
@@ -299,7 +289,7 @@ window.BOARD = {
     },
     {
       "when": "Ongoing",
-      "what": "Faculty outreach peak continues. Monitor Dawn NL talent pools, Isar. Engage YAPI locally."
+      "what": "Faculty outreach peak continues. Monitor Dawn NL talent pools, Isar propulsion/structures, ICEYE. Engage local NASS / YAPI. Bridge funding via RAeS Futures when open."
     }
   ]
 };
