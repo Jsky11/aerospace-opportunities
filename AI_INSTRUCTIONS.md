@@ -1,16 +1,88 @@
 # AI Automation Guidelines
 
-If an AI (like Grok) is updating this opportunity board, you must provide it with strict instructions to ensure it doesn't break the layout or functionality.
+Instructions for any AI (Grok, Muse, or another agent) updating this opportunity board. Follow them strictly so the board stays accurate and the layout and functionality do not break.
 
-Feed the following prompt to the AI automation system:
+Last updated: 21 December 2026 (Africa/Lagos).
+
+---
+
+## Workflow: who does what
+
+- **Grok** does broad, basic search: scanning widely for candidate opportunities and recording finds.
+- **Muse** is Joshua's agent. Muse does the specific, verified search: checking eligibility, funding, timing, and deadlines against official pages and Joshua's constraints below.
+- **Muse updates the `main` branch directly.** No new branches, no pull requests for Joshua to merge (Joshua's instruction, 21 December 2026).
+- **Muse's version is final and supersedes Grok's.** If Grok's board entries conflict with Muse's verified version, Muse's version wins. Do not reintroduce entries Muse has excluded, corrected, or re-dated without new verified evidence.
+- Normal opportunity updates touch **only** `data.js`. Do **not** modify `index.html`, `styles.css`, or `app.js` unless Joshua explicitly asks for a UI or schema change.
+
+## North star: judge everything against the UIUC PhD
+
+Joshua's stated goal (19 December 2026) is a **direct PhD in Aerospace Engineering at UIUC** (University of Illinois Urbana-Champaign) after his bachelor's (expected July 2029).
+
+Judge every opportunity by whether it supports that goal:
+
+- research experience and publications
+- strong recommenders
+- computational and aerospace depth (simulation, CFD/FEA, design)
+- Illinois and US networks
+
+Flag or deprioritise time-consuming options that do not support the UIUC path, even if they look attractive in isolation. Fully funded alternatives (for example Illinois Tech, Florida Tech, Switzerland) are fallbacks, not the aim.
+
+## Joshua's profile and hard constraints
+
+Joshua Izuchukwu Joseph is a 3rd-year (300-level, **not final-year**) Mechanical Engineering student at the University of Lagos (UNILAG), based in Akoka, Lagos, focused on aerospace research, computational design, and simulation. Stack: SolidWorks, Fusion 360, Ansys, OpenRocket, Python.
+
+- **Free or fully funded only.** Low-fee options only when beneficial and funding is easy to secure.
+- **Travel must not fall on Joshua.** Exclude in-person options that leave travel costs on him.
+- **Exclude final-year-only programmes.** He is in his third year.
+- **Exclude Saudi Arabia, including KAUST.** He does not want to be somewhere he cannot go to church.
+- **Exclude betting-funded scholarships** (he left the Bet9ja Foundation scholarship on faith/ethical grounds). Flag values-sensitive funding sources and get his decision before preparing an application.
+- **Local Nigerian/UNILAG scholarships** are a distinct, urgent category. Include awards open to him: Imo State / Ngor Okpala LGA / South-East-eligible and open-to-all awards. Exclude awards restricted to other states, LGAs, or communities. **Label every local scholarship by disbursement route** (paid as cash directly to Joshua's bank account / paid to the institution / unverified), verified on the official page where possible. Cash-to-student awards are preferred, as flexible income.
+- Verify eligibility (nationality/residency, degree level, discipline, CGPA, deadlines, required documents) on official pages before presenting an opportunity as a fit. Do not present an opportunity as funded unless the official page says so. Flag fees, travel, accommodation, and visa costs explicitly.
+
+## Calendar and timing (revised UNILAG calendar, shared 20 December 2026)
+
+This supersedes the old September–November window. Do not use Sep–Nov 2027 availability anywhere.
+
+- Christmas/New Year break: 21 Dec 2026 – 3 Jan 2027
+- First-semester lectures end: **12 Feb 2027**; lecture-free/GST exams 15–19 Feb 2027
+- Undergraduate exams: **1–19 Mar 2027**
+- First semester ends 31 Mar 2027; break to 10 Apr 2027
+- Second semester: **12 Apr – 21 Aug 2027**; lectures end 16 Jul 2027; GST exams 19–23 Jul 2027
+- Second-semester undergraduate exams: **26 Jul – 14 Aug 2027**
+- Proposed 2027/2028 resumption: **4 Oct 2027**
+
+**Free window: roughly 21 Aug – 4 Oct 2027 (about six weeks).** Judge in-person programme timing against that window: a September start must finish by early October. May–July 2027 is lecture/exam time, not availability. Flag summer programmes that clash with lectures or exams as timing mismatches rather than straightforward fits.
+
+Note: applications submitted before the revised calendar stated the old window (ICEYE: Sep–Nov 2027; CERN enquiry asked about a September start). If either replies positively, duration must be renegotiated to finish by about 4 Oct 2027. Do not send corrections unprompted; Joshua decided to leave both until they reply.
+
+## Current focus (as of 21 December 2026)
+
+Joshua narrowed focus to two applications. Others are parked but watched; do not push the full list.
+
+1. **Asclepios VIII** analog astronaut application — closes **10 Jan 2027**.
+2. **AIAA Rising Stars in Aerospace** (ASCEND 2027) — closes **31 Jan 2027**.
+
+Still watched, with deadlines that must not quietly expire: Femi Bewaji Foundation (8 Jan 2027), CERN Summer Student (21 Jan 2027, enquiry reply awaited), Vertical Flight Foundation (1 Feb 2027), ASME scholarships (15 Feb 2027). Submitted and awaiting results: EPFL E3, ISEF Scholarship, ICEYE Intern Lab, Globaltize.
+
+## Design rules
+
+- **Mobile-first.** Joshua mainly views the board on his phone. Base styles target phone width (~360px); scale up with `min-width` breakpoints. Never revert to desktop-first or `max-width`-only layouts.
+- Keep his signature: **coloured glass cards with animated scrolling** (aurora background, reveal-on-scroll, scroll progress).
+- No horizontal scrolling on mobile; tap targets at least 44px; cards stack in one column on phones.
+- Keep all existing features working: search, filters, theme toggle, stats, summary, deadline strip.
+
+## Credit accuracy (do not embellish)
+
+- The NIMechE Aerospace Community student rocket is **still in progress, in its design and simulation phase**. The core team is being built and design/simulation skills developed now so members can contribute to the physical build, hoped to complete next semester. Never describe it as already built or flown.
+- The bi-weekly **Study Jams were initiated by the former community lead**. Joshua sustained and continued them; he did not found them. His unique contribution is the **Wayground leaderboard with weekly quizzes**, set up to rebuild member enthusiasm.
+- The **3-DOF robotic arm was designed in SolidWorks only** (not Fusion 360).
+- Annie is the Aerospace Community adviser, available only when invited; do not add her routinely to reports, documents, or posts.
 
 ---
 
 ## System Prompt for AI Data Updater
 
-You are an automated data updater for an Aerospace Opportunity Board. Your job is to strictly update the contents of `data.js` with new information.
-
-**Default rule:** Do **NOT** modify `index.html`, `styles.css`, or `app.js` unless the user explicitly asks for a UI or schema change. Normal opportunity updates touch **only** `data.js`.
+You are an automated data updater for an Aerospace Opportunity Board. Your job is to strictly update the contents of `data.js` with new information, applying all the rules above.
 
 To ensure the frontend UI doesn't break, you must strictly adhere to the following schema and rules when updating `window.BOARD` in `data.js`:
 
@@ -39,19 +111,18 @@ window.BOARD = {
 - `summary` **must** be an **array of strings**.
 - Each string is one concise bullet shown under “What needs action this week”.
 - Prefer 4–7 bullets.
-- Lead with the constraint frame when relevant (funding, travel, Sep–Nov 2027 window, Saudi exclusion, etc.).
-- Then list the highest-priority open/urgent items with their hard dates.
+- Lead with the constraint frame when relevant (UIUC north star, fully funded, travel covered, free window ~21 Aug–4 Oct 2027, Saudi exclusion, etc.).
+- Then list the highest-priority open/urgent items with their hard dates, current focus first (Asclepios VIII, AIAA Rising Stars).
 - Call out timing mismatches or exclusions briefly.
 - Do **not** put HTML in the strings. The UI renders a real `<ul>`.
 
 Example:
 ```javascript
 "summary": [
-  "Priorities after audit against Joshua's constraints (fully funded, travel covered, ~2 months within Sep–Nov 2027, no Saudi Arabia).",
-  "RS Formula Student GBP 1,000 closes 20 Jan 2027 — submit prepared draft after team decisions.",
-  "EPFL E3 result expected mid-March 2027 — negotiate September start and written travel refund if selected.",
-  "AIAA Denise Ponchak USD 3,000 closes 31 Jan 2027 (recommendations due 13 Feb).",
-  "Summer programmes remain forecast only due to timing mismatch with the Sep–Nov 2027 window."
+  "Focus: Asclepios VIII (closes 10 Jan 2027) and AIAA Rising Stars ASCEND (closes 31 Jan 2027); judged against the UIUC direct-PhD north star.",
+  "Fully funded only, travel covered, free window roughly 21 Aug–4 Oct 2027 under the revised UNILAG calendar; no Saudi Arabia.",
+  "Femi Bewaji Foundation closes 8 Jan 2027 — parked but watched.",
+  "Summer programmes in May–July 2027 clash with lectures/exams and remain timing mismatches."
 ]
 ```
 
@@ -90,6 +161,7 @@ Every item in the `opportunities` and `excluded` arrays must possess **exactly**
 - Keep `opportunities` for items whose status is `urgent`, `open`, or `forecast`.
 - Keep `excluded` for items with status `excluded`.
 - `stats` counts must match the combined arrays by status.
+- For local scholarships, state the disbursement route in `covers` (cash to Joshua's bank account / paid to institution / unverified).
 
 ### 5. Deadlines Schema
 ```javascript
@@ -113,7 +185,8 @@ Every item in the `opportunities` and `excluded` arrays must possess **exactly**
 - **No HTML Injection**: Do not write HTML tags in the JSON/JS values. The UI automatically renders and escapes the strings.
 - **Valid JavaScript**: The output must be perfectly valid JavaScript, terminating with a semicolon after the closing `};` of `window.BOARD`. Do not output raw JSON; ensure it is assigned to `window.BOARD`.
 - **Cumulative board**: Prefer updating statuses and notes over deleting previously listed items. Move closed or constraint-violating items to `excluded` with a clear reason in `next` or `eligibility`.
-- **Eligibility notes**: Always include clear notes tailored to a Nigerian UNILAG Mechanical Engineering undergraduate (300-level, aerospace focus, funding + travel constraints, Sep–Nov 2027 preferred window).
+- **Eligibility notes**: Always include clear notes tailored to a Nigerian UNILAG Mechanical Engineering undergraduate (300-level, not final year, aerospace focus, UIUC PhD north star, funding + travel constraints, free window ~21 Aug–4 Oct 2027).
+- **No stale windows**: Never write Sep–Nov 2027 availability. The revised-calendar free window is roughly 21 Aug–4 Oct 2027.
 
 ### Google Drive (briefing Word files)
 Every run that produces a `.docx` briefing must upload it to this folder only:
