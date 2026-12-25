@@ -1,25 +1,26 @@
 window.BOARD = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "timezone": "Africa/Lagos",
   "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization (joshuajoseph.page.gd)",
   "summary": [
-    "Deep scan 24 Dec 2026: KAUST VSRP strongest fully-funded research path (rolling, 3rd year+, GPA 3.5). Dawn NZ summer ~30 June close; Isar/Orbex working-student propulsion ongoing with nationality checks. ICEYE Intern Lab cycles (some closed ~20 Dec) offer visa support and high CubeSat/structures fit. AIAA Denise Ponchak, IAF ESL, VFF, ASME, RAeS design, IAESTE active. NASA OSTEM/US ITAR excluded.",
+    "Deep scan 25 Dec 2026: KAUST VSRP strongest fully-funded research path (rolling, 3rd year+, GPA 3.5). Dawn NZ summer ~30 June close; Isar/Orbex working-student propulsion/structures ongoing with nationality checks. ICEYE Intern Lab cycles offer visa support and high CubeSat/structures fit. AIAA Rising Stars, Denise Ponchak, IAF ESL, VFF, ASME, RAeS design, IAESTE active. NASA OSTEM/US ITAR excluded.",
     "Portfolio alignment elevated for propulsion (Dawn/Isar/Orbex), CubeSat/systems (ICEYE, IAF), computational mechanics/thermal (KAUST). Faculty outreach highest-probability continuous action."
   ],
   "stats": {
     "urgent": 0,
-    "open": 7,
+    "open": 8,
     "forecast": 7,
     "excluded": 4
   },
   "deadlines": [
-    {"date": "2027-01-31", "label": "AIAA Denise Ponchak + IAF ESL Grant close", "hint": "Recommendations later; age check for IAF first", "status": "open"},
+    {"date": "2027-01-31", "label": "AIAA Denise Ponchak + Rising Stars + IAF ESL close", "hint": "Recommendations later; age check for IAF first", "status": "open"},
     {"date": "2027-02-01", "label": "Vertical Flight Foundation closes", "hint": "Transcript + recommendation must arrive", "status": "open"},
     {"date": "2027-02-15", "label": "ASME scholarships close", "hint": "Target earlier submission", "status": "open"},
     {"date": "2027-08-31", "label": "RAeS Light Aircraft Design deadline", "hint": "Remote entry", "status": "open"}
   ],
   "opportunities": [
     {"id": "aiaa-scholarships", "name": "AIAA Foundation Undergraduate Scholarships (Denise Ponchak Digital Avionics)", "status": "open", "type": "International scholarship", "destination": "Cash award (any location)", "level": "Undergraduate AIAA student member", "covers": "Denise Ponchak $3,000 for non-U.S. students at non-U.S. universities", "eligibility": "AIAA member, relevant GPA, non-US for Ponchak", "deadline": "31 January 2027", "link": "https://aiaa.org/get-involved/university-students/undergraduate-scholarships-graduate-awards/", "linkLabel": "AIAA scholarships", "aerospace": "Systems/avionics complements CubeSat work", "next": "Join AIAA if needed; submit by 31 Jan 2027"},
+    {"id": "aiaa-rising-stars", "name": "AIAA Rising Stars in Aerospace", "status": "open", "type": "International conference grant", "destination": "AIAA AVIATION Forum 2027 or ASCEND 2027", "level": "Undergraduate students only", "covers": "Round-trip airfare (up to limit), conference registration, hotel", "eligibility": "Undergrad at accredited institution, 18+, not previously attended AIAA forum", "deadline": "31 January 2027", "link": "https://aiaa.org/get-involved/university-students/rising-stars-program/", "linkLabel": "AIAA Rising Stars", "aerospace": "Networking for CubeSat/orbital/propulsion narrative", "next": "Prepare essays and 30-second video"},
     {"id": "iaf-esl-2027", "name": "IAF Emerging Space Leaders (ESL) Grant Programme 2027", "status": "open", "type": "International space congress grant", "destination": "Poznan, Poland (IAC 2027)", "level": "Students/young professionals 21-35 on 1 Jan 2027", "covers": "Flights, accommodation, registration, per diem for 22 Sep-2 Oct 2027", "eligibility": "Age check mandatory; any nationality; paper presentation preferred", "deadline": "31 January 2027 23:59 Paris time", "link": "https://www.iafastro.org/activities/next-generation/emerging-space-leaders-grant-programme/", "linkLabel": "IAF ESL", "aerospace": "CubeSat/orbital narrative + network", "next": "Confirm age; prepare abstract from portfolio"},
     {"id": "vff-scholarships", "name": "Vertical Flight Foundation Scholarships 2027", "status": "open", "type": "International scholarship", "destination": "Cash award (worldwide)", "level": "Full-time undergrad engineering", "covers": "USD 4,000-6,000", "eligibility": "Vertical-flight related or closely related engineering", "deadline": "1 February 2027", "link": "https://vtol.org/benefits-and-resources/education-and-student-activities/vff-scholarships/how-to-apply-for-a-vff-scholarship", "linkLabel": "VFF official", "aerospace": "CFD/FEA to vertical flight/UAV", "next": "Prepare transcript and recommendation for receipt by 1 Feb"},
     {"id": "asme-scholarships", "name": "ASME Scholarships 2027-28", "status": "open", "type": "International scholarship", "destination": "Cash award to university", "level": "Full-time mechanical engineering undergraduate", "covers": "Global awards up to USD 8,000", "eligibility": "ASME student member, GPA 2.5+", "deadline": "15 February 2027", "link": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/4-year-baccalaureate-graduate-students", "linkLabel": "ASME scholarships", "aerospace": "Mechanical foundation for aerospace path", "next": "Confirm membership; submit early"},
@@ -34,10 +35,11 @@ window.BOARD = {
   "excluded": [
     {"id": "nasa-ostem", "name": "NASA OSTEM / Pathways Internships", "status": "excluded", "type": "International research internship", "destination": "United States", "level": "Undergraduate STEM", "covers": "Paid internship", "eligibility": "US citizenship required; International Internship not offered", "deadline": "N/A", "link": "https://www.nasa.gov/learning-resources/internship-programs/", "linkLabel": "NASA internships", "aerospace": "High but inaccessible", "next": "Excluded — no realistic path for Nigerian citizen"},
     {"id": "us-itar-newspace", "name": "Most US NewSpace engineering internships (ITAR)", "status": "excluded", "type": "International commercial placement", "destination": "United States", "level": "Undergraduate engineering", "covers": "Paid internship", "eligibility": "ITAR / US person status typically required", "deadline": "Varies", "link": "https://rocketlabcorp.com/careers/internships/", "linkLabel": "Example", "aerospace": "High but restricted", "next": "Deprioritise unless non-ITAR role explicitly open to internationals"},
-    {"id": "utrip", "name": "University of Tokyo Research Internship Program (UTRIP) 2027", "status": "excluded", "type": "International research internship", "destination": "Tokyo, Japan", "level": "Undergraduate outside Japan", "covers": "Housing + allowance", "eligibility": "All nationalities", "deadline": "25 December 2026", "link": "https://www.s.u-tokyo.ac.jp/en/utrip/", "linkLabel": "UTRIP", "aerospace": "Research experience", "next": "Excluded for this cycle due to summer timing clash with lectures/exams"}
+    {"id": "utrip", "name": "University of Tokyo Research Internship Program (UTRIP) 2027", "status": "excluded", "type": "International research internship", "destination": "Tokyo, Japan", "level": "Undergraduate outside Japan", "covers": "Housing + allowance", "eligibility": "All nationalities", "deadline": "25 December 2026", "link": "https://www.s.u-tokyo.ac.jp/en/utrip/", "linkLabel": "UTRIP", "aerospace": "Research experience", "next": "Excluded for this cycle due to summer timing clash with lectures/exams"},
+    {"id": "ieee-aess", "name": "IEEE AESS Student Opportunities", "status": "excluded", "type": "International society", "destination": "Various", "level": "Undergraduate", "covers": "Various", "eligibility": "Primarily EE-focused", "deadline": "N/A", "link": "https://ieee-aess.org/", "linkLabel": "IEEE AESS", "aerospace": "EE-only / weak Mech fit", "next": "Excluded — EE-primary programs do not apply"}
   ],
   "nextSteps": [
-    {"when": "Immediate", "what": "Confirm IAF ESL age eligibility and begin abstract from CubeSat work; prepare AIAA/ASME/VFF materials."},
+    {"when": "Immediate", "what": "Confirm IAF ESL age eligibility and begin abstract from CubeSat work; prepare AIAA/ASME/VFF materials and Rising Stars application."},
     {"when": "Ongoing", "what": "Browse KAUST projects for computational/thermal match; monitor Dawn/Isar/Orbex/ICEYE careers for free-window compatible roles; continue faculty outreach."}
   ]
 };
