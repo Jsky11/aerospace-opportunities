@@ -1,12 +1,12 @@
 window.BOARD = {
-  updated: "2026-12-30",
+  updated: "2026-12-31",
   timezone: "Africa/Lagos",
   profile: "Nigerian UNILAG Mechanical Engineering undergraduate (300 level / 3rd year). Strong portfolio in computational mechanics for aerospace: micro-turboprop propulsion (CAD + FEA + conjugate heat transfer), CubeSat feasibility (ADCS, thermal, EPS, agricultural EO), satellite collision avoidance & orbital analysis, topology optimization, CFD. Skills: MATLAB, SolidWorks/Fusion 360, ANSYS, Python. Affiliations: RAeS, SGAC, ULES ARB, IMechE. Portfolio: https://joshuajoseph.page.gd",
-  summary: "Cumulative board focused on realistic Mech/Aero undergrad pathways for Nigerian UNILAG student. Prioritize KAUST VSRP, IAESTE, faculty outreach, and carefully vetted commercial NewSpace. Exclude citizenship-restricted US/NASA/defense programs.",
-  stats: { urgent: 1, open: 3, forecast: 2, excluded: 5 },
+  summary: "Cumulative board focused on realistic Mech/Aero undergrad pathways for Nigerian UNILAG student. Prioritize KAUST VSRP, IAESTE, faculty outreach, and carefully vetted commercial NewSpace (Isar etc.). Exclude citizenship-restricted US/NASA/defense programs. Portfolio fit elevated for propulsion/CubeSat/thermal threads.",
+  stats: { urgent: 1, open: 4, forecast: 3, excluded: 5 },
   deadlines: [
     { date: "2027-01-17", name: "Renaissance Africa Energy SIWES 2027" },
-    { date: "2027-01-31", name: "AIAA Scholarships (typical)" },
+    { date: "2027-01-31", name: "AIAA Scholarships (typical, incl. Denise Ponchak)" },
     { date: "2027-06-15", name: "Dawn Aerospace summer internships window (typical)" }
   ],
   opportunities: [
@@ -23,7 +23,7 @@ window.BOARD = {
       link: "https://admissions.kaust.edu.sa/study/internships",
       linkLabel: "Official VSRP page",
       aerospace: true,
-      next: "Match faculty projects to CFD/propulsion/CubeSat thermal. Submit tailored SOP + portfolio links."
+      next: "Match faculty projects to CFD/propulsion/CubeSat thermal. Submit tailored SOP + portfolio links. Extends micro-turboprop / CubeSat thread."
     },
     {
       id: "iaeste",
@@ -38,7 +38,7 @@ window.BOARD = {
       link: "https://iaeste.ng/",
       linkLabel: "IAESTE Nigeria",
       aerospace: true,
-      next: "Register profile. Monitor Mech/Aero offers. Highlight portfolio projects."
+      next: "Register profile. Monitor Mech/Aero offers. Highlight portfolio projects. Adds industrial exposure."
     },
     {
       id: "isar-aerospace",
@@ -53,7 +53,7 @@ window.BOARD = {
       link: "https://www.isaraerospace.com/careers/",
       linkLabel: "Isar Careers",
       aerospace: true,
-      next: "Tailor to propulsion test/structures. LinkedIn outreach recommended."
+      next: "Tailor to propulsion test/structures. LinkedIn outreach recommended. Extends micro-turboprop / adds industrial propulsion exposure."
     },
     {
       id: "renaissance-siwes",
@@ -68,7 +68,7 @@ window.BOARD = {
       link: "https://opportunitydesk.org/2026/12/29/renaissance-africa-energy-internship-2027/",
       linkLabel: "Application info",
       aerospace: false,
-      next: "Get SIWES recommendation. Apply official portal only."
+      next: "Get SIWES recommendation. Apply official portal only. Bridge-funding local option."
     },
     {
       id: "faculty-outreach",
@@ -79,11 +79,11 @@ window.BOARD = {
       level: "Undergrad",
       covers: "Varies (often stipend + housing possible)",
       eligibility: "Depends on lab/faculty. Highest-probability path for experience and publications. Realistic with targeted emails.",
-      deadline: "Peak window Oct–Jan for summer",
+      deadline: "Peak window Oct\u2013Jan for summer",
       link: "https://joshuajoseph.page.gd",
       linkLabel: "Portfolio (attach in outreach)",
       aerospace: true,
-      next: "Identify matching labs (propulsion, CFD, CubeSat, orbital). Send personalized emails with project summaries."
+      next: "Identify matching labs (propulsion, CFD, CubeSat, orbital). Send personalized emails with project summaries. Extends existing threads."
     },
     {
       id: "dawn-aerospace",
@@ -94,11 +94,26 @@ window.BOARD = {
       level: "Undergrad (2+ years)",
       covers: "Paid hands-on",
       eligibility: "Nationality/ITAR-like restrictions for NZ (Australia/Japan/NZ/Switzerland/EU/NATO preferred). Low realistic chance for Nigerian applicants.",
-      deadline: "Typically ~June for Nov–Feb",
+      deadline: "Typically ~June for Nov\u2013Feb",
       link: "https://www.dawnaerospace.com/careers",
       linkLabel: "Dawn Careers",
       aerospace: true,
-      next: "Track window. Apply only if eligibility confirmed. High thematic fit otherwise."
+      next: "Track window. Apply only if eligibility confirmed. High thematic fit (propulsion/spaceplane) otherwise."
+    },
+    {
+      id: "aiaa-denise-ponchak",
+      name: "AIAA Denise Ponchak Digital Avionics Scholarship",
+      status: "forecast",
+      type: "International Scholarship",
+      destination: "Various (non-US university)",
+      level: "Undergrad",
+      covers: "$3,000 award",
+      eligibility: "Non-US student at non-US university; AIAA membership. Open path for UNILAG student.",
+      deadline: "Typically ~31 Jan",
+      link: "https://aiaa.org/get-involved/university-students/undergraduate-scholarships-graduate-awards/",
+      linkLabel: "AIAA Scholarships",
+      aerospace: true,
+      next: "Confirm exact 2027 deadline. Prepare application highlighting CubeSat/ADCS work."
     }
   ],
   excluded: [
@@ -181,9 +196,10 @@ window.BOARD = {
   nextSteps: [
     "Prioritize KAUST VSRP faculty matching and application (rolling).",
     "Register with IAESTE Nigeria and monitor engineering offers.",
-    "Initiate targeted faculty outreach for summer 2027 research (attach portfolio).",
+    "Initiate/continue targeted faculty outreach for summer 2027 research (attach portfolio).",
     "Apply to Renaissance SIWES by 17 Jan 2027 if local bridge needed.",
     "Track Isar Aerospace postings and prepare tailored applications.",
+    "Monitor AIAA Denise Ponchak and RAeS Futures windows.",
     "Verify all deadlines and eligibility on official pages before applying."
   ]
 };
