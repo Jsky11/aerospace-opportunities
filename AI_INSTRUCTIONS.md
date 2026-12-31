@@ -2,7 +2,7 @@
 
 Instructions for any AI (Grok, Muse, or another agent) updating this opportunity board. Follow them strictly so the board stays accurate and the layout and functionality do not break.
 
-Last updated: 21 December 2026 (Africa/Lagos).
+Last updated: 31 December 2026 (Africa/Lagos).
 
 ---
 
@@ -70,6 +70,43 @@ Still watched, with deadlines that must not quietly expire: Femi Bewaji Foundati
 - Keep his signature: **coloured glass cards with animated scrolling** (aurora background, reveal-on-scroll, scroll progress).
 - No horizontal scrolling on mobile; tap targets at least 44px; cards stack in one column on phones.
 - Keep all existing features working: search, filters, theme toggle, stats, summary, deadline strip.
+
+## Color palette (matches https://joshuajoseph.page.gd)
+
+Verified directly from the live portfolio (`main.css` + Tailwind v3.4.17) on 31 December 2026. All UI styling in `styles.css` must stay aligned with this brand palette. **Do not** reintroduce off-brand pink/magenta (`#db2777`, `#f472b6`, `#fbcfe8`), cyan/mint (`#22d3ee`, `#0891b2`, `#a7f3d0`), or rainbow gradients.
+
+### Core Brand Tokens
+| Role | Hex / Value | Portfolio Equivalent |
+| --- | --- | --- |
+| Primary Violet (`--color-primary`, `--accent` light) | `#7c3aed` | `violet-600` (`meta theme-color`, CTAs, links) |
+| Primary Light (`--color-primary-light`) | `#8b5cf6` | `violet-500` (top/left accent bars, rings) |
+| Primary Dark (`--color-primary-dark`) | `#6d28d9` | `violet-700` (hover, light tag text) |
+| Secondary Brand Indigo (`--color-indigo`) | `#4f46e5` | `indigo-600` (gradient endpoint) |
+| Shimmer Highlight Violet (`--accent` dark) | `#a78bfa` | `violet-400` (dark links & gradient text) |
+| Soft Violet (`--tag-text` dark) | `#c4b5fd` | `violet-300` |
+| Pale Violet Surface (`--tag-bg` light) | `#f5f3ff` | `violet-50` (tag/pill background) |
+| Accent Blue (`--color-accent`, `--accent-2`) | `#60a5fa` | `blue-400` (focus ring, shimmer pair, aurora orb) |
+| Primary Gradient (`--grad-premium`) | `linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%)` | Countdown pills, checklist badges |
+| CTA Gradient (`--grad-cta`) | `linear-gradient(to right, #a855f7, #4f46e5)` | Primary buttons, active "All" filter |
+| CTA Hover (`--grad-cta-hover`) | `linear-gradient(to right, #9333ea, #4338ca)` | Primary button hover |
+
+### Theme Neutrals
+- **Light theme (`:root`):** Page bg `#f9fafb` (`gray-50`), headings `#111827` (`gray-900`), body text `#1f2937` (`gray-800`), muted text `#4b5563` (`gray-600`), subtle labels `#6b7280` (`gray-500`), glass `rgba(255, 255, 255, 0.72)` / strong `0.88`, glass border `rgba(139, 92, 246, 0.18)`.
+- **Dark theme (`html[data-theme="dark"]`):** Page bg `#111827` (`gray-900`), deep slate-navy `#0f172a` (`slate-900`), headings `#ffffff`, body text `#f1f5f9` (`slate-100`), muted text `#d1d5db` (`gray-300`), subtle labels `#9ca3af` (`gray-400`), glass `rgba(31, 41, 55, 0.62)` (`gray-800`) / strong `rgba(15, 23, 42, 0.82)` (`slate-900`), glass border `rgba(139, 92, 246, 0.26)`.
+
+### Semantic Status Colors
+Keep status badges, stats, and card tints visually distinct for quick scanning while harmonized with the portfolio:
+- **Urgent (red):** `#be123c` light / `#fda4af` dark (`--urgent-rgb: 225, 29, 72`), gradient `#e11d48 → #be123c`
+- **Open (green):** `#047857` light / `#6ee7b7` dark (`--open-rgb: 16, 185, 129`), gradient `#10b981 → #047857`
+- **Forecast (portfolio amber):** `#b45309` light / `#fbbf24` dark (`--forecast-rgb: 245, 158, 11`), gradient `#f59e0b → #b45309` (bookmark active star `#d97706`)
+- **Excluded (portfolio gray):** `#4b5563` light / `#9ca3af` dark (`--excluded-rgb: 107, 114, 128`), gradient `#6b7280 → #374151` (badges `#9ca3af → #4b5563`)
+
+### Rules for Agents Editing Styling
+- Edit CSS custom properties in `:root` and `html[data-theme="dark"]` instead of scattering hardcoded colors.
+- Keep `logo.svg` in sync (`#1f2937 → #0f172a` bg, `#a78bfa → #8b5cf6 → #4f46e5` ring) and keep `<meta name="theme-color" content="#7c3aed" />`.
+- When updating `styles.css`, bump the `?v=...` cache-bust query parameter on the `<link>` tag in `index.html`.
+- Preserve strong contrast (WCAG AA) in both light and dark modes, and keep the animated aurora subtle (violet `#7c3aed`/`#8b5cf6`, indigo `#4f46e5`, blue `#60a5fa` only).
+- Remember: normal data/opportunity updates still touch **only** `data.js`. Only change `styles.css` or `index.html` when Joshua explicitly asks for UI or branding changes.
 
 ## Credit accuracy (do not embellish)
 
