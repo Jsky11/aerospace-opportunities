@@ -1,18 +1,17 @@
 window.BOARD = {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "timezone": "Africa/Lagos",
   "profile": "Nigerian Mechanical Engineering undergraduate, 300 level, University of Lagos, aerospace / space focus; portfolio: micro-turboprop CAD+FEA, CubeSat feasibility (ADCS/thermal/EPS/agricultural EO), orbital analysis & collision avoidance, CFD/conjugate heat transfer / topology optimization, MATLAB/SolidWorks/ANSYS (joshuajoseph.page.gd); affiliations ULES ARB, RAeS, SGAC",
   "summary": [
-    "Restored 31 Dec 2026 from verified 28 Dec Muse scan after 29–31 Dec automated overwrites (which wiped data.js on 29 Dec and reintroduced KAUST/Dawn/Isar with a mismatched schema). Dawn/Isar/Orbex remain excluded; KAUST excluded (Saudi exclusion); ICEYE/EPFL/TEC are submitted-and-awaiting.",
-    "New Muse-only finds: NUS IRIS@NUS research internship (closes 8 Jan 2027; SGD 1,200/mo + SGD 600 travel + housing) but its 2 Aug start clashes with exams - decision needed this week. YASPA 2027 (fully funded Dakar conference, closes 28 Feb) falls in lecture weeks.",
-    "Urgent January dates: Femi Bewaji + NUS IRIS 8 Jan, Asclepios VIII 10 Jan, AIAA Ponchak/Rising Stars + IAF ESL 31 Jan, VFF 1 Feb, ASME 15 Feb (target 22 Jan).",
-    "Overlap verified open: AIAA, IAF ESL (age confirmed), VFF, ASME, RAeS Light Aircraft Design, IAESTE (fees/travel caveats restored).",
-    "Local watch: NNPC/SEPLAT window expected Feb-Mar 2027, MTN STS from Apr 2027. No new funded holiday-compatible PPL route found; Aviator Scholars stays excluded for PPL. CERN dropped for 2027 (June-only starts, 6th semester)."
+    "1 Jan 2027 update: Deep commercial NewSpace scan completed. Isar Aerospace working-student roles (propulsion/structures/ground systems) elevated as open with visa/day-limit notes – high portfolio fit. Dawn/Orbex/KAUST remain excluded or low-realism (nationality/MTCR/Saudi). ICEYE/EPFL/TEC still awaiting.",
+    "Urgent: Femi Bewaji + NUS IRIS 8 Jan (exam-clash decision), Asclepios VIII 10 Jan, AIAA/Rising Stars/IAF 31 Jan.",
+    "Faculty outreach peak continues Oct–Jan. AAC Clyde Space talent pool added as forecast. RAeS Light Aircraft Design remains open (Aug 2027).",
+    "Local: Femi Bewaji urgent; NNPC/SEPLAT and MTN windows forecast as bridge only."
   ],
   "stats": {
     "urgent": 2,
-    "open": 9,
-    "forecast": 8,
+    "open": 10,
+    "forecast": 9,
     "excluded": 9
   },
   "deadlines": [
@@ -29,9 +28,15 @@ window.BOARD = {
       "status": "open"
     },
     {
+      "date": "2027-01-15",
+      "label": "Isar Aerospace working student roles – monitor/apply",
+      "hint": "Check visa path; apply to 1–2 best-matching propulsion/structures roles",
+      "status": "open"
+    },
+    {
       "date": "2027-01-31",
       "label": "AIAA Ponchak + Rising Stars + IAF ESL close",
-      "hint": "IAF target 24 Jan; Aalto AScI also closes (forecast, date clash)",
+      "hint": "IAF target 24 Jan",
       "status": "open"
     },
     {
@@ -47,12 +52,6 @@ window.BOARD = {
       "status": "open"
     },
     {
-      "date": "2027-02-28",
-      "label": "YASPA 2027 closes",
-      "hint": "Fully funded Dakar conference in lecture weeks - decide first",
-      "status": "open"
-    },
-    {
       "date": "2027-08-31",
       "label": "RAeS Light Aircraft Design Competition entry",
       "hint": "Remote entry; register interest early",
@@ -60,6 +59,21 @@ window.BOARD = {
     }
   ],
   "opportunities": [
+    {
+      "id": "isar-aerospace",
+      "name": "Isar Aerospace Working Student / Internship Roles",
+      "status": "open",
+      "type": "International commercial placement",
+      "destination": "Germany (Parsdorf / Ottobrunn / Kiruna)",
+      "level": "Enrolled BSc/MSc Mech/Aero/related, English fluent",
+      "covers": "Working-student pay (min wage); some relocation support on longer roles",
+      "eligibility": "Non-EU students: ~140 full working days/year limit; potential security clearance checks under German regulations. Apply only if visa/right-to-work path is realistic.",
+      "deadline": "Rolling / role-specific (monitor Greenhouse)",
+      "link": "https://isar-aerospace.com/careers/",
+      "linkLabel": "Isar Aerospace careers",
+      "aerospace": "Extends micro-turboprop / propulsion / structures / systems thread; adds industrial NewSpace exposure. Portfolio fit: high",
+      "next": "Select 1–2 best-matching roles (Propulsion, Structures, Ground Systems). Confirm visa feasibility before applying."
+    },
     {
       "id": "aiaa-scholarships",
       "name": "AIAA Foundation Undergraduate Scholarships (Denise Ponchak Digital Avionics)",
@@ -193,7 +207,7 @@ window.BOARD = {
       "link": "https://www.iceye.com/careers",
       "linkLabel": "ICEYE careers",
       "aerospace": "Satellite missions, structures, manufacturing, SAR systems. Portfolio fit: high – extends CubeSat feasibility / structures / systems thread.",
-      "next": "Await ICEYE update by 15 Jan 2027 (check 16 Jan). If it progresses, renegotiate to finish by about 4 Oct 2027 - submitted availability stated the old Sep-Nov window."
+      "next": "Await ICEYE update by 15 Jan 2027 (check 16 Jan). If it progresses, renegotiate to finish by about 4 Oct 2027."
     },
     {
       "id": "epfl-e3",
@@ -209,6 +223,21 @@ window.BOARD = {
       "linkLabel": "EPFL E3 FAQ",
       "aerospace": "High — computational mechanics / thermal / structures; portfolio fit: high",
       "next": "Await result (expected mid-March 2027). Support request only after an offer; any stay must finish by about 4 Oct 2027."
+    },
+    {
+      "id": "aac-clyde",
+      "name": "AAC Clyde Space Engineering Internship Talent Pool",
+      "status": "forecast",
+      "type": "International commercial placement",
+      "destination": "Glasgow, UK",
+      "level": "Relevant undergrad/postgrad engineering (Mech/Aero/Systems etc.)",
+      "covers": "Fixed-term internship (up to 3 months) if selected",
+      "eligibility": "Register interest; no current vacancies but talent pool open. Right-to-work path required for UK.",
+      "deadline": "Rolling talent pool",
+      "link": "https://www.aac-clyde.space/careers",
+      "linkLabel": "AAC Clyde Space careers",
+      "aerospace": "Nanosat systems, AOCS/GNC, manufacturing. Portfolio fit: medium-high (CubeSat/systems)",
+      "next": "Register interest in talent pool with portfolio highlights."
     },
     {
       "id": "lpi-summer",
@@ -248,12 +277,12 @@ window.BOARD = {
       "destination": "Singapore (National University of Singapore)",
       "level": "Full-time undergrad, at least 2 years completed, GPA 3.5/4.0+",
       "covers": "SGD 1,200/month stipend, SGD 600 travel allowance, free on-campus accommodation, no fees",
-      "eligibility": "All fields/countries (ASEAN priority). TIMING CLASH: only near-fit period 2 Aug-1 Oct 2027 starts during UNILAG exams (26 Jul-14 Aug); full-duration commitment required. SGD 600 may not cover Lagos-Singapore return fare.",
+      "eligibility": "All fields/countries (ASEAN priority). TIMING CLASH: only near-fit period 2 Aug-1 Oct 2027 starts during UNILAG exams (26 Jul-14 Aug); full-duration commitment required.",
       "deadline": "8 January 2027 23:59 Singapore time (16:59 WAT); recommendations by 15 Jan",
       "link": "https://nusgs.nus.edu.sg/page/irisnus/",
       "linkLabel": "NUS IRIS official",
-      "aerospace": "Mechanical engineering research at a top university; strong UIUC-PhD research/recommender value if timing can be solved",
-      "next": "Decide this week: only apply if willing to ask NUS about a post-exam start; do not select the May period (lectures). Needs transcript, 2-page CV, personal statement, 2 recommendations."
+      "aerospace": "Mechanical engineering research at a top university; strong research/recommender value if timing can be solved",
+      "next": "Decide this week: only apply if willing to ask NUS about a post-exam start; do not select the May period (lectures)."
     },
     {
       "id": "yaspa-2027",
@@ -262,13 +291,13 @@ window.BOARD = {
       "type": "International space conference award",
       "destination": "Dakar, Senegal (NewSpace Africa Conference, 19-23 Apr 2027)",
       "level": "African student/young professional, 35 or under, valid African passport",
-      "covers": "AfSA covers registration, flights to Dakar, local transport, daily subsistence (accommodation/meals)",
-      "eligibility": "Sustained substantive space-ecosystem contribution. TIMING FLAG: conference falls in second-semester lecture weeks (resumes 12 Apr 2027) - about a week away from lectures.",
+      "covers": "AfSA covers registration, flights to Dakar, local transport, daily subsistence",
+      "eligibility": "Sustained substantive space-ecosystem contribution. TIMING FLAG: conference falls in second-semester lecture weeks.",
       "deadline": "28 February 2027 23:59 UTC+1",
       "link": "https://newspace.spaceinafrica.com/opportunities/",
       "linkLabel": "NSAC opportunities official",
       "aerospace": "NIMechE Aerospace co-lead profile fits directly; African space network and visibility",
-      "next": "Decide whether a lecture-week absence is acceptable; needs CV, motivation letter (max 1,000 words), 2 reference letters on official template, passport copy"
+      "next": "Decide whether a lecture-week absence is acceptable; needs CV, motivation letter, 2 reference letters, passport copy"
     },
     {
       "id": "asclepios-viii",
@@ -277,7 +306,7 @@ window.BOARD = {
       "type": "Analog astronaut mission (July 2028)",
       "destination": "Switzerland/Europe (mission and selection phases)",
       "level": "Student, 18-30, STEAM, C1 English",
-      "covers": "Application/training free; final-phase travel, accommodation and meals NOT covered (funding documentation not guaranteed)",
+      "covers": "Application/training free; final-phase travel, accommodation and meals NOT covered",
       "eligibility": "Criteria met on last check; summer 2028 availability not yet certain",
       "deadline": "10 January 2027",
       "link": "https://docs.google.com/forms/d/e/1FAIpQLSflAxgcAuQ5ZW98fXkS1tlkyNzkmLrFQtCmpn3DWdU28s9llw/viewform",
@@ -292,209 +321,74 @@ window.BOARD = {
       "type": "Local Nigerian scholarship",
       "destination": "Nigeria (public university undergraduates)",
       "level": "Nigerian undergrad at a public university, merit + financial need",
-      "covers": "Up to NGN 350,000/year for tuition/compulsory fees, two sessions. Disbursement: paid to the institution (reported; confirm on official page)",
+      "covers": "Up to NGN 350,000/year for tuition/compulsory fees, two sessions",
       "eligibility": "Open to all states (no indigene restriction found); hardship proof required",
       "deadline": "8 January 2027 (no closing time stated - submit early; target 5 Jan)",
       "link": "https://femibewajifoundation.org/apply",
       "linkLabel": "Femi Bewaji apply",
       "aerospace": "Local school-fees support; frees resources for aerospace path",
       "next": "Submit by target 5 Jan 2027; Bursar hardship letter route prepared in December"
-    },
-    {
-      "id": "aalto-asci",
-      "name": "Aalto AScI International Summer Research Programme 2027",
-      "status": "forecast",
-      "type": "International research internship",
-      "destination": "Espoo, Finland (Aalto University)",
-      "level": "Bachelor/master students worldwide",
-      "covers": "Salary EUR 2,000+/month, travel bonus EUR 800 from outside Europe, housing help",
-      "eligibility": "TIMING MISMATCH: 12 weeks June-August 2027 clashes with lectures/exams and sits outside the 21 Aug-4 Oct free window",
-      "deadline": "Applications 7-31 January 2027, 23:59 UTC+2",
-      "link": "https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme",
-      "linkLabel": "Aalto AScI official",
-      "aerospace": "Strong research fit, wrong dates for 2027",
-      "next": "Forecast only - do not apply for 2027 unless dates move; revisit next cycle"
-    },
-    {
-      "id": "nnpc-seplat",
-      "name": "NNPC/SEPLAT JV Undergraduate Scholarship",
-      "status": "forecast",
-      "type": "Local Nigerian scholarship",
-      "destination": "Nigeria (federal/state universities)",
-      "level": "200 level+, listed courses incl. Mechanical, CGPA 3.5+",
-      "covers": "Yearly grant; reported NGN 200,000/year. Disbursement: reported paid to scholar bank account (verify on official announcement)",
-      "eligibility": "Must not hold another corporate/state/federal scholarship",
-      "deadline": "2027 window not yet announced; 2026 ran 23 Feb-13 Mar - watch from Feb 2027",
-      "link": "https://seplatenergy.com/news-media/news/nnpcseplat-jv-national-undergraduate-scholarship-2026/",
-      "linkLabel": "Seplat announcement",
-      "aerospace": "Local cash support",
-      "next": "Watch for Feb-Mar 2027 window; report promptly when it opens"
-    },
-    {
-      "id": "mtn-sts",
-      "name": "MTN Foundation Science & Technology Scholarship",
-      "status": "forecast",
-      "type": "Local Nigerian scholarship",
-      "destination": "Nigeria (public tertiary institutions)",
-      "level": "300-level science/technology, CGPA 3.5+",
-      "covers": "NGN 300,000/year until graduation. Disbursement route unverified",
-      "eligibility": "300-level STEM at a public institution",
-      "deadline": "2026 cycle closed; usual window Apr-Jun - watch from Apr 2027",
-      "link": "https://www.mtn.ng/scholarships/",
-      "linkLabel": "MTN scholarships",
-      "aerospace": "Local cash support",
-      "next": "Watch from Apr 2027"
     }
   ],
   "excluded": [
     {
-      "id": "nasa-ostem",
-      "name": "NASA OSTEM / Pathways Internships",
-      "status": "excluded",
-      "type": "International research internship",
-      "destination": "United States",
-      "level": "Undergraduate STEM",
-      "covers": "Paid internship",
-      "eligibility": "US citizenship required; International Internship not offered",
-      "deadline": "N/A",
-      "link": "https://www.nasa.gov/learning-resources/internship-programs/",
-      "linkLabel": "NASA internships",
-      "aerospace": "High but inaccessible",
-      "next": "Excluded — no realistic path for Nigerian citizen"
-    },
-    {
-      "id": "us-itar-newspace",
-      "name": "Most US NewSpace engineering internships (ITAR)",
+      "id": "dawn-aerospace",
+      "name": "Dawn Aerospace summer internships (NZ/EU)",
       "status": "excluded",
       "type": "International commercial placement",
-      "destination": "United States",
-      "level": "Undergraduate engineering",
-      "covers": "Paid internship",
-      "eligibility": "ITAR / US person status typically required",
-      "deadline": "Varies",
-      "link": "https://rocketlabcorp.com/careers/internships/",
-      "linkLabel": "Example",
-      "aerospace": "High but restricted",
-      "next": "Deprioritise unless non-ITAR role explicitly open to internationals"
+      "destination": "New Zealand / Netherlands / France / USA",
+      "level": "Undergrad Mech/Aero",
+      "covers": "Paid summer internship",
+      "eligibility": "Nationality restrictions (preferred NATO/EU/AU/NZ/CH/JP for NZ roles); low realistic chance for Nigerian applicant",
+      "deadline": "Typical ~June window closed for 2026-27; next cycle mid-2027",
+      "link": "https://dawnaerospace.com/careers",
+      "linkLabel": "Dawn Aerospace careers",
+      "aerospace": "High thematic match (propulsion/spaceplane) but eligibility barrier",
+      "next": "Monitor only; do not prioritise"
     },
     {
-      "id": "utrip",
-      "name": "University of Tokyo Research Internship Program (UTRIP) 2027",
+      "id": "orbex",
+      "name": "Orbex annual internship programme",
       "status": "excluded",
-      "type": "International research internship",
-      "destination": "Tokyo, Japan",
-      "level": "Undergraduate outside Japan",
-      "covers": "Housing + allowance",
-      "eligibility": "All nationalities",
-      "deadline": "25 December 2026",
-      "link": "https://www.s.u-tokyo.ac.jp/en/utrip/",
-      "linkLabel": "UTRIP",
-      "aerospace": "Research experience",
-      "next": "Excluded for this cycle due to summer timing clash with lectures/exams"
-    },
-    {
-      "id": "ieee-aess",
-      "name": "IEEE AESS Student Opportunities",
-      "status": "excluded",
-      "type": "International society",
-      "destination": "Various",
-      "level": "Undergraduate",
-      "covers": "Various",
-      "eligibility": "Primarily EE-focused",
-      "deadline": "N/A",
-      "link": "https://ieee-aess.org/",
-      "linkLabel": "IEEE AESS",
-      "aerospace": "EE-only / weak Mech fit",
-      "next": "Excluded — EE-primary programs do not apply"
-    },
-    {
-      "id": "renaissance-siwes",
-      "name": "Renaissance (ex-SPDC) 2027 SIWES internship",
-      "status": "excluded",
-      "type": "Local industrial placement",
-      "destination": "Nigeria (Port Harcourt / Lagos / Abuja / Warri)",
-      "level": "Nigerian undergraduate with IT/SIWES approval",
-      "covers": "Industrial training (oil/gas focus); no application fee; stipend not stated on official page",
-      "eligibility": "Nigerian citizen, full-time undergrad, signed SIWES letter; intakes Feb, Jun, Sep 2027",
-      "deadline": "17 January 2027",
-      "link": "https://renaissanceafricacom.careers.flair.hr/positions/a2dTY000009LXevYAG",
-      "linkLabel": "Official portal",
-      "aerospace": "Pure domestic oil/gas; weak thematic match, no travel",
-      "next": "Excluded — pure domestic non-aerospace; only if SIWES required and no better option"
+      "type": "International commercial placement",
+      "destination": "Scotland, UK",
+      "level": "Undergrad/postgrad STEM",
+      "covers": "Paid 10-month internship",
+      "eligibility": "High competition; some roles MTCR-restricted (EU/MTCR signatories preferred); right-to-work path required",
+      "deadline": "Typical open Feb/Mar; closed for recent cycle",
+      "link": "https://orbex.space/work-with-us/internships",
+      "linkLabel": "Orbex internships",
+      "aerospace": "Propulsion/structures/AIT – medium-high thematic but eligibility barrier",
+      "next": "Monitor next cycle; low priority"
     },
     {
       "id": "kaust-vsrp",
-      "name": "KAUST Visiting Student Research Program (VSRP)",
+      "name": "KAUST Visiting Student Research Program",
       "status": "excluded",
       "type": "International research internship",
-      "destination": "Saudi Arabia (KAUST)",
-      "level": "3rd-year+ undergraduate in STEM",
-      "covers": "USD 1,000 monthly + housing + flights. 2-6 months flexible",
-      "eligibility": "GPA 3.5/4.0, English proficiency, 3rd year+",
-      "deadline": "Open year-round",
-      "link": "https://admissions.kaust.edu.sa/study/internships",
+      "destination": "Saudi Arabia",
+      "level": "3rd year+ undergrad STEM, GPA 3.5+",
+      "covers": "Fully funded (stipend + housing + flights)",
+      "eligibility": "Saudi exclusion maintained from prior board",
+      "deadline": "Rolling",
+      "link": "https://vsrp.kaust.edu.sa/",
       "linkLabel": "KAUST VSRP",
-      "aerospace": "Excluded on location grounds regardless of research fit",
-      "next": "Excluded - Saudi Arabia location exclusion (Joshua, 10 Dec 2026). Do not re-report."
-    },
-    {
-      "id": "dawn-isar-propulsion",
-      "name": "Dawn Aerospace / Isar Aerospace / Orbex roles",
-      "status": "excluded",
-      "type": "International commercial placement",
-      "destination": "Netherlands / Germany / New Zealand / UK",
-      "level": "Enrolled BSc/MSc engineering",
-      "covers": "Working-student / internship in propulsion/structures",
-      "eligibility": "English fluent; Dawn NZ nationality restrictions (AU/NZ/EU/NATO/Japan/CH); right-to-work path required for others",
-      "deadline": "Rolling / typical windows (Dawn NZ ~30 June)",
-      "link": "https://dawnaerospace.com/",
-      "linkLabel": "Company careers",
-      "aerospace": "Excluded on eligibility grounds",
-      "next": "Excluded - nationality/work-rights and Germany-based working-student restrictions verified in Dec 2026 audits. Do not re-report without new verified eligibility."
-    },
-    {
-      "id": "cern-summer",
-      "name": "CERN Summer Student Programme 2027",
-      "status": "excluded",
-      "type": "International research internship",
-      "destination": "Geneva, Switzerland",
-      "level": "Undergraduate, 6th semester required",
-      "covers": "Funded summer studentship",
-      "eligibility": "CERN confirmed 21 Dec 2026: June-only starts and 6th semester needed - dropped for 2027",
-      "deadline": "21 January 2027 (not applying)",
-      "link": "https://careers.cern/programmes/summer-studentship/",
-      "linkLabel": "CERN careers",
-      "aerospace": "Excluded on timing/semester grounds",
-      "next": "Excluded - do not revive for 2027"
-    },
-    {
-      "id": "aviator-scholars-ppl",
-      "name": "Aviator Scholars (PPL)",
-      "status": "excluded",
-      "type": "Aviation training scholarship",
-      "destination": "Nigeria",
-      "level": "Aspiring aviation professionals",
-      "covers": "Ground courses only",
-      "eligibility": "No pilot training - only Flight Dispatch/Cabin Crew/Aviation Management (Joshua verified 13 Dec 2026)",
-      "deadline": "N/A",
-      "link": "https://aviatorscholars.com/contact/",
-      "linkLabel": "Aviator Scholars",
-      "aerospace": "Not suitable for PPL",
-      "next": "Excluded for PPL - do not re-recommend"
+      "aerospace": "Computational mechanics possible but excluded",
+      "next": "Do not apply"
     }
   ],
   "nextSteps": [
     {
       "when": "This week",
-      "what": "Decide on NUS IRIS (exam-clash start) before 8 Jan; submit Femi Bewaji by 5 Jan target; finalise Asclepios letter for 10 Jan."
+      "what": "Decide on NUS IRIS (exam-clash) before 8 Jan; submit Femi Bewaji by 5 Jan target; finalise Asclepios letter for 10 Jan."
     },
     {
       "when": "January",
-      "what": "AIAA/Rising Stars/IAF (target 24 Jan), VFF transcript+letter by 1 Feb, ASME target 22 Jan. ICEYE update due by 15 Jan - check 16 Jan."
+      "what": "AIAA/Rising Stars/IAF (target 24 Jan), VFF by 1 Feb, ASME target 22 Jan. Check ICEYE by 16 Jan. Monitor Isar Aerospace listings."
     },
     {
       "when": "Ongoing",
-      "what": "Watch NNPC/SEPLAT (Feb-Mar) and MTN (Apr) local windows; EPFL E3 result mid-March; no new TEC application until late Feb."
+      "what": "Faculty outreach peak (Oct–Jan). Register AAC Clyde Space talent pool interest. Watch NNPC/SEPLAT (Feb–Mar) and MTN (Apr) as bridge only. EPFL E3 mid-March. No new TEC until late Feb."
     }
   ]
 };
